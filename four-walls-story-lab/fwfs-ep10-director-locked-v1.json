@@ -1,0 +1,170 @@
+{
+  "schema": "fwfs.director.ep10.v1",
+  "episode": "EP10",
+  "day": "Thursday, 22 October 2026",
+  "range": "8:30 AM–8:00 PM (scene times proposed)",
+  "title": "Three Tracks · A Working Session, A Music Setup, A First Lesson",
+  "status": "DIRECTOR_APPROVED_PLOT_OUTLINE_NOT_PROSE",
+  "directorRule": "Scene actions only: cause → observable physical event → character reaction → relationship knowledge. No erotic prose, no duplicate accidents, no separate aftermath. Preserve existing source facts but record explicit date recuts.",
+  "timingCorrection": "Ankita's Thursday 22 October home encounter is the first freelance UX WORKING/KICKOFF SESSION, not a mere orientation waiting for Monday 26 October. Monday commitment in older manuscript is superseded in this outline; following sessions are left unassigned until scheduling is agreed. Shivani Wednesday 21 orientation leads to Thursday 22 first tuition.",
+  "saturdayConflict": "Shreya approved Saturday 24 October manuscript already describes first music-meeting/home setup. This Thursday preliminary home equipment check would require Saturday wording to become a follow-up visit rather than a second 'first setup'. The Saturday prose has NOT been modified.",
+  "noAftermath": true,
+  "scenes": [
+    {
+      "id": "10.01",
+      "time": "Thu 22 Oct · ~8:30 AM",
+      "people": "Shreya",
+      "action": "During an ordinary laundry check, Shreya notices the garments she left in the shared washroom are missing. She searches normal places but cannot identify who moved them and does not accuse Mahendra.",
+      "visual": "Laundry area → empty expected spot → Shreya checks other laundry shelf",
+      "knowledge": "Reader knows the late-Wed EP08 act; Shreya only knows that items are missing.",
+      "escalation": "The consequences of EP08 create a distinct Thursday mystery.",
+      "origin": "Existing EP08 Scene 14 continuity",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.02",
+      "time": "Thu 22 Oct · ~11:00 AM",
+      "people": "Shreya, Aarav, Neel",
+      "action": "Shreya contacts Aarav and Neel about beginning guitar/music sessions and confirming an instrument, stand and recording setup. They arrange a short preliminary equipment check later today, separate from an eventual full lesson.",
+      "visual": "Shreya's phone → guitar/stand checklist → agreed short Thursday meeting",
+      "knowledge": "All are discussing a real music-learning goal; Saturday source timing requires later reconciliation.",
+      "escalation": "Moves music relationship from wedding rehearsal into planned instruction.",
+      "origin": "Shreya approved Saturday music document (date recut proposed)",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.03",
+      "time": "Thu 22 Oct · ~12:00 PM",
+      "people": "Ankita, Karan, Aman",
+      "action": "At work, Karan and Aman explain their independent UX project and ask for Ankita's help. Ankita agrees to a limited THURSDAY after-work kickoff/walkthrough at her apartment. She does not promise an initial session on Monday; later days remain to be agreed.",
+      "visual": "Office workstations → prototype screen → calendar Thursday 5 PM → her confirmation",
+      "knowledge": "Karan still knows he deliberately altered the old studio stand; Ankita and Aman do not.",
+      "escalation": "Creates a legitimate same-day work reason and corrects the old Monday-start promise.",
+      "origin": "Existing Thursday manuscript lines 079–109, timetable recut",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.04",
+      "time": "Thu 22 Oct · ~1:30 PM",
+      "people": "Taniya, Prakash",
+      "action": "Taniya gathers society-event paperwork and wedding photo/marketing notes. Prakash reminds her they must visit Colonel Virendra later Thursday. The actual Colonel visit is reserved for EP11, not duplicated here.",
+      "visual": "Desk and committee file → Prakash checks papers → Thursday visit reminder",
+      "knowledge": "Colonel's private conduct is not known to Taniya.",
+      "escalation": "Sets EP11's parallel timeline while keeping EP10 focused.",
+      "origin": "EP11 director plan",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.05",
+      "time": "Thu 22 Oct · ~4:30 PM",
+      "people": "Ankita, Karan, Aman; shop staff",
+      "action": "After the office day, Ankita rides toward home, Karan and Aman following. She stops for groceries and asks about Chirag. The shop confirms he is on leave. She does not know Shivani and Taniya heard the same thing Wednesday.",
+      "visual": "Scooty and following bike → shop counter → absent delivery worker → home route",
+      "knowledge": "Chirag's leave reason remains unconfirmed. Ankita learns independently.",
+      "escalation": "Keeps the common Chirag thread present without introducing him.",
+      "origin": "Existing Thursday manuscript lines 110–116",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.06",
+      "time": "Thu 22 Oct · ~4:50 PM",
+      "people": "Ankita, Karan, Aman",
+      "action": "Ankita enters with grocery and work bags. With her permission Aman retrieves the key from her handbag and opens the door. Karan surveys the work area as she shows them where the product can be demonstrated.",
+      "visual": "Key from handbag → apartment entrance → workspace → testing materials",
+      "knowledge": "This is their FIRST home working visit, unlike Saturday's professional studio demonstration.",
+      "escalation": "A more private setting changes what each person notices while retaining a real work task.",
+      "origin": "Existing Thursday manuscript lines 117–121",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.07",
+      "time": "Thu 22 Oct · ~5:00–5:20 PM",
+      "people": "Ankita, Karan, Aman",
+      "action": "They begin a concise working kickoff: user flow, demo-device placement and what Ankita will review. As she sets down a file bag, its strap accidentally displaces her saree pallu; an unintended brief partial exposure occurs as she first reaches for the fallen bag and then adjusts the drape. She excuses herself to regain composure.",
+      "visual": "UX flow at table → bag slips → fabric shifts unexpectedly → Ankita readjusts → she steps away",
+      "knowledge": "The studio had brief rescue/contact but not this apartment accident; it is not a consensual invitation. Karan knows nothing more about Ankita's preferences.",
+      "escalation": "Workplace rescue → unexpected private vulnerability in a home setting; no unearned kiss.",
+      "origin": "Existing Thursday manuscript lines 122–129, kickoff timing recut",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.08",
+      "time": "Thu 22 Oct · ~5:20–5:30 PM",
+      "people": "Ankita, Karan, Aman",
+      "action": "Aman becomes embarrassed and goes downstairs ahead of Karan. Karan remains briefly to say they can agree a next working date when Ankita is comfortable; he makes NO Monday promise. Both depart. End Ankita track here.",
+      "visual": "Ankita returns composed → Aman absent → Karan gives brief respectful exit → door closes",
+      "knowledge": "Karan's confident reaction and Aman's retreat contrast; neither's behaviour proves an intimate relationship.",
+      "escalation": "The two men leave with different memories, not a first kiss.",
+      "origin": "Existing Thursday manuscript lines 130–135, old Monday reference superseded",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.09",
+      "time": "Thu 22 Oct · ~5:30 PM",
+      "people": "Shreya, Aarav, Neel",
+      "action": "Aarav brings a guitar and compact stand, Neel a tuner and recording device. Shreya shows the proposed corner in her house for a SHORT preliminary equipment check, not a full lesson. This is a newly proposed Thursday visit requiring Saturday source reconciliation.",
+      "visual": "Mehta entry → proposed music corner → instrument stand → recording device",
+      "knowledge": "The existing source currently places first home setup Saturday. Do not display these as two separate first setups.",
+      "escalation": "Public wedding rehearsal becomes an at-home music collaboration.",
+      "origin": "New proposal approved for episode outline; Saturday prose unchanged",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.10",
+      "time": "Thu 22 Oct · ~5:45 PM",
+      "people": "Shreya, Aarav, Neel",
+      "action": "During a short guitar demonstration, the instrument strap catches part of Shreya's outfit as she shifts her seat. She pauses, frees the strap and adjusts her clothing. Aarav looks away while Neel stops the recording. No second dropped-bag accident.",
+      "visual": "Guitar strap snags → movement stops → strap freed → recording paused",
+      "knowledge": "No one has consent to retain embarrassing footage; whether any was recorded is checked, not assumed.",
+      "escalation": "The issue is equipment/recording control, unlike Ankita's bag accident.",
+      "origin": "Differentiated Thursday music-setup proposal",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.11",
+      "time": "Thu 22 Oct · ~6:00–6:15 PM",
+      "people": "Shreya, Aarav, Neel",
+      "action": "Shreya asks Neel to show what the device captured. They review the clip and remove any unusable segment at her request. Aarav packs the guitar, Neel confirms the stand position, and both leave; no lesson or separate aftermath.",
+      "visual": "Screen review → clip deletion confirmed → stand placement → two musicians leave",
+      "knowledge": "Shreya has control over the recorded material; this creates a trust choice rather than an identical clothing accident.",
+      "escalation": "A new trust/agency test that follows Neel's earlier permission-based headset adjustment.",
+      "origin": "Proposed Thursday setup; Saturday full meeting to be recut",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.12",
+      "time": "Thu 22 Oct · 7:00 PM",
+      "people": "Shivani, Raghav, Rishabh",
+      "action": "First agreed accounting tuition at Shivani's home. They arrive with notebooks; she wears a comfortable kurti and dupatta. All recall Wednesday's awkward orientation, so they begin with water and a few hesitant words before starting a reconciliation exercise.",
+      "visual": "Doorbell → notebooks → three seats around accounting worksheet",
+      "knowledge": "Wednesday's incidental exposure is known to these three; neither student discusses it outside the group.",
+      "escalation": "Awkwardness moves from accidental exposure into an ongoing tutor–intern relationship.",
+      "origin": "Dhika E03 L101–112 adaptation; established Wed EP07 visit",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.13",
+      "time": "Thu 22 Oct · ~7:20–7:35 PM",
+      "people": "Shivani, Raghav, Rishabh",
+      "action": "Her dupatta repeatedly gets caught against the chair while she works, so Shivani voluntarily sets it aside. Raghav comments on her relaxed home style. Shivani asks reserved Rishabh what he thinks; he unexpectedly compliments her confidence and smile. She considers the difference between being formal at work and casual at home.",
+      "visual": "Dupatta catching at chair → placed on sofa → worksheet resumes → Rishabh speaks unexpectedly",
+      "knowledge": "An ordinary clothing choice is not a deliberate intimate display; only she knows her full reasons.",
+      "escalation": "First sustained relaxed interaction after Wednesday; quieter Rishabh becomes expressive.",
+      "origin": "Dhika E03 L113–126 adaptation",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "10.14",
+      "time": "Thu 22 Oct · ~7:35–8:00 PM",
+      "people": "Shivani, Raghav, Rishabh",
+      "action": "During a brief break Shivani changes into her usual sleeveless top and knee-length skirt, then returns to finish the planned exercise. Raghav openly admires the different home appearance, Rishabh smiles and remains quieter. She playfully redirects them to the work; they finish and leave. No later wardrobe accident is folded into this first lesson.",
+      "visual": "Short break → changed casual outfit → light reaction → completed reconciliation → departure",
+      "knowledge": "This is a chosen, non-accidental outfit change, distinct from Wednesday's accidental exposure.",
+      "escalation": "Unexpected comfort and trust, without forcing a kiss or repeating the same exposure event.",
+      "origin": "Dhika E03 L127–136 adaptation",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    }
+  ],
+  "futureBoundary": "EP11 is the Thursday 22 October Prakash + Taniya visit to Colonel Virendra; parallel with the evening timeline. No EP10 aftermath.",
+  "existingManuscriptUnchanged": true
+}
