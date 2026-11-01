@@ -315,6 +315,11 @@
       "id": "C20",
       "name": "Approve revised day-wise EP04–EP06 and future dates",
       "details": "Plot all women and Chirag within same day, then confirm new episode structure and release order."
+    },
+    {
+      "id": "C21",
+      "name": "Chirag Tuesday continuous viewpoint and travel audit",
+      "details": "Review four Tuesday visits in one chronological thread. Confirm travel windows, mood carry-forward, earlier same-day memories and separate women's knowledge. Do not proceed to the next episode before this director review. Detailed plan: fwfs-chirag-tuesday-continuity-v1.json."
     }
   ],
   "copyEvidence": [
