@@ -9,7 +9,7 @@
 <main>
 <div class="intro"><span class="tag">Unapproved · Existing stories protected</span><p><strong>Director instruction:</strong> keep all previous FWFS E01–E05 prose, reader views, timestamps and approvals untouched. The six-episode split is for discussion only. No rewrite or renumber until explicitly confirmed.</p><p class="list-note">Source checklist entries start unchecked. Ticking a task moves it into the “Finalised (my review)” section <strong>in this browser only</strong>; it is not a published director approval or a GitHub change. For shared/canon approval, update the plan through the connected editor.</p></div>
 <section><div class="bar"><h2>To Be Done / Finalised</h2><span class="mini" id="progress">0 / 21 locally checked</span></div><div class="grid"><div class="card"><h3>To Be Done <span class="count" id="todoCount"></span></h3><p class="muted">All tasks unchecked by default — review and discuss before checking.</p><div id="todo"></div></div><div class="card done"><h3>Finalised — My Review <span class="count" id="doneCount"></span></h3><p class="muted">Personal checklist only. It does not lock or rewrite the story.</p><div id="done"></div><button id="reset" type="button">Reset local ticks</button></div></div></section>
-<section><div class="bar"><h2>Priority Review · Tuesday 20 Oct · One Chirag, Four Visits</h2><span class="flag">PENDING BEFORE NEXT EPISODE</span></div><p class="list-note">Existing four scenes remain unchanged. Each card distinguishes the published action from the newly proposed connecting beat. The reader remembers what each woman cannot know.</p><div class="grid" id="chiragVisits"><div class="empty">Loading the continuous day plan…</div></div><h3 style="margin-top:18px">Unverified travel / between-visit gaps</h3><div class="grid" id="chiragGaps"></div><p class="list-note"><a href="./fwfs-chirag-tuesday-continuity-v1.json" target="_blank" rel="noopener">Open the complete proposed continuity plan</a> · All four cross-visit transitions are unapproved until reviewed.</p></section>
+<section><div class="bar"><h2>Priority Review · Tuesday 20 Oct · One Chirag, Four Visits</h2><span class="flag">PENDING BEFORE NEXT EPISODE</span></div><p class="list-note">Updated V2: A continuously escalating Chirag day. Each later visit carries exact memories of earlier Tuesday encounters; each woman knows only her own scene. All scene durations below are proposed, not source-confirmed. Original stories remain unchanged.</p><div class="grid" id="chiragVisits"><div class="empty">Loading the continuous day plan…</div></div><h3 style="margin-top:18px">Unverified travel / between-visit gaps</h3><div class="grid" id="chiragGaps"></div><p class="list-note"><a href="./fwfs-chirag-tuesday-continuity-v2.json" target="_blank" rel="noopener">Open the complete proposed continuity plan</a> · All four cross-visit transitions are unapproved until reviewed.</p></section>
 <section><div class="bar"><h2>Proposed E01 → Six Day-Wise Episodes</h2><span class="flag">NOT APPLIED TO CANON</span></div><p class="list-note">Dates inferred by placing original Saturday–Tuesday on 17–20 Oct 2026; verify before finalisation. Click a proposed episode for its exact event order.</p><div class="grid" id="recut"></div></section>
 <section><h2>Dhika Episode 02 — Source Event Study</h2><p class="list-note">Complete event groups L005–155, from original source. These are source chronology, not FWFS scene approvals.</p><div class="grid" id="dhika"></div></section>
 <section><h2>Existing FWFS E02 and E03 — Events to Reconcile</h2><p class="list-note">Real saved episode data, separated from suggestions. Watch for copied dramatic structure, repeated scenes and day gaps.</p><div class="grid" id="existing"></div></section>
@@ -56,23 +56,30 @@ function renderTasks(){
   if(done===plan.issues.length)$("todo").append(node("div","empty","All tasks locally reviewed. Source canon is still unchanged."));
 }
 $("reset").addEventListener("click",()=>{if(confirm("Reset all personal review ticks for this browser?")){try{localStorage.removeItem(KEY)}catch(e){}renderTasks();}});
-fetch("./fwfs-chirag-tuesday-continuity-v1.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Tuesday plan HTTP "+r.status);return r.json()}).then(data=>{
+fetch("./fwfs-chirag-tuesday-continuity-v2.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Tuesday plan HTTP "+r.status);return r.json()}).then(data=>{
   $("chiragVisits").replaceChildren();
-  for(const v of data.beats){
+  for(const v of data.continuityCurve){
     const card=node("article","card");
-    card.appendChild(node("div","tag",v.time+" · "+v.location));
-    card.appendChild(node("h3","",v.woman));
-    card.appendChild(node("div","muted","EXISTING: "+v.on_page));
-    card.appendChild(node("p","","Entering: "+v.entering_state));
-    card.appendChild(node("p","","PROPOSED: "+v.new_character_beat));
-    card.appendChild(node("p","muted","Exit: "+v.end_state));
+    card.appendChild(node("div","tag",v.sourceStart+"–"+v.proposedEnd+" · "+v.location+" · proposed duration "+v.proposedMinutes+"min"));
+    card.appendChild(node("h3","",v.order+" · "+v.who));
+    card.appendChild(node("div","muted","EXISTING: "+v.onPage));
+    card.appendChild(node("p","","PROPOSED ENTRY STATE: "+v.chiragEntering));
+    card.appendChild(node("p","","RISING MOMENT: "+v.concreteEscalation));
+    card.appendChild(node("p","muted","EXIT / CARRY-FORWARD: "+v.chiragLeaving));
+    const details=node("details","");
+    const summary=node("summary","","Full staging, duration and knowledge contrast");
+    details.appendChild(summary);
+    details.appendChild(node("p","","Scene duration: "+v.durationPlan));
+    details.appendChild(node("p","","What she knows: "+v.womanKnowledge));
+    details.appendChild(node("p","","Reader hook: "+v.readerHook));
+    card.appendChild(details);
     $("chiragVisits").appendChild(card);
   }
-  for(const g of data.time_audit){
+  for(const g of data.proposedTravelWindows){
     const card=node("div","card");
-    card.appendChild(node("div","tag",g.from+" → "+g.to));
-    card.appendChild(node("h3","",g.gap));
-    card.appendChild(node("p","muted","Still to confirm: "+g.missing));
+    card.appendChild(node("div","tag",g.from+" → "+g.to+" · "+g.status));
+    card.appendChild(node("h3","",g.window));
+    card.appendChild(node("p","muted","Proposed transition: "+g.work));
     $("chiragGaps").appendChild(card);
   }
 }).catch(e=>{$("chiragVisits").replaceChildren(node("div","empty","Could not load continuity plan: "+e.message));});
