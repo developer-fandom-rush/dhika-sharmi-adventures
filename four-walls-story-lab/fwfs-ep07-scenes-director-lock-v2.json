@@ -1,0 +1,109 @@
+{
+  "schema": "fwfs.ep07.director-locked-scenes.v2",
+  "status": "PLOT_LOCKED_PROSE_NOT_YET_WRITTEN",
+  "date": "Tue 20 Oct evening to Wed 21 Oct ~6:30 PM",
+  "title": "Four husbands return — next morning four tracks",
+  "source": "four-walls-story-lab/fwfs-ep07-locked-outline-20-21-oct-2026.md",
+  "scenes": [
+    {
+      "id": "07.01",
+      "time": "Tue 20 Oct · 6:30 PM proposed",
+      "people": "Ankita, Ritvik, Rey",
+      "action": "Ritvik returns after Ankita's Tuesday document verification. Normal Rey/family routine and marriage setup; Ankita privately remembers Chirag.",
+      "visual": "Ritvik home arrival → family routine → Ankita's reflective pause",
+      "knowledge": "Ritvik doesn't know her entire Chirag interaction.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.02",
+      "time": "Tue 20 Oct · 7:30 PM proposed",
+      "people": "Taniya, Dev",
+      "action": "Dev returns; wedding photos, work and their marriage setup. Taniya remembers the incomplete final photograph from Chirag's earlier visit.",
+      "visual": "Dev at home → wedding photo grid → couple talk → unfinished photo",
+      "knowledge": "Dev does not know every detail of Tuesday's encounter.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.03",
+      "time": "Tue 20 Oct · 8:15 PM established",
+      "people": "Shivani, Aditya",
+      "action": "Aditya returns tired. Established dinner, banking/audit humour, marriage memories. Shivani discloses the damaged fastening, not the full Chirag interaction.",
+      "visual": "Doorbell → work bag → dinner → course brochures → evening conversation",
+      "knowledge": "The complete interaction remains private.",
+      "status": "EXISTING"
+    },
+    {
+      "id": "07.04",
+      "time": "Tue 20 Oct · 8:30 PM proposed",
+      "people": "Shreya, Samar, Mahi",
+      "action": "Samar returns. Mahi, boutique responsibilities, their relationship history and Shreya's private memory of Chirag's photography session.",
+      "visual": "Home arrival → Mahi routine → photo memory → couple talk",
+      "knowledge": "Samar doesn't know Shreya's private response to the photo meeting.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.05",
+      "time": "Wed 21 Oct · 7:50–8:10 AM established",
+      "people": "Shivani, Aditya",
+      "action": "Existing breakfast: audit reconciliation, coffee and ordinary jokes; Shivani glances at Chirag's course brochures without messaging him.",
+      "visual": "Laptop audit → coffee → shared joke → brochures",
+      "knowledge": "Continue existing written scene; no rewrite needed.",
+      "status": "EXISTING"
+    },
+    {
+      "id": "07.06",
+      "time": "Wed 21 Oct · ~8–9 AM proposed",
+      "people": "Ankita, Ritvik",
+      "action": "Ritvik reminds Ankita they will visit Shreya and Samar for dinner tonight; invitation was already arranged.",
+      "visual": "Breakfast → short reminder → schedule note",
+      "knowledge": "Dinner is EP08 and is not replayed in EP07.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.07",
+      "time": "Wed 21 Oct · 9:15 AM proposed",
+      "people": "Shreya, Samar",
+      "action": "Samar reminds Shreya that Ankita, Ritvik and Rey are arriving in the evening; she plans the day around hosting.",
+      "visual": "Kitchen → workday plan → dinner preparations",
+      "knowledge": "No new invitation conversation required.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.08",
+      "time": "Wed 21 Oct · 10:30 AM proposed",
+      "people": "Taniya, Vihaan, Laksh, Arjun, Dhruv",
+      "action": "Four familiar college-hostel mentees call Taniya to request help with marketing examination/project work next week.",
+      "visual": "Hostel video tiles → marketing case task → Taniya writes follow-up",
+      "knowledge": "They were already established at Anika's wedding; not a first introduction.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.09",
+      "time": "Wed 21 Oct · ~12 PM proposed recut",
+      "people": "Shivani, Raghav, Rishabh",
+      "action": "At CA office, the two interns ask for additional accounting tutoring. She agrees to show the apartment and study space after work; no Wednesday class.",
+      "visual": "Workbook → request → calendar → directions",
+      "knowledge": "This retimes the prior Monday draft; no second first request.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.10",
+      "time": "Wed 21 Oct · ~5:30–6:15 PM proposed recut",
+      "people": "Shivani, Raghav, Rishabh",
+      "action": "At the apartment door, a folder slips while Shivani handles her bag and keys. Her pallu shifts accidentally, briefly exposing about the upper third of her bust. She concentrates on picking up and properly securing the scattered pages first; roughly 10–20 seconds pass before she adjusts her pallu. Raghav averts his gaze and assists with papers; Rishabh is startled, then looks away. Shivani privately regrets that she did not fix the pallu before the folder. She shows the study space; they leave. No lesson yet.",
+      "visual": "Folder slips → retrieve pages for 10–20 s → secure folder → correct pallu → short orientation → farewell",
+      "knowledge": "Exposure is accidental, not deliberate; Thursday is the first lesson.",
+      "status": "PLANNED"
+    },
+    {
+      "id": "07.11",
+      "time": "Wed 21 Oct · ~6:30 PM proposed",
+      "people": "Shivani, Taniya",
+      "action": "Friends arrange to meet later for wedding-photo follow-up; their conversation and Saturday-lunch invitation are reserved for EP09.",
+      "visual": "Phone coordination → clubhouse plan → two homes",
+      "knowledge": "Each learns the other's private Chirag experience only in EP09.",
+      "status": "PLANNED"
+    }
+  ],
+  "sourceManuscriptsChanged": false
+}
