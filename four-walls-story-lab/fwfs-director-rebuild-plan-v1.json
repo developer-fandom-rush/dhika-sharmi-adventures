@@ -1,0 +1,319 @@
+{
+  "schema": "fwfs.rebuild.editorial.board.v1",
+  "created_at": "2026-11-01",
+  "state": "PROPOSED_UNAPPROVED",
+  "canon_change": false,
+  "title": "FWFS — chronological director board",
+  "subtitle": "Existing Episodes 01–05 remain intact. Proposed recut for Episode 01, and Dhika E02 analysis before FWFS E02–E03 revision.",
+  "sources": {
+    "originalFWFS": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/data/stories/e01_all_seven_parts_continuous_reader_v1.json",
+    "dhika02": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/data/episodes/e02.json",
+    "fwfs02": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/data/stories/fwfs_e02_integrated_reader_data_20261026.json",
+    "fwfs03": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/e03-friday-scenes-manifest.json",
+    "days": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/fwfs-shared-daywise-director-plan-20261029.json",
+    "workingDoc": "https://docs.google.com/document/d/1RUyJ9yuENn6spLa_T85FudEIHXOzWB12ZQFqGdx3Zn4/edit?usp=drivesdk"
+  },
+  "policy": [
+    "Keep all original FWFS prose, existing episode numbers and approvals unchanged until an explicit approval to restructure.",
+    "All tasks are unchecked in source, not canon-approved; local browser checks are personal reviewing notes, not published approvals.",
+    "Original Dhika is reference for cause, sequence, interaction choreography and inner reaction, not a scene-by-scene rewrite requirement.",
+    "Build each woman as a full protagonist; preserve Anika and Sahil as the shared Sharmi/Raj-style couple, four friends’ cross-interactions, husbands, elders, pairs, four devars and common Chirag.",
+    "Record: precise action; what was noticed by whom; spoken vs privately thought; interrupted vs completed event; each person’s knowledge, uncertainty and later consequence.",
+    "No forced invitations, unearned meetings, duplicated shared events, or moved/retroactively inserted intimate milestones."
+  ],
+  "recut": [
+    {
+      "id": "P01",
+      "date": "Sat 17 Oct 2026",
+      "time": "12:20–2:35 PM",
+      "title": "Wedding preparations, compliments and hidden actions",
+      "status": "PROPOSED",
+      "events": [
+        "Courtyard: four friends fix Anika’s entrance; Nikhil and Ankita solve check-in; Shreya teases Ankita after Nikhil’s professional compliment.",
+        "Anika hugs Shivani and comments on her saree; Sahil compliments Shivani; Anika playfully questions both and later reads Shivani’s private reaction.",
+        "Shivani at CA office: Raghav openly compliments her; quieter Rishabh notices her and helps with the audit; both have different approaches.",
+        "Different elders: Mahendra secretly interested in Ankita; Harish in Shreya; Prakash in Shivani; Colonel Virendra interested in all four, favors Taniya.",
+        "1:40 Prakash’s private intrusion at Sinha home leaves a shifted garment hook; 2:20 Mahendra keeps part of misdelivered Ankita laundry; Ankita unaware.",
+        "2 PM Ankita discusses product bug with Karan and Aman, schedules in-person test; Ritvik and Rey home."
+      ],
+      "source": "E01 P01; P02 Ankita/Shivani; P03 Prakash/Mahendra"
+    },
+    {
+      "id": "P02",
+      "date": "Sat 17 Oct 2026",
+      "time": "2:30 PM–night",
+      "title": "Work ride, studio incident, music and first deliveries",
+      "status": "PROPOSED",
+      "events": [
+        "2:30 Shivani’s scooty fails; Raghav and Rishabh offer bike ride; close seating and road jolts produce unexpected contact; Rishabh apologizes, Shivani recalls it later.",
+        "After 3 Ankita at studio: Karan deliberately destabilizes device stand to engineer contact; Aman helps without knowing why stand moved; Ankita lacks complete explanation.",
+        "3:50 Harish handles Shreya’s garment while fetching cable, then leaves it differently positioned after interruption.",
+        "Shreya sings during Aarav/Neel sound check; two men respond differently to her voice and attention.",
+        "Taniya directs Vihaan, Arjun, Dhruv, Laksh on wedding games; Arjun’s compliment, Laksh’s humor, Ira’s observation are separate beats.",
+        "5:15 Colonel Virendra privately interferes with Taniya’s garment during an errand; Prakash interrupts; Taniya unaware.",
+        "6:15 Ankita–Chirag toy-rocket delivery; accidental clothing shift and conversation pause. Ankita later notices missing laundry set.",
+        "7:05 Shivani–Chirag printer supply delivery; a compliment and a later clue on the drying stand."
+      ],
+      "source": "E01 P02 Shreya/Taniya; P03 Harish/Virendra; P04 Ankita/Shivani; P05 Saturday"
+    },
+    {
+      "id": "P03",
+      "date": "Sun 18 Oct 2026",
+      "time": "9:30 AM–1 PM",
+      "title": "Four distinct reactions during Anika wedding day",
+      "status": "PROPOSED",
+      "events": [
+        "9:30 Shivani again notices drying-stand anomaly and later guides Chirag through an application/accounting issue; he sees a different side to her.",
+        "10:15 Ankita follows up missing laundry, asks Chirag why he froze the day before, helps with his form, notices recurring attention.",
+        "Around 11 Taniya’s storeroom props lead to three distinct mishaps with Vihaan, Arjun/Dhruv and Laksh; actions and individual reactions must remain distinguishable.",
+        "Around noon Neel adjusts Shreya’s headset with permission; Aarav guides her fingers on guitar; she remembers each contact differently.",
+        "12:50 Taniya’s household receives Chirag’s cartons/slips while four devars joke; she privately reflects and later notices displaced clothing."
+      ],
+      "source": "E01 P04 Shreya/Taniya; P05 Sunday morning"
+    },
+    {
+      "id": "P04",
+      "date": "Sun 18 Oct 2026",
+      "time": "3:10 PM–night",
+      "title": "Shreya’s two boutique visits, Chirag’s evening ledger",
+      "status": "PROPOSED",
+      "events": [
+        "3:10 Shreya uses step stool to store fabric while Chirag delivers rolls/tape; clothing shifts accidentally; Chirag later compliments earrings and hairstyle.",
+        "6:30 Chirag returns to boutique and helps with materials; Shreya jokes while privately comparing earlier encounters.",
+        "Sunday night Chirag processes four households’ receipts: he remembers their different reactions, but knows nothing about elders’ secret actions.",
+        "New Anika + four friends post-wedding conversation is NOT in original manuscript and requires explicit plot approval."
+      ],
+      "source": "E01 P05 Sunday afternoon/evening"
+    },
+    {
+      "id": "P05",
+      "date": "Mon 19 Oct 2026",
+      "time": "11 AM–night",
+      "title": "Taniya devars cleanup, Ankita and Shivani choose next steps",
+      "status": "PROPOSED",
+      "events": [
+        "11 Taniya at clubhouse cleanup with four devars; Laksh jokes about storeroom mishaps, Arjun teases Chirag, a clipboard handover brings a brief reaction.",
+        "4:10 Ankita gets no satisfactory laundry response and handles Chirag’s future verification visit; she privately chooses how she wants to appear.",
+        "6:35 Shivani reacts to Raghav/Rishabh behaving professionally and schedules Chirag’s brochure visit; chooses a different blouse style.",
+        "Proposed Anika-led group conversation would carry knowledge across the women without inventing shared confessions."
+      ],
+      "source": "E01 P05 Monday; P06 Ankita/Shivani"
+    },
+    {
+      "id": "P06",
+      "date": "Tue 20 Oct 2026",
+      "time": "9:20 AM–around 7 PM",
+      "title": "Four Chirag encounters in precise order",
+      "status": "PROPOSED",
+      "events": [
+        "9:25 Shreya at boutique: photo display and intentionally varied presentation; Chirag gives opinions and reacts; no invented kiss.",
+        "2 PM Taniya at Arora home: photo selection and review; intentional change of presentation, mirror and conversation; meeting ends with departure.",
+        "4:03 Ankita at Bansal home: verification paperwork, intentionally chosen sleeveless kurti/stole aside, observes Chirag’s reaction; no kiss in this scene.",
+        "Around 7 Shivani at Sinha home: course brochures, deliberately chosen blouse; an unexpected fastening issue alters what she planned; she must separate intention from accident."
+      ],
+      "source": "E01 P06; P07 four scenes"
+    }
+  ],
+  "originalE02": [
+    {
+      "id": "D2-01",
+      "when": "Saturday evening, next morning Sunday",
+      "label": "John returns, Dhika’s guilt and marriage baseline",
+      "evidence": "Dhika E02 L005–023",
+      "event": "Dhika sees John at the door and feels sudden guilt after the earlier Chotu encounter. John is exhausted, reunites with their child; marriage history shows a loving couple with different sexual openness and John's enjoyment of her being admired."
+    },
+    {
+      "id": "D2-02",
+      "when": "Sunday morning",
+      "label": "Clothing choice has two motivations",
+      "evidence": "Dhika E02 L024–044",
+      "event": "John encourages less conservative clothes for neighbors’ lunch. Dhika agrees partly due to John's encouragement and partly recalling Chotu’s compliment. John recognizes some men watch her, but does not know her private Chotu reasoning."
+    },
+    {
+      "id": "D2-03",
+      "when": "Sunday lunch",
+      "label": "Uncle’s repeated concealed action and discovery",
+      "evidence": "Dhika E02 L045–070",
+      "event": "Uncle leaves dinner to obtain milk but goes into the bathroom and handles Dhika’s private clothing again. She follows, unexpectedly witnesses the misconduct and his private reaction, withdraws unseen, feels shock and contradictory curiosity, rationalizes his action, and plans to change the milk-handover arrangement."
+    },
+    {
+      "id": "D2-04",
+      "when": "Sunday night",
+      "label": "Concealment and surprising marital initiative",
+      "evidence": "Dhika E02 L071–078",
+      "event": "Dhika does not tell John about Uncle and appears thoughtful. Later she initiates marital intimacy more assertively than her earlier pattern, which John notices. Source does not explicitly verify a single simple cause for every change."
+    },
+    {
+      "id": "D2-05",
+      "when": "Monday noon",
+      "label": "Bantu and Bobby revisit attention; lessons requested",
+      "evidence": "Dhika E02 L079–109",
+      "event": "Bantu compliments Dhika; she remembers Bobby’s earlier ride behavior. Twins request extra physics tuition with Bantu’s hidden motive for proximity. Dhika agrees to Wednesdays 3–4 PM and consults John."
+    },
+    {
+      "id": "D2-06",
+      "when": "Monday after work",
+      "label": "Chotu absent, accident at home, different twin reactions",
+      "evidence": "Dhika E02 L110–135",
+      "event": "Dhika checks on Chotu, learns he is on leave. Twins follow her home. Bobby retrieves key from bag; bag falls and displaces saree pallu. She grabs bag before clothing, worsening the inadvertent exposure. Bobby continues looking; Bantu looks away; both leave awkwardly, and she worries about consequences."
+    },
+    {
+      "id": "D2-07",
+      "when": "Monday night → Tuesday",
+      "label": "Husband told about twins, Tuesday delivery plan",
+      "evidence": "Dhika E02 L136–155",
+      "event": "Dhika tells John about the accidental observation. John laughs then reassures her, privately finding the situation exciting; Dhika is worried. On Tuesday she avoids college, arranges childcare, calls Maami for a delivery and adds ice cream, preparing to see Chotu again. Episode ends before he arrives."
+    }
+  ],
+  "existingFWFS": [
+    {
+      "id": "F2-WED",
+      "when": "Wednesday 21 Oct 2026",
+      "label": "Existing FWFS E02 — one Mehta family dinner",
+      "status": "ALREADY_WRITTEN_REVIEW_ONLY",
+      "events": [
+        "Ankita, Ritvik and Rey visit Shreya, Samar, Mahi and Mahendra at Mehta home.",
+        "Scene 2 Ankita and Samar have a private side-counter observation/attention encounter; Scene 3 Shreya and Ritvik have a kitchen recognition scene.",
+        "Mahendra leaves dinner on a milk errand and Ankita discovers his hidden clothing-related conduct, linking the missing laundry packet.",
+        "Shreya has a separate later discovery; Scenes 9–10 repeat cross-couple encounters with changed behavior; Scenes 11–12 cover marital aftermath.",
+        "Scenes 13–14 include late-night Mahendra actions; the file also contains duplicated S11 source IDs for exit and night sections. All must be audited rather than silently rewritten."
+      ],
+      "source": "FWFS E02 integrated scenes 01–14"
+    },
+    {
+      "id": "F3-TUE",
+      "when": "Tuesday 20 Oct → Wednesday 21 Oct",
+      "label": "Existing FWFS E03 Part 1 — Shivani after Chirag visit",
+      "status": "ALREADY_WRITTEN_REVIEW_ONLY",
+      "events": [
+        "Tuesday about 8:15 PM Shivani welcomes Aditya home after Chirag’s visit and unfastened blouse issue; she does not reveal every part of Chirag encounter.",
+        "Part 1 ends Wednesday about 8:10 AM; the upcoming Taniya invitation / Prakash encounter is reserved for subsequent part, not already performed."
+      ],
+      "source": "data/stories/e03_shivani_part1_tuesday_night_revised_reader.md"
+    },
+    {
+      "id": "F3-FRI",
+      "when": "Friday 23 Oct 2026",
+      "label": "Existing FWFS E03 Part 2 — Shreya and Shivani shared Sinha dinner",
+      "status": "ALREADY_WRITTEN_REVIEW_ONLY",
+      "events": [
+        "Shreya/Samar/Mahi/Mahendra visit Shivani/Aditya at Sinha home, 7:30 PM according to director plan.",
+        "12 saved scenes: arrival, household errand, Harish discovery, Mahendra bathroom interlude, concealment, compliment game and dal accident, Shreya–Aditya conversation, Shreya’s imaginings, Shivani’s discoveries, departure and two couples' nighttime aftermath.",
+        "Scene order exists as 191 lines; episode grouping should be reviewed against the shared timeline before any rewriting."
+      ],
+      "source": "e03 Friday manifest 01–12"
+    },
+    {
+      "id": "F3-SAT",
+      "when": "Saturday 24 Oct 2026",
+      "label": "Existing FWFS E03 Part 3 — Shreya music continuation",
+      "status": "ALREADY_WRITTEN_REVIEW_ONLY",
+      "events": [
+        "Shreya meets Aarav and Neel, arranged Mon/Wed/Fri 7–8 PM lessons. Later meeting and home accident need chronology check before linking to future lessons."
+      ],
+      "source": "data/stories/fwfs_e03_part03_shreya_next_day_approved_20261026.md"
+    }
+  ],
+  "issues": [
+    {
+      "id": "C01",
+      "name": "Freeze original material",
+      "details": "Do not delete, rename, reorder or change old E01–E05 prose/reader, or their approval records. Preserve each source-line ID."
+    },
+    {
+      "id": "C02",
+      "name": "Confirm E01 six-part recut before applying",
+      "details": "Director approves episode boundaries separately; six proposed EP labels are planning aliases, not renumbered canon."
+    },
+    {
+      "id": "C03",
+      "name": "Reconcile Saturday–Tuesday calendar",
+      "details": "Source E01 Saturday→Tuesday mapped to 17–20 Oct 2026 by weekday only; inspect story timestamps, especially Saturday P02 overlapping P03 and Sunday wedding order."
+    },
+    {
+      "id": "C04",
+      "name": "Full Dhika E02 line/action audit",
+      "details": "Study L005–155: John guilt, husband preferences, elder discovery, differing twin reactions, Chotu absence, added ice-cream order and Tuesday hook."
+    },
+    {
+      "id": "C05",
+      "name": "Audit FWFS E02 copied mechanisms",
+      "details": "Check dinner/milk errand/garment discovery/concealment/night scene for near-duplicate pacing; design original causal ensemble alternative without overwriting approved text."
+    },
+    {
+      "id": "C06",
+      "name": "FWFS E02 source integrity",
+      "details": "14-scene reader contains scene-11-exit and scene-11-night with repeated S11-L line labels; verify facts and IDs before a refactor."
+    },
+    {
+      "id": "C07",
+      "name": "E03 episode/part chronology",
+      "details": "FWFS E03 P1 Tue 20 evening, E03 P2 Fri 23 dinner, E03 P3 Sat 24 music; parts span 5 days and need day-wise indexing."
+    },
+    {
+      "id": "C08",
+      "name": "Shared-couple Anika and Sahil story function",
+      "details": "Anika is close to all four; Sahil is common male cross-social reference. Save actual observation, teasing and friend-to-friend knowledge shifts rather than wedding filler."
+    },
+    {
+      "id": "C09",
+      "name": "All four women as complete protagonists",
+      "details": "For each: husband, elder, pair, Chirag, devar, own private intent, observed actions, and relationship consequences. Verify Taniya independent pair is unestablished before naming."
+    },
+    {
+      "id": "C10",
+      "name": "Chirag time/location and simultaneous meetings",
+      "details": "One character with one contiguous day: Sun visits, Monday messages, Tue Shreya 9:25, Taniya 2, Ankita 4:03, Shivani 7. No overlaps or unexplained instant travel."
+    },
+    {
+      "id": "C11",
+      "name": "Husband knowledge and response matrix",
+      "details": "Ritvik, Aditya, Samar, Dev each have their own knowledge, private preferences and distinct reactions. No unsupported mind reading."
+    },
+    {
+      "id": "C12",
+      "name": "Four elders knowledge/observation matrix",
+      "details": "Mahendra/Ankita; Harish/Shreya; Prakash/Shivani; Colonel/Taniya and four-woman interest. Note wardrobe evidence and who actually discovers what."
+    },
+    {
+      "id": "C13",
+      "name": "Four younger-male pair networks",
+      "details": "Shivani Raghav/Rishabh are twins; Ankita Karan/Aman professional pair; Shreya Aarav/Neel music pair. Do not call the latter biological twins. Define Taniya counterpart before drafting."
+    },
+    {
+      "id": "C14",
+      "name": "Four devars and cross-woman scenes",
+      "details": "Vihaan–Taniya; Arjun–Shreya; Dhruv–Shivani; Laksh–Ankita while all four know Taniya from marketing mentoring."
+    },
+    {
+      "id": "C15",
+      "name": "No forced invitations or repeats",
+      "details": "Each guest visit must follow real invitation; one shared family dinner has one time/location, with multiple POVs rather than copies."
+    },
+    {
+      "id": "C16",
+      "name": "Dhika E03–E05 detailed source review",
+      "details": "Source episode by source episode: record who approached, what happened, when, what changed, and where to reinterpret for FWFS."
+    },
+    {
+      "id": "C17",
+      "name": "Dhika E06–E10 detailed source review",
+      "details": "Continue original source through E10 and then lock the new FWFS plot outline before episode rewrite."
+    },
+    {
+      "id": "C18",
+      "name": "Review adult-tension action specificity",
+      "details": "Record attentive gaze, teasing, spoken dialogue, accidental/deliberate actions, private realization, sexual tension and actual intimate milestones without flattening into generic terms."
+    },
+    {
+      "id": "C19",
+      "name": "Approve revised FWFS E02 and E03 scene-by-scene",
+      "details": "Review all existing events and timeline, identify replacement ideas only as proposals, then seek director approval before prose changes."
+    },
+    {
+      "id": "C20",
+      "name": "Approve revised day-wise EP04–EP06 and future dates",
+      "details": "Plot all women and Chirag within same day, then confirm new episode structure and release order."
+    }
+  ]
+}
