@@ -1,0 +1,167 @@
+{
+  "schema": "fwfs.director.plot.ep09-ep10.v1",
+  "title": "FWFS EP09 Wednesday parallel and EP10 Thursday — Director Scene Plan",
+  "status": "PLOT_APPROVED_IN_DIRECTION_SCENE_PROSE_PENDING",
+  "createdOn": "2026-11-01",
+  "numbering": {
+    "EP07": "Tuesday 20 Oct evening to Wednesday 21 Oct daytime: four husbands and invitations",
+    "EP08": "Wednesday 21 Oct 19:32 onward: Ankita + Shreya shared dinner and two nighttime aftermaths",
+    "EP09": "Wednesday 21 Oct, overlapping EP08: Shivani + Taniya friends meeting",
+    "EP10": "Thursday 22 Oct: Ankita/Karan/Aman work + three parallel women’s threads"
+  },
+  "episode09": {
+    "date": "2026-10-21",
+    "start": "19:40 proposed",
+    "end": "20:45 proposed",
+    "location": "Society clubhouse",
+    "characters": [
+      "Shivani",
+      "Taniya"
+    ],
+    "scenes": [
+      {
+        "order": 1,
+        "time": "19:40",
+        "purpose": "Grounded meeting",
+        "plot": "Friends review unfinished Tuesday wedding-photo selections and accounting checklist; rapport is teasing and familiar.",
+        "status": "PROPOSED"
+      },
+      {
+        "order": 2,
+        "time": "19:55",
+        "purpose": "Tuesday comparisons",
+        "plot": "Taniya recounts how Chirag became flustered while holding the phone during her photo selection, and mimics his hesitation. Shivani acknowledges her own brochure and fastening mishap.",
+        "status": "PROPOSED"
+      },
+      {
+        "order": 3,
+        "time": "20:10",
+        "purpose": "Unplanned playful contest",
+        "plot": "They jokingly compare what each believes Chirag noticed and how close he stood. Shivani wins their subjective closeness-and-teasing contest because her fastening incident involved awkward assistance; there is no proven measurement of what Chirag saw or thought.",
+        "status": "DIRECTOR_SELECTED_PROPOSAL"
+      },
+      {
+        "order": 4,
+        "time": "20:20",
+        "purpose": "Contact and availability",
+        "plot": "One of them enquires with the convenience store about Chirag. The shop reports he is on leave on Wednesday. Thursday Ankita's source inquiry becomes confirmation that his leave continues; Friday's return remains untouched.",
+        "status": "DIRECTOR_SELECTED_NEW_BRIDGE"
+      },
+      {
+        "order": 5,
+        "time": "20:30",
+        "purpose": "Consequences and knowledge",
+        "plot": "Taniya privately resolves to earn an equally memorable response when they next meet. Shivani quietly feels protective and possessive of her bond with Chirag. Each now knows what the other CHOSE to disclose about Tuesday; the other two women's Tuesday visits remain unknown.",
+        "status": "DIRECTOR_SELECTED_PROPOSAL"
+      },
+      {
+        "order": 6,
+        "time": "20:40",
+        "purpose": "Saturday invitation",
+        "plot": "Taniya invites Shivani and Aditya for the existing Saturday 24 October 13:00 lunch; Shivani agrees subject to Aditya's availability. This one invitation will not create a duplicate Wednesday lunch.",
+        "status": "PROPOSED_BRIDGE"
+      }
+    ],
+    "knowledgeAfter": {
+      "Shivani": [
+        "her Tuesday Chirag incident",
+        "Taniya's narrated Tuesday photo encounter",
+        "shop says Chirag on leave Wednesday"
+      ],
+      "Taniya": [
+        "her Tuesday encounter",
+        "Shivani's narrated Tuesday blouse fastening encounter",
+        "shop says Chirag on leave Wednesday"
+      ],
+      "Ankita": "Unaware of their shared Wednesday chat.",
+      "Shreya": "Unaware of their shared Wednesday chat.",
+      "Chirag": "Not contacted directly during the friendship exchange; his view is not asserted."
+    },
+    "continuity": [
+      "EP09 runs in parallel to EP08 Ankita + Shreya dinner; no overlapping characters between the two events.",
+      "Any reenactment is a comic imitation of pauses/gestures, not inventing a second clothing incident.",
+      "The friendship contest is subjective. No one has objective footage or access to Chirag's thoughts.",
+      "The Wednesday shop-leave report is a newly proposed bridge; existing Thursday leave remains written."
+    ],
+    "sourceLinks": [
+      "E01 P07 Taniya and Shivani Chirag encounters",
+      "E03 Shivani Part 1 Tue night",
+      "E05 Saturday Three Gazes"
+    ]
+  },
+  "episode10": {
+    "date": "2026-10-22",
+    "main": "Ankita + Karan + Aman: office freelance project request then brief home orientation",
+    "ankita": {
+      "status": "EXISTING_WRITTEN_SEQUENCE_PRESERVE",
+      "source": "data/stories/fwfs_e02_part03_ankita_next_day_reader_20261026.md L079–150",
+      "order": [
+        {
+          "time": "~12:00",
+          "sourceLines": "L079–105",
+          "event": "Karan and Aman ask Ankita for independent freelance UX/product design help; she agrees to convenient after-office sessions, aiming for Monday."
+        },
+        {
+          "time": "After office",
+          "sourceLines": "L106–109",
+          "event": "Thursday short home-location / setup orientation is agreed; Ankita tells Ritvik."
+        },
+        {
+          "time": "En route home",
+          "sourceLines": "L110–115",
+          "event": "Ankita asks shop about Chirag and hears he is on leave. With proposed Wednesday bridge, this confirms leave continuing."
+        },
+        {
+          "time": "At apartment",
+          "sourceLines": "L116–121",
+          "event": "Karan and Aman accompany Ankita to her door; Aman helps retrieve her keys and they enter for a quick orientation."
+        },
+        {
+          "time": "Inside",
+          "sourceLines": "L122–134",
+          "event": "Ankita's bag slips, pulling the saree drape unexpectedly. Her colleagues notice and react awkwardly; she restores her clothing, and they leave. This is an accident, not an engineered reveal."
+        },
+        {
+          "time": "Later night",
+          "sourceLines": "L135–150",
+          "event": "Ankita is unsettled and tells Ritvik; next morning her thoughts turn toward Chirag."
+        }
+      ],
+      "restrictions": [
+        "This is not Thursday's first paid working session; Monday is the already-stated starting target.",
+        "Preserve the two men's different reactions without inventing further physical contact.",
+        "No new direct Chirag scene on Thursday; shop enquiry only.",
+        "Do not import a separate Saturday Karan/Aman first session that would contradict the current source."
+      ]
+    },
+    "parallelPlots": {
+      "Shreya": {
+        "status": "PROPOSED",
+        "plot": "Thursday notices intimate garments missing from shared laundry/washing area; does not know Mahendra's conduct or whereabouts. A short note to Aarav/Neel about Saturday music meeting can be added without moving the Saturday formal lesson agreement.",
+        "constraint": "Wednesday saved Scene14 ends with Mahendra concealing Shreya's items in his cupboard; no unshown return or residue discovery."
+      },
+      "Shivani": {
+        "status": "PROPOSED_REDATE",
+        "plot": "Wednesday office request and short home orientation with Raghav/Rishabh; Thursday after office private accounting lesson at home, start and finish with a clear practical topic.",
+        "constraint": "Old source-close draft records request on Monday 26 with a future Wednesday lesson; moving dates requires reconciling the draft before calling this canon."
+      },
+      "Taniya": {
+        "status": "PROPOSED",
+        "plot": "Thursday society-document visit to Colonel Virendra with her father-in-law Prakash, grounded in post-wedding committee follow-up. Distinguish it from an optional Sunday tea invitation; if both retained, give Sunday a separate purpose.",
+        "constraint": "Prakash is Dev's father and Taniya's father-in-law. Colonel is not her father-in-law. Wed friendship meeting leads to Saturday lunch; do not overwrite it."
+      }
+    },
+    "sources": [
+      "FWFS E02 P3 L079–150",
+      "FWFS E02 integrated Wednesday Scene14",
+      "Shivani E05 P2 L079–121",
+      "Taniya Colonel + four devar director brief"
+    ]
+  },
+  "reviewState": {
+    "savedPlot": true,
+    "canonProseRewritten": false,
+    "episode08ManuscriptModified": false,
+    "weekLaterMilestonesUntouched": true
+  }
+}
