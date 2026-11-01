@@ -65,6 +65,7 @@ fetch("./fwfs-chirag-tuesday-continuity-v2.json",{cache:"no-store"}).then(r=>{if
     card.appendChild(node("div","muted","EXISTING: "+v.onPage));
     card.appendChild(node("p","","PROPOSED ENTRY STATE: "+v.chiragEntering));
     card.appendChild(node("p","","RISING MOMENT: "+v.concreteEscalation));
+    card.appendChild(node("p","","PHYSICAL / OBSERVABLE STEP (PROPOSED): "+v.physical));
     card.appendChild(node("p","muted","EXIT / CARRY-FORWARD: "+v.chiragLeaving));
     const details=node("details","");
     const summary=node("summary","","Full staging, duration and knowledge contrast");
