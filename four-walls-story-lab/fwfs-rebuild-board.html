@@ -12,6 +12,8 @@
 <section><div class="bar"><h2>Proposed E01 → Six Day-Wise Episodes</h2><span class="flag">NOT APPLIED TO CANON</span></div><p class="list-note">Dates inferred by placing original Saturday–Tuesday on 17–20 Oct 2026; verify before finalisation. Click a proposed episode for its exact event order.</p><div class="grid" id="recut"></div></section>
 <section><h2>Dhika Episode 02 — Source Event Study</h2><p class="list-note">Complete event groups L005–155, from original source. These are source chronology, not FWFS scene approvals.</p><div class="grid" id="dhika"></div></section>
 <section><h2>Existing FWFS E02 and E03 — Events to Reconcile</h2><p class="list-note">Real saved episode data, separated from suggestions. Watch for copied dramatic structure, repeated scenes and day gaps.</p><div class="grid" id="existing"></div></section>
+<section><h2>Copy-pattern evidence — why FWFS E02 needs revision</h2><p class="list-note">All three texts use the same original Dhika E02 L079–150 structure. Source evidence is listed for comparison, not for changing approved prose now.</p><div class="grid" id="copyEvidence"></div></section>
+<section><div class="bar"><h2>Following day-wise episodes EP07–EP10</h2><span class="flag">PLANNING ALIASES ONLY</span></div><p class="list-note">These are placements of EXISTING later stories; not newly approved episode numbers.</p><div class="grid" id="nextEpisodes"></div></section>
 <section><h2>Verified source records</h2><div class="sources" id="sources"></div></section>
 <footer>FWFS Director Rebuild Board · v1 · 01 Nov 2026 · No previously written manuscripts changed. Full discussion continues through original Dhika E10 before any episode rewriting.</footer>
 </main><script>
@@ -57,6 +59,8 @@ fetch("./fwfs-director-rebuild-plan-v1.json",{cache:"no-store"}).then(r=>{if(!r.
   plan=data;renderTasks();for(const x of data.recut)$("recut").appendChild(makeCard(x,"recut"));
   for(const x of data.originalE02)$("dhika").appendChild(makeCard(x,"dhika"));
   for(const x of data.existingFWFS)$("existing").appendChild(makeCard(x,"existing"));
+  for(const x of data.nextEpisodes||[])$("nextEpisodes").appendChild(makeCard(x,"recut"));
+  for(const x of data.copyEvidence||[]){const box=node("article","card");box.appendChild(node("div","tag",x.ref));box.appendChild(node("p","",x.event));$("copyEvidence").appendChild(box);}
   for(const [key,url]of Object.entries(data.sources)){const a=node("a","",key);a.href=url;a.target="_blank";a.rel="noopener noreferrer";$("sources").appendChild(a);}
 }).catch(e=>{const p=node("div","empty","Could not load the planned board data: "+e.message);$("todo").appendChild(p);});
 })();
