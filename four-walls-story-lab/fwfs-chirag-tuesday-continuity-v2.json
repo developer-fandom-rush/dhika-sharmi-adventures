@@ -33,7 +33,10 @@
       "chiragLeaving": "First persistent personal preoccupation of the day; remembers the contrasting photos and Shreya noticing his reaction.",
       "womanKnowledge": "Shreya observes only her own meeting and interprets his visible reaction in that context.",
       "readerHook": "He is scheduled to visit Taniya next. Reader carries the unfinished morning memory forward.",
-      "sceneLabel": "WRITTEN BASE + UNWRITTEN DURATION / POV BRIDGE"
+      "sceneLabel": "WRITTEN BASE + UNWRITTEN DURATION / POV BRIDGE",
+      "stage": "01 · First surprise",
+      "physical": "Chirag’s gaze, changed posture and loss of banter make his attraction visible during Shreya’s photo work. This is the morning baseline for all later comparisons.",
+      "choice": "Shreya sees a recognisable physical and conversational change rather than just receiving a generic compliment."
     },
     {
       "order": 2,
@@ -50,7 +53,10 @@
       "chiragLeaving": "Second encounter adds to a continuous sense of anticipation. Leaving before the final photo is an active consequence, not a reset.",
       "womanKnowledge": "Taniya sees a heightened reaction and may assume her own teasing created it. She does not know the Shreya event.",
       "readerHook": "Chirag has to move on to Ankita's document-verification appointment, carrying both earlier experiences.",
-      "sceneLabel": "WRITTEN BASE + UNWRITTEN SAME-DAY COMPARISON"
+      "sceneLabel": "WRITTEN BASE + UNWRITTEN SAME-DAY COMPARISON",
+      "stage": "02 · Second exposure to unexpected attention",
+      "physical": "At Taniya’s photo review the earlier memory makes Chirag quicker to respond; breath, body language and visible self-consciousness become harder to conceal. Taniya can read the change without knowing its earlier cause.",
+      "choice": "Taniya actively notices that her teasing has an effect; reader recognises the additional morning context."
     },
     {
       "order": 3,
@@ -67,7 +73,10 @@
       "chiragLeaving": "Practical verification gets done, but his brief goodbye reveals that his composure has not returned to its morning level.",
       "womanKnowledge": "Ankita can infer only what Chirag shows in her room. His earlier Tuesday encounters remain unknown to her.",
       "readerHook": "One last visit remains; anticipation now precedes his arrival at Shivani's home.",
-      "sceneLabel": "WRITTEN BASE + UNWRITTEN COMPARISON / EXIT TRANSITION"
+      "sceneLabel": "WRITTEN BASE + UNWRITTEN COMPARISON / EXIT TRANSITION",
+      "stage": "03 · Concealment under scrutiny",
+      "physical": "At Ankita’s document check, Chirag tries to remain task-focused and subtly conceal visible attraction; repeated attention and posture changes betray his distraction. The reaction is influenced by Shreya plus Taniya, not invented as a fresh start.",
+      "choice": "Ankita confidently interprets the response as being about her; the reader knows why the intensity is already high."
     },
     {
       "order": 4,
@@ -84,7 +93,10 @@
       "chiragLeaving": "Four separate encounters, one combined unresolved memory. After he leaves, Shivani's Aditya scene begins at 8:15 PM.",
       "womanKnowledge": "Shivani sees only his response and her own unexpected incident; she does not know the earlier three visits.",
       "readerHook": "A short Chirag end-of-day reflection can connect the four encounters without revealing their secrets to the other women.",
-      "sceneLabel": "WRITTEN BASE + UNWRITTEN FINAL-POV WRAP"
+      "sceneLabel": "WRITTEN BASE + UNWRITTEN FINAL-POV WRAP",
+      "stage": "04 · Most disrupted composure",
+      "physical": "At Shivani’s visit, accumulated anticipation makes his reactions less easy to hide. Her blouse-fastening problem brings surprising proximity; Chirag has difficulty responding normally and abruptly exits. Do not treat additional intimate contact as already written.",
+      "choice": "Shivani sees his intense response but not the day's earlier buildup; his withdrawal ends the shared-day arc."
     }
   ],
   "proposedTravelWindows": [
@@ -136,5 +148,6 @@
     "At the final exit, summarize Chirag's four distinct memories and what he has learned, without any woman suddenly learning another's private scene."
   ],
   "nextEpisode": "HOLD — FWFS EP07 / Dhika E02 mapping resumes only after Tuesday's corrected continuity is reviewed.",
-  "approvalNote": "No old episode prose, original source, or saved approvals were modified. v2 is an editable proposed planning record."
+  "approvalNote": "No old episode prose, original source, or saved approvals were modified. v2 is an editable proposed planning record.",
+  "heatPolicy": "Story design: cumulative memory AND mounting physical attraction across Tuesday, with distinct visible tells in each encounter. Each later visit begins with the reader aware of the earlier visits; do not narrate a reset. Proposed responses are dramaturgy, not medical measurements."
 }
