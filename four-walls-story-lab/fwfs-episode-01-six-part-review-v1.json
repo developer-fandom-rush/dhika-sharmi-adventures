@@ -1,0 +1,457 @@
+{
+  "schema": "fwfs.episode-01.six-part-director-review.v1",
+  "title": "FWFS EPISODE 01 — Six-Part Chronological Review & Visual Action Board",
+  "status": "SIX-PART_REVIEW_SAVED_NOT_CANON_LOCKED",
+  "dates": "17–20 October 2026",
+  "episodeNumbering": "Exactly six parts within FWFS Episode 01. Episode 02 starts Wednesday 21 October 2026.",
+  "sourcePolicy": "Existing E01 original manuscripts remain unchanged. Plot cards record existing scene actions; some Chirag links and end times are explicitly proposed. This is an action storyboard, not generated artwork or replacement prose.",
+  "parts": [
+    {
+      "id": "P01",
+      "date": "Saturday 17 Oct 2026",
+      "range": "12:20–2:20 PM",
+      "title": "The Wedding Setup & Four Hidden Fault Lines",
+      "theme": "Four friends reconnect around Anika's wedding; work and family relationships open; secrets begin outside their knowledge.",
+      "scenes": [
+        {
+          "id": "01.01",
+          "time": "12:20 PM",
+          "people": "Ankita, Shivani, Shreya, Taniya, Anika (voice note)",
+          "location": "The Courtyard entrance",
+          "action": "Floral arch blocks the guest route. Four friends argue lightly, solve the position/entry layout, divide wedding responsibilities. Anika's later voice note prioritises easy guest access over decorations.",
+          "visual": "Wide entrance shot → misaligned floral arch → four women in a working group → Anika's audio-message screen.",
+          "knowledge": "All four know the venue issue; no one knows what their older male acquaintances later do.",
+          "source": "FWFS-E01-P01-L001–055",
+          "status": "EXISTING"
+        },
+        {
+          "id": "01.02",
+          "time": "After arch correction, before 2:20",
+          "people": "Ankita, Nikhil, Shreya",
+          "location": "Wedding QR check-in desk",
+          "action": "Nikhil's digital registration shows duplicate/pending entries after refresh; Ankita works through the bug with him. Shreya notices the professional attention and teases Ankita.",
+          "visual": "Close shot QR scanner / repeated guest row → Ankita and Nikhil on screen → Shreya observing from side.",
+          "knowledge": "Ankita treats Nikhil's attention as professional first; this is not a substitute for the unrelated Karan/Aman thread.",
+          "source": "FWFS-E01-P02-A-L001–059",
+          "status": "EXISTING"
+        },
+        {
+          "id": "01.03",
+          "time": "Saturday around noon",
+          "people": "Shivani, Anika, Sahil",
+          "location": "Bridal room",
+          "action": "Anika welcomes Shivani, teases her about her audit expression and compliments her sea-green saree. Sahil joins and also compliments her; Anika notices their response.",
+          "visual": "Bridal-room doorway → Anika–Shivani hug → Sahil enters → Anika scans their reactions.",
+          "knowledge": "Anika and Sahil are actual shared-couple characters, not a later invented invitation; Shivani knows only this exchange.",
+          "source": "FWFS-E01-P02-S-L001–052",
+          "status": "EXISTING"
+        },
+        {
+          "id": "01.04",
+          "time": "Early afternoon",
+          "people": "Shivani, Raghav, Rishabh",
+          "location": "CA office",
+          "action": "Shivani's accounting review establishes twins' different personalities: Raghav is openly complimentary and playful, Rishabh quieter but observant.",
+          "visual": "Office workbook and audit sheet close-up → Raghav speaks → Rishabh's brief restrained reaction.",
+          "knowledge": "Their professional connection pre-dates the Saturday scooter encounter.",
+          "source": "FWFS-E01-P02-S-L001–052",
+          "status": "EXISTING"
+        },
+        {
+          "id": "01.05",
+          "time": "~1:40 PM",
+          "people": "Prakash; Shivani absent",
+          "location": "Sinha residence, private laundry area",
+          "action": "Prakash comes for wedding seating notes, privately violates Shivani's clothing privacy and returns the garment to a different hook after interruption.",
+          "visual": "Empty corridor and laundry hook → Harish calls from hall → altered hook remains as a later clue.",
+          "knowledge": "Reader knows; Shivani does not. Non-consensual privacy intrusion is not an invitation or established reciprocation.",
+          "source": "E01 P03 Prakash P3-P-L001–006",
+          "status": "EXISTING"
+        },
+        {
+          "id": "01.06",
+          "time": "2:00 PM, before studio test",
+          "people": "Ankita, Karan, Aman; Ritvik, Rey",
+          "location": "Remote review and Bansal household",
+          "action": "Ankita reviews the product test build with Karan/Aman, while her normal family relationship with Ritvik and Rey is present; she heads to the planned studio test.",
+          "visual": "Phone notification / shared build screen → bag and home exit → project-test handoff.",
+          "knowledge": "The test has a real work reason; Karan's later manipulation is not known to Ankita or Aman.",
+          "source": "E01 P02 Ankita; E01 P04 Ankita",
+          "status": "EXISTING"
+        },
+        {
+          "id": "01.07",
+          "time": "2:20 PM",
+          "people": "Mahendra; Ankita absent",
+          "location": "Mehta residence",
+          "action": "Ankita's laundry is delivered to the wrong house. Mahendra privately violates her privacy, withholds the intimate clothing and returns only the remainder when an attendant collects the packet.",
+          "visual": "Mislabeled parcel at door → label close-up → incomplete parcel handed back.",
+          "knowledge": "Reader knows who held the missing items; Ankita has not received this information.",
+          "source": "E01 P03 Mahendra P3-M-L001–006",
+          "status": "EXISTING"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "date": "Saturday 17 Oct 2026",
+      "range": "2:30 PM–night",
+      "title": "The First Distinct Encounters",
+      "theme": "Four separate professional/family tracks create personal reactions; first Chirag deliveries are in distinct homes.",
+      "scenes": [
+        {
+          "id": "02.01",
+          "time": "2:30 PM",
+          "people": "Shivani, Raghav, Rishabh",
+          "location": "CA office parking → scooter/bike ride",
+          "action": "Shivani's scooter won't start. Raghav and Rishabh offer a ride; awkward road jolts produce unexpected closeness. Rishabh apologises; Shivani revisits the memory afterward.",
+          "visual": "Scooter dashboard dead-click → three people arrange the ride → road bump → Shivani alone in lift.",
+          "knowledge": "The twins' reactions differ; Shivani has no reason to share every personal detail.",
+          "source": "E01 P04 Shivani P4-SHIVANI-001–013",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.02",
+          "time": "After 3 PM",
+          "people": "Ankita, Karan, Aman",
+          "location": "Product studio",
+          "action": "Karan intentionally disturbs a device stand to bring about proximity. Aman catches/supports Ankita during the problem without knowing Karan's deliberate action. Work test continues.",
+          "visual": "Tabletop prototype and unstable stand → Aman reacts → Karan looks on → Ankita restores professional posture.",
+          "knowledge": "Reader may know Karan caused the instability; Ankita and Aman don't have that evidence.",
+          "source": "E01 P04 Ankita P4-ANKITA-001–013",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.03",
+          "time": "~3:50 PM",
+          "people": "Harish; Shreya absent",
+          "location": "Mehta residence",
+          "action": "While fetching a sound cable, Harish privately handles Shreya's clothing without permission. An interruption causes him to return it improperly.",
+          "visual": "Sound cable route → laundry/wardrobe detail → interruption from doorway → displaced hanger clue.",
+          "knowledge": "Shreya is at rehearsal and is unaware of what happened.",
+          "source": "E01 P03 Harish P3-H-L001–006",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.04",
+          "time": "Afternoon sound check",
+          "people": "Shreya, Aarav, Neel",
+          "location": "Wedding lawn stage",
+          "action": "Aarav's guitar and Neel's sound console need coordination; Shreya contributes singing and gets reactions to her musical ability rather than only appearance.",
+          "visual": "Guitar strings → mixing console → Shreya at mic → different responses from two musicians.",
+          "knowledge": "This is a genuine musical interest that motivates Sunday's follow-up.",
+          "source": "E01 P02 Shreya FWFS-E01-P02-SH-L001–039",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.05",
+          "time": "Late afternoon",
+          "people": "Taniya, Vihaan, Arjun, Dhruv, Laksh, Ira",
+          "location": "Clubhouse games table",
+          "action": "Taniya cuts 36 proposed wedding-game cards to 12 and delegates specific practical tasks. Laksh jokes, Arjun compliments, Vihaan coordinates, Dhruv checks rules, Ira observes.",
+          "visual": "Overhead shot game cards and marker pens → five adults around table → timer test → Ira smiles.",
+          "knowledge": "All four men are already familiar to Taniya via marketing mentoring; do not invent introductions.",
+          "source": "E01 P02 Taniya FWFS-E01-P02-T-L001–076",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.06",
+          "time": "5:15 PM",
+          "people": "Colonel Virendra; Taniya absent",
+          "location": "Arora residence",
+          "action": "Colonel enters to collect the wedding games register, then privately violates Taniya's clothing privacy. Prakash calls out; the item is put back differently.",
+          "visual": "Register on side table → private diversion → corridor call → altered fold remains.",
+          "knowledge": "Taniya has no knowledge of this private act; it must not be treated as consent.",
+          "source": "E01 P03 Virendra P3-V-L001–006",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.07",
+          "time": "6:15 PM",
+          "people": "Ankita, Ritvik, Rey, Chirag",
+          "location": "Bansal Apartment",
+          "action": "Rey's toy-rocket batteries arrive through Chirag. He jokes with the child; Ankita bends to collect a wire and her clothing shifts unintentionally, causing an awkward pause. After Chirag leaves, she discovers the laundry set is missing.",
+          "visual": "Rey's toy rocket on floor → handoff of batteries → short awkward silence → missing compartment in parcel.",
+          "knowledge": "Chirag knows nothing about Mahendra's concealed action; Ankita connects only the missing laundry to the parcel.",
+          "source": "E01 P05 Ankita FWFS-E01-P5-M-L001–027",
+          "status": "EXISTING"
+        },
+        {
+          "id": "02.08",
+          "time": "7:05 PM",
+          "people": "Shivani, Chirag",
+          "location": "Sinha Apartment",
+          "action": "Chirag delivers printer labels and file clips. He compliments her saree; she reaches for a high cabinet file, notices his pause, and later spots a different arrangement on the laundry stand.",
+          "visual": "File folders on dining table → delivery receipt → upper-cabinet reach → hook comparison.",
+          "knowledge": "Reader knows Prakash altered the garment, but neither Shivani nor Chirag does.",
+          "source": "E01 P05 Shivani FWFS-E01-P5-M-L028–049",
+          "status": "EXISTING"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "date": "Sunday 18 Oct 2026",
+      "range": "9:30 AM–1:00 PM",
+      "title": "Wedding-Day Reactions & Competing Attention",
+      "theme": "Wedding responsibilities continue while each woman reinterprets her own separate encounters.",
+      "scenes": [
+        {
+          "id": "03.01",
+          "time": "9:30 AM",
+          "people": "Shivani, Aditya, Chirag",
+          "location": "Sinha Apartment",
+          "action": "Shivani notices the shifted drying-stand item but assumes ordinary carelessness. After Aditya leaves for the venue, Chirag brings an invoice/notebook; she helps with accounting/application entries.",
+          "visual": "Drying rack close-up → Aditya heading out → notebook at dining table → Chirag listens.",
+          "knowledge": "Shivani does not discover Prakash's secret; Chirag sees her professional competence differently.",
+          "source": "E01 P05 Shivani FWFS-E01-P5-M-L050–079",
+          "status": "EXISTING"
+        },
+        {
+          "id": "03.02",
+          "time": "10:15 AM",
+          "people": "Ankita, Rey, Chirag",
+          "location": "Bansal Apartment",
+          "action": "Ankita sends a laundry complaint, then receives Chirag with replacement rocket batteries. She asks why he grew silent Saturday and later helps explain his online form.",
+          "visual": "Laptop complaint status → Rey and rocket → phone application form → a noticed glance.",
+          "knowledge": "Chirag knows his own Saturday pause; Ankita still does not know Mahendra kept her garments.",
+          "source": "E01 P05 Ankita FWFS-E01-P5-M-L080–111",
+          "status": "EXISTING"
+        },
+        {
+          "id": "03.03",
+          "time": "Around 11 AM",
+          "people": "Taniya, Vihaan, Arjun, Dhruv, Laksh",
+          "location": "Wedding storeroom",
+          "action": "Props and wedding materials create several distinct accidents, including a caught pallu and group stumble. Vihaan, Arjun, Dhruv and Laksh each react in different ways rather than duplicating a scene.",
+          "visual": "Dim storeroom → stacked frames → snag at a hook → staggered help and a fall → aftermath outside.",
+          "knowledge": "Different men have different knowledge of their own brief contacts; Taniya remains in command of the task.",
+          "source": "E01 P04 Taniya P4-TANIYA-001–017",
+          "status": "EXISTING"
+        },
+        {
+          "id": "03.04",
+          "time": "Almost noon",
+          "people": "Shreya, Aarav, Neel",
+          "location": "Courtyard music rehearsal",
+          "action": "Neel asks permission before adjusting Shreya's headset; Aarav guides her first guitar chord. Her attention to music and the differences between both men persist after they part.",
+          "visual": "Headset close-up → Neel awaits assent → Aarav at guitar fretboard → Shreya exits thinking.",
+          "knowledge": "Their music roles, personalities and interactions are distinct from Taniya's four devars and Shivani's twins.",
+          "source": "E01 P04 Shreya P4-SHREYA-001–009",
+          "status": "EXISTING"
+        },
+        {
+          "id": "03.05",
+          "time": "12:50 PM",
+          "people": "Taniya, Vihaan, Arjun, Dhruv, Laksh, Chirag",
+          "location": "Arora Apartment",
+          "action": "Four young men help Taniya check props after the storeroom work. Chirag delivers cartons and slips. Laksh teases; Taniya notices Chirag fall quiet and later spots an incorrectly folded personal item.",
+          "visual": "Clipboard and cardboard cartons → crowded living room banter → Chirag's momentary pause → misplaced fabric clue.",
+          "knowledge": "Reader knows Colonel's Saturday secret; Taniya does not. Chirag does not know the elder's activity.",
+          "source": "E01 P05 Taniya FWFS-E01-P5-M-L112–152",
+          "status": "EXISTING"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "date": "Sunday 18 Oct 2026",
+      "range": "3:10 PM–night",
+      "title": "Shreya’s Boutique & Chirag’s Four-Household Memory",
+      "theme": "One woman gets two same-day visits; Chirag himself later recognises his four different household dynamics.",
+      "scenes": [
+        {
+          "id": "04.01",
+          "time": "3:10 PM",
+          "people": "Shreya, Chirag, boutique assistant",
+          "location": "Mehta Boutique",
+          "action": "Chirag delivers fabric rolls, tape and covers. Shreya uses a step-stool to reach storage; an unplanned clothing adjustment briefly changes the mood. He later compliments her earrings and hairstyle.",
+          "visual": "Boutique roll rack → step-stool → handoff of fabric roll → Shreya notices an awkward pause.",
+          "knowledge": "Aarav–Neel music events are separate from Chirag's boutique visit; Shreya has her own interpretation.",
+          "source": "E01 P05 Shreya FWFS-E01-P5-M-L153–188",
+          "status": "EXISTING"
+        },
+        {
+          "id": "04.02",
+          "time": "6:30 PM",
+          "people": "Shreya, Chirag",
+          "location": "Mehta Boutique second visit",
+          "action": "Chirag comes back for leftover packaging materials. Shreya has him hold ribbons, they joke about her long day, and he speaks appreciatively about her music.",
+          "visual": "Boutique after-hours lighting → ribbon pull / packaging → brief look → Shreya returns to work.",
+          "knowledge": "This is a second visit, not a duplicate first delivery. It leaves an unresolved question for Shreya.",
+          "source": "E01 P05 Shreya FWFS-E01-P5-M-L189–228",
+          "status": "EXISTING"
+        },
+        {
+          "id": "04.03",
+          "time": "Sunday night",
+          "people": "Chirag",
+          "location": "Convenience store closing counter",
+          "action": "At closing, Chirag sorts receipts for Bansal, Sinha, Mehta and Arora. He remembers different awkward pauses at the four homes, but knows nothing about hidden clothing/privacy violations.",
+          "visual": "Four labelled receipts in one frame → Chirag pauses → store lights out.",
+          "knowledge": "The reader sees one continuous man who recalls four different women; no one else hears this thought.",
+          "source": "E01 P05 Closing FWFS-E01-P5-M-L229–232",
+          "status": "EXISTING"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "date": "Monday 19 Oct 2026",
+      "range": "11:00 AM–night",
+      "title": "Anticipation Becomes Deliberate Choice",
+      "theme": "Taniya’s group cleanup; Ankita and Shivani consciously set up their Tuesday meetings.",
+      "scenes": [
+        {
+          "id": "05.01",
+          "time": "11 AM",
+          "people": "Taniya, Vihaan, Arjun, Dhruv, Laksh, Chirag",
+          "location": "Clubhouse after-wedding cleanup",
+          "action": "Taniya assigns work to her four mentees; Laksh jokes about the previous day, Arjun's compliments and a clipboard handoff bring different reactions. Chirag arrives as a practical helper.",
+          "visual": "Wide hall with boxes → Taniya clipboard → four young men at separate tasks → delivery handoff.",
+          "knowledge": "Their ongoing mentoring is established; this is not a new meeting or new approval of further intimate events.",
+          "source": "E01 P05 Taniya FWFS-E01-P5-M-L233–280",
+          "status": "EXISTING"
+        },
+        {
+          "id": "05.02",
+          "time": "4:10 PM",
+          "people": "Ankita, Chirag (message), Ritvik/Rey context",
+          "location": "Bansal Apartment",
+          "action": "After three unhelpful laundry replies, Ankita gets Chirag's verification query. She schedules Tuesday and privately chooses a sleeveless blue kurti, partly to test his earlier attention.",
+          "visual": "Laptop 'investigating' emails → verification text → wardrobe mirror → Ankita sends invitation for work.",
+          "knowledge": "She does not tell Ritvik her full private interpretation; the missing laundry remains unresolved.",
+          "source": "E01 P06 Ankita P6-1-001–017",
+          "status": "EXISTING"
+        },
+        {
+          "id": "05.03",
+          "time": "6:35 PM",
+          "people": "Shivani, Chirag (message), Aditya",
+          "location": "Sinha Apartment",
+          "action": "Work with Raghav/Rishabh is professional despite Saturday awkwardness. Chirag asks about course brochures; Shivani schedules Tuesday 7 PM and chooses a blouse she normally would not wear for a courier call. An old fastening weakness exists.",
+          "visual": "Audit workbook → Chirag message on phone → wardrobe with blouse → mirror → Aditya conversation.",
+          "knowledge": "She deliberately chooses appearance, not the later break; Aditya does not know the complete intention.",
+          "source": "E01 P06 Shivani P6-2-001–017",
+          "status": "EXISTING"
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "date": "Tuesday 20 Oct 2026",
+      "range": "9:20 AM–8:15 PM",
+      "title": "One Chirag, Four Women — Cumulative Finale",
+      "theme": "One uninterrupted character history. Four distinct visits with increasingly remembered attention; no unexplained reset; highest EP01 Chirag escalation but not the later series' final milestone.",
+      "scenes": [
+        {
+          "id": "06.01",
+          "time": "9:20 AM",
+          "people": "Shreya",
+          "location": "Mehta Boutique prep",
+          "action": "Shreya prepares the collection shoot. She looks at a formal drape and a second chosen styling, remembering Chirag's earlier pauses. Aarav/Neel's music messages remain a separate background thread.",
+          "visual": "Backdrop / lighting checklist → two drape positions in mirror → Shreya chooses second → Chirag at entrance.",
+          "knowledge": "Her styling choice is intentional, not a wardrobe accident.",
+          "source": "E01 P06 Shreya P6-3-001–015",
+          "status": "EXISTING"
+        },
+        {
+          "id": "06.02",
+          "time": "9:25 AM–10:55 AM (proposed exit)",
+          "people": "Shreya, Chirag",
+          "location": "Mehta Boutique",
+          "action": "Chirag performs receipt/backdrop work and photographs two looks. Their usual banter shifts as he responds strongly to the second presentation. He completes the photographs, hands back the phone and leaves.",
+          "visual": "Two-photo comparison → uncertain pause → Shreya sees his changed composure → exit shot.",
+          "knowledge": "This is the FIRST Tuesday Chirag encounter; what he experienced must stay in his memory for Taniya later.",
+          "source": "E01 P07 Shreya FWFS-E01-P7-S-V2-001–039 · cumulative V2",
+          "status": "EXISTING_PLUS_PROPOSED_BRIDGE"
+        },
+        {
+          "id": "06.03",
+          "time": "12:40 PM",
+          "people": "Taniya",
+          "location": "Arora Apartment prep",
+          "action": "Taniya sorts wedding photos with Dev at work and Ira asking for an album shortlist. She books a 2 PM decor-sheets pickup and chooses how to present herself for a photograph review.",
+          "visual": "Photo grid showing game-card mishaps → message confirming 2 PM → mirror and chosen outfit.",
+          "knowledge": "Taniya remembers only her own Sunday/Monday Chirag meetings; she does not know Shreya's morning visit.",
+          "source": "E01 P06 Taniya P6-4-001–022",
+          "status": "EXISTING"
+        },
+        {
+          "id": "06.04",
+          "time": "2:00–3:00 PM (proposed exit)",
+          "people": "Taniya, Chirag",
+          "location": "Arora Apartment",
+          "action": "Chirag reviews pictures and collects decoration sheets. Taniya's teasing and deliberate presentation produce a different, more awkward response. He does not finish the final photo before leaving.",
+          "visual": "Two wedding photos → Chirag compares framing → Taniya observes changed attention → uncompleted photo on screen → abrupt exit.",
+          "knowledge": "NEW BRIDGE: Chirag recalls Shreya's morning photo session and wonders why today differs. Taniya cannot know about that first encounter.",
+          "source": "E01 P07 Taniya FWFS-E01-P7-TANIYA-001–112 · cumulative V2",
+          "status": "EXISTING_PLUS_PROPOSED_BRIDGE"
+        },
+        {
+          "id": "06.05",
+          "time": "4:03–5:00 PM (proposed exit)",
+          "people": "Ankita, Chirag",
+          "location": "Bansal Apartment",
+          "action": "Verification paperwork and supporting photographs give a legitimate appointment. Ankita has chosen her outfit and observes Chirag's changed response while he handles the documents. He finishes verification and leaves quickly.",
+          "visual": "Documents at coffee table → phone camera framing → a prolonged hesitant pause → uploaded verification → hasty goodbye.",
+          "knowledge": "NEW BRIDGE: Chirag carries concrete memories of Shreya and Taniya; Ankita sees only her own effect and may overattribute his distraction to herself.",
+          "source": "E01 P07 Ankita A-P7-GR-001–039 · cumulative V2",
+          "status": "EXISTING_PLUS_PROPOSED_BRIDGE"
+        },
+        {
+          "id": "06.06",
+          "time": "Around 7:00–7:55 PM (proposed exit)",
+          "people": "Shivani, Chirag",
+          "location": "Sinha Apartment",
+          "action": "Chirag brings brochures. Shivani deliberately chose an unfamiliar blouse style, while the fastening failure was unplanned. He awkwardly tries to help, apologises and leaves suddenly.",
+          "visual": "Course brochures on table → blouse fastener/loose tie clue → reflected hesitation in mirror → exit and closed door.",
+          "knowledge": "NEW BRIDGE: Chirag remembers three prior Tuesday encounters, carrying rising anticipation. Shivani sees only their own difficult encounter; do not invent a more explicit event.",
+          "source": "E01 P07 Shivani S-P7-GR-001–043 · cumulative V2",
+          "status": "EXISTING_PLUS_PROPOSED_BRIDGE"
+        },
+        {
+          "id": "06.07",
+          "time": "8:15 PM",
+          "people": "Shivani, Aditya",
+          "location": "Sinha Apartment",
+          "action": "Aditya returns from work. Shivani mentions the damaged blouse fastening but not the complete awkward Chirag encounter. Their familiar affectionate conversation closes Tuesday night.",
+          "visual": "Doorbell → Aditya's work bag → course brochures on table → subdued smile / closed wardrobe.",
+          "knowledge": "The bridge is present in an existing E03 Part 1 source; Wednesday morning continuation belongs in EP02, not duplicated in EP01.",
+          "source": "Existing E03 Shivani P1 lines 001–022",
+          "status": "EXISTING_BRIDGE"
+        },
+        {
+          "id": "06.08",
+          "time": "Tuesday end-of-day, no exact time",
+          "people": "Chirag alone",
+          "location": "Proposed end-of-day memory montage",
+          "action": "Chirag privately reviews four distinct interactions and notices his reactions became harder to set aside during the day. No other woman receives this information.",
+          "visual": "Four receipts/visit notes arranged in timestamp order → four brief memory flashes → phone screen locks.",
+          "knowledge": "This connecting montage is NOT in the original Tuesday P07; it is an optional edit to make the common character cumulative.",
+          "source": "Cumulative plan v2; original E01 P06 Chirag intercut establishes four appointments only",
+          "status": "PROPOSED_ONLY"
+        }
+      ]
+    }
+  ],
+  "checklistPolicy": {
+    "initialChecks": "unchecked",
+    "checkingMeaning": "Local personal review only, never story approval or GitHub commit",
+    "readyForCanon": "Requires director agreement on four cumulative Tuesday transitions, proposed end times and any novel scene."
+  },
+  "openContinuity": [
+    "Cumulative Chirag memories across four Tuesday encounters not in existing E01 P07 prose; bridge changes unapproved.",
+    "Tuesday 10:55/15:00/17:00/19:55 end times are proposed, not directly source-confirmed.",
+    "One new end-of-day Chirag montage is proposed but not written canon.",
+    "Exact Saturday timing of unclocked music and devar prep must be ordered without inventing hour-specific claims.",
+    "Privacy violations by elders are hidden from women; narrator must not imply knowledge or permission.",
+    "Anika and Sahil are established at wedding, but future new joint scenes still require director approval."
+  ],
+  "sourcePaths": {
+    "original": "data/stories/e01_all_seven_parts_continuous_reader_v1.json",
+    "chirag": "four-walls-story-lab/fwfs-chirag-tuesday-continuity-v2.json",
+    "historicalPlanning": "four-walls-story-lab/fwfs-director-rebuild-plan-v1.json"
+  },
+  "nextEpisodeRef": "four-walls-story-lab/fwfs-episode-02-wednesday-director-plan-v1.json"
+}
