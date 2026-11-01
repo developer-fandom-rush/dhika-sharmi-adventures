@@ -102,14 +102,15 @@
     {
       "id": "P06",
       "date": "Tue 20 Oct 2026",
-      "time": "9:20 AM–around 7 PM",
+      "time": "9:20 AM–8:15 PM",
       "title": "Four Chirag encounters in precise order",
       "status": "PROPOSED",
       "events": [
         "9:25 Shreya at boutique: photo display and intentionally varied presentation; Chirag gives opinions and reacts; no invented kiss.",
         "2 PM Taniya at Arora home: photo selection and review; intentional change of presentation, mirror and conversation; meeting ends with departure.",
         "4:03 Ankita at Bansal home: verification paperwork, intentionally chosen sleeveless kurti/stole aside, observes Chirag’s reaction; no kiss in this scene.",
-        "Around 7 Shivani at Sinha home: course brochures, deliberately chosen blouse; an unexpected fastening issue alters what she planned; she must separate intention from accident."
+        "Around 7 Shivani at Sinha home: course brochures, deliberately chosen blouse; an unexpected fastening issue alters what she planned; she must separate intention from accident.",
+        "8:15 PM Shivani–Aditya at Sinha flat: existing FWFS E03 P1 begins directly after her Chirag meeting. She tells him the decorative blouse fastening broke, not the complete encounter; conversation and evening routine continue to Wednesday morning. Retain original part reference, do not duplicate it in EP07."
       ],
       "source": "E01 P06; P07 four scenes"
     }
@@ -186,8 +187,8 @@
       "label": "Existing FWFS E03 Part 1 — Shivani after Chirag visit",
       "status": "ALREADY_WRITTEN_REVIEW_ONLY",
       "events": [
-        "Tuesday about 8:15 PM Shivani welcomes Aditya home after Chirag’s visit and unfastened blouse issue; she does not reveal every part of Chirag encounter.",
-        "Part 1 ends Wednesday about 8:10 AM; the upcoming Taniya invitation / Prakash encounter is reserved for subsequent part, not already performed."
+        "Tuesday 20 October about 8:15 PM Shivani welcomes Aditya home AFTER Chirag’s 7 PM visit and damaged decorative blouse issue; she does not disclose all the awkward encounter details.",
+        "The same original Part 1 carries through Wednesday 21 October about 8:10 AM. In a later day-wise split, place Tuesday evening as EP06 closing bridge and Wednesday morning as EP07 opening, but do not duplicate or overwrite the saved Part 1."
       ],
       "source": "data/stories/e03_shivani_part1_tuesday_night_revised_reader.md"
     },
@@ -238,7 +239,7 @@
     {
       "id": "C05",
       "name": "Audit FWFS E02 copied mechanisms",
-      "details": "Check dinner/milk errand/garment discovery/concealment/night scene for near-duplicate pacing; design original causal ensemble alternative without overwriting approved text."
+      "details": "Source parallel: Dhika E02 L079–150 → FWFS E02 P3 Ankita/Karan/Aman and FWFS E03 P3 Shreya/Aarav/Neel. Both preserve similar compliment→session request→clothing accident→husband talk beats. Explore distinctly motivated causality without changing approved manuscript until later confirmation."
     },
     {
       "id": "C06",
@@ -248,7 +249,7 @@
     {
       "id": "C07",
       "name": "E03 episode/part chronology",
-      "details": "FWFS E03 P1 Tue 20 evening, E03 P2 Fri 23 dinner, E03 P3 Sat 24 music; parts span 5 days and need day-wise indexing."
+      "details": "Existing E03 P1 starts Tue 20 8:15 PM and ends Wed 21 8:10 AM. E03 P2 is Fri 23 dinner; P3 Sat 24 music. In a proposed day-wise index, separate Tue evening from Wed morning without duplicating source, and never move Friday dinner into Wednesday."
     },
     {
       "id": "C08",
@@ -314,6 +315,83 @@
       "id": "C20",
       "name": "Approve revised day-wise EP04–EP06 and future dates",
       "details": "Plot all women and Chirag within same day, then confirm new episode structure and release order."
+    }
+  ],
+  "copyEvidence": [
+    {
+      "ref": "Dhika E02 L079–150",
+      "event": "Monday Bantu compliments Dhika; twins request tuition; Chotu absent; accident when pallu moves during bag fall; Bobby looks while Bantu averts; she tells John."
+    },
+    {
+      "ref": "FWFS E02 P3 lines 079–150",
+      "event": "Thursday Karan compliments Ankita; professional favor/extras requested; accidental clothes-related moment around the pair; Ritvik reacts at home. Same source numbering retained; source says DHIKA E02 L079–150 adapted."
+    },
+    {
+      "ref": "FWFS E03 P3 lines 079–150",
+      "event": "Saturday Aarav compliments Shreya; music lessons scheduled; an outfit incident with Aarav/Neel and evening conversation with Samar. Same source numbering retained; source says DHIKA E02 L079–150 adapted."
+    }
+  ],
+  "nextEpisodes": [
+    {
+      "id": "PLAN-EP07",
+      "date": "Wed 21 Oct 2026",
+      "time": "8:10 AM; 7:32 PM onward",
+      "title": "Morning truth gaps → one Mehta family dinner",
+      "status": "PROPOSED_REINDEX_ONLY",
+      "events": [
+        "8:10 AM: Shivani–Aditya morning from existing FWFS E03 P1 closes; she has not yet received/accepted the reserved Arora household invitation in that part.",
+        "7:32 PM: Ankita, Ritvik and Rey arrive at Shreya–Samar–Mahendra Mehta home; children Rey and Mahi are present as family context.",
+        "Ankita and Samar at side counter notice each other's unusual attention. Shreya and Ritvik exchange separate kitchen remarks; married couples share the same actual dinner.",
+        "Mahendra leaves dinner ostensibly for milk; Ankita follows and sees the set kept from her misdelivered laundry packet. Her discovery is linked to Saturday's missing item.",
+        "Shreya makes a separate discovery and the scene sequence includes later private interactions; household departure happens once.",
+        "Night: Ankita–Ritvik and Shreya–Samar have distinct conversations/intimate aftermath; Mahendra’s later privacy violation occurs in the saved E02 material. Preserve event order, flag duplicate S11 IDs."
+      ],
+      "source": "Existing FWFS E03 P1 Wed morning; existing FWFS E02 integrated scenes 01–14"
+    },
+    {
+      "id": "PLAN-EP08",
+      "date": "Thu 22 Oct 2026",
+      "time": "Noon through evening",
+      "title": "Ankita, Karan, Aman — copied-template revision checkpoint",
+      "status": "PROPOSED_REINDEX_ONLY",
+      "events": [
+        "About noon Karan compliments Ankita in office, Aman responds differently; she refers back to the Saturday unstable device stand.",
+        "Karan/Aman request further review; Ankita agrees to recurring working sessions. Inspect whether motive follows genuine product needs rather than Bantu's tuition pretext copied directly.",
+        "Later bag/pallu-related accidental clothing moment at Ankita's work setting, colleagues' differing reactions and subsequent departure, as in existing E02 P3. Check the physical causal chain and independent personalities.",
+        "Ankita tells Ritvik about the incident and later considers avoiding the next meeting. Audit similarities to Dhika E02 L079–150 before authoring a more original progression.",
+        "Future proposed Anika follow-up only after source family/wedding conversation is naturally established; no invented Thursday appearance is yet canon."
+      ],
+      "source": "Existing FWFS E02 Part 3 lines 079–150"
+    },
+    {
+      "id": "PLAN-EP09",
+      "date": "Fri 23 Oct 2026",
+      "time": "Day → 7:30 PM evening",
+      "title": "Chirag/Ankita kiss and separate Sinha family dinner",
+      "status": "PROPOSED_REINDEX_ONLY",
+      "events": [
+        "Day: Ankita–Chirag scheduled arrival/ice cream and their first kiss takes place in already approved E04 Parts 1–3. Keep exact saved encounter day, do not retroactively add a kiss to Tuesday.",
+        "7:30 PM: Shreya/Samar/Mahi/Mahendra arrive at Shivani/Aditya Sinha home. This is one shared family dinner, not separate parties for each woman.",
+        "Saved E03 Part 2 contains 12 ordered scenes: arrival, house errand, following Harish, Mahendra bathroom incident, concealment, compliment game and dal accident, Shreya–Aditya conversation and imagination, Shivani discoveries, departures and both couple aftermaths.",
+        "The saved party's specific motivations must remain grounded in the existing invitation record. Compare extra elder incidents with those already completed Wednesday to avoid repetition.",
+        "Shared Anika conversation should be proposed as a future true cross-story link only if there is an actual reason for contact."
+      ],
+      "source": "FWFS E04 P1–P3 director timeline; E03 Friday 12-scene manifest"
+    },
+    {
+      "id": "PLAN-EP10",
+      "date": "Sat 24 Oct 2026",
+      "time": "Morning → evening",
+      "title": "Consequences and Shreya/Taniya household developments",
+      "status": "PROPOSED_REINDEX_ONLY",
+      "events": [
+        "Ankita privately remembers Friday's Chirag kiss and keeps the fact from Ritvik (existing E04 Part 4).",
+        "Shreya Saturday noon meets Aarav/Neel for music; asks them to teach her, schedules Mon/Wed/Fri 7–8 PM, later at home faces a clothing accident and discusses what happened with Samar (existing E03 Part 3).",
+        "Shivani and Aditya attend the Arora family lunch hosted by Taniya on Saturday; Prakash and Harish plus Mahendra have distinct presence and attention (E05 P1 ‘Three Gazes’).",
+        "Do not place Sunday 25 Colonel tea or Monday 26 mentorship session inside Saturday—those have their own future dates and are outline-only unless separately verified as written.",
+        "Anika and Sahil currently lack an established post-wedding cross-track continuation: proposal must specify when/why they interact and which existing events they know about."
+      ],
+      "source": "E04 P4, E03 P3, E05 P1 and saved director day-wise timeline"
     }
   ]
 }
