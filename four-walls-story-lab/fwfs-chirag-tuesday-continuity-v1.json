@@ -1,0 +1,99 @@
+{
+  "schema": "fwfs.chirag.tuesday.continuity.v1",
+  "status": "PROPOSED_FOR_DIRECTOR_REVIEW",
+  "story_date": "Tuesday 20 October 2026",
+  "editorial_rule": "Not canon; all previously written episodes and old approvals remain unchanged.",
+  "scope": "One continuing Chirag day. Keep the four women's separate histories while ensuring his memory and changes in mood carry through each appointment.",
+  "premises": [
+    "Earlier days already established different relationships for each woman. Tuesday is not a new first meeting.",
+    "Preserve scheduled entry times and existing endings. Departure clock times and travel routes are not established.",
+    "Earlier experiences remain in memory; physical responses can rise and settle naturally between appointments.",
+    "Later women may interpret the reaction they observe as uniquely caused by them, but the reader knows earlier appointments affected Chirag's day.",
+    "Keep private intentions separate from observed facts. The next woman cannot know about previous meetings unless someone actually tells her.",
+    "A damaged blouse fastening in Shivani's existing story is an accident; do not silently convert it into a deliberately engineered incident.",
+    "No new milestones, actions or encounters are inserted into approved prose without review."
+  ],
+  "beats": [
+    {
+      "id": "TC01",
+      "time": "09:25",
+      "location": "Mehta Boutique",
+      "woman": "Shreya",
+      "source": "E01 P07 Shreya",
+      "status": "EXISTING_SCENE_PLUS_PROPOSED_TRANSITION",
+      "on_page": "She asks for a fashion-photo comparison. Chirag photographs two looks and visibly loses his usual light teasing before leaving after completing the task.",
+      "entering_state": "Familiar with Shreya's earlier Sunday visits, prepared for ordinary deliveries and additional photo work.",
+      "new_character_beat": "Show that a familiar exchange now feels unexpectedly personal. He leaves distracted rather than instantly becoming his usual joking self.",
+      "later_consequence": "First memorable Tuesday appointment; it should be part of Chirag's private mental context on the way to the second visit.",
+      "end_state": "Distracted and self-conscious. No exact departure time provided."
+    },
+    {
+      "id": "TC02",
+      "time": "14:00",
+      "location": "Arora Apartment",
+      "woman": "Taniya",
+      "source": "E01 P07 Taniya",
+      "status": "EXISTING_SCENE_PLUS_PROPOSED_TRANSITION",
+      "on_page": "Taniya asks his opinion on event photos and tests another presentation. Chirag becomes visibly flustered and leaves before finishing the last photo.",
+      "entering_state": "Remembers the morning's unusual session with Shreya while also expecting Taniya's familiar teasing from Sunday and Monday.",
+      "new_character_beat": "Include a brief private question about why two familiar women are behaving differently today; Taniya notices a stronger reaction but doesn't know about Shreya.",
+      "later_consequence": "He departs abruptly with an unfinished task, which can weigh on his mind at the next appointment.",
+      "end_state": "More confused and cautious, not physically frozen for the next two hours."
+    },
+    {
+      "id": "TC03",
+      "time": "16:03",
+      "location": "Bansal Apartment",
+      "woman": "Ankita",
+      "source": "E01 P07 Ankita",
+      "status": "EXISTING_SCENE_PLUS_PROPOSED_TRANSITION",
+      "on_page": "Ankita has chosen her appearance deliberately. Chirag works on a document upload, reacts to her attention, completes the verification and leaves quickly.",
+      "entering_state": "Trying to return to work after the two earlier interactions; remembers how the Taniya photo task ended unfinished.",
+      "new_character_beat": "Ankita sees his heightened distraction and may read it as a reaction to her alone; the reader can separately see the existing mental buildup.",
+      "later_consequence": "A third personally charged appointment increases Chirag's concern about remaining composed during ordinary service work.",
+      "end_state": "Task complete, short goodbye; unsettled feelings continue without implying any unrecorded physical events."
+    },
+    {
+      "id": "TC04",
+      "time": "~19:00",
+      "location": "Sinha Apartment",
+      "woman": "Shivani",
+      "source": "E01 P07 Shivani",
+      "status": "EXISTING_SCENE_PLUS_PROPOSED_TRANSITION",
+      "on_page": "Shivani's deliberately chosen blouse is distinct from the unexpected fastening problem. Chirag helps awkwardly, apologizes and leaves abruptly.",
+      "entering_state": "Coming from several stressful, personally confusing appointments in one day, but still able to complete practical tasks.",
+      "new_character_beat": "His guardedness contrasts with Shivani's deliberate confidence. She can perceive the intensity of his attention without knowing he has had three other appointments.",
+      "later_consequence": "He leaves abruptly. Shivani receives Aditya around 8:15 PM and does not tell him the full story.",
+      "end_state": "A fourth unresolved interaction; preserve its separate emotional significance rather than calling it an automatic daily peak."
+    }
+  ],
+  "time_audit": [
+    {
+      "from": "09:25",
+      "to": "14:00",
+      "gap": "4h35 between start times",
+      "verified": "Starts are known",
+      "missing": "Boutique exit time, intervening deliveries and return travel."
+    },
+    {
+      "from": "14:00",
+      "to": "16:03",
+      "gap": "2h03 between start times",
+      "verified": "Starts are known",
+      "missing": "Arora exit time, any pickup and trip to Bansal."
+    },
+    {
+      "from": "16:03",
+      "to": "~19:00",
+      "gap": "about 2h57 between start times",
+      "verified": "Starts are known",
+      "missing": "Bansal exit time, other work and trip to Sinha."
+    }
+  ],
+  "outcome": "Do not begin Dhika E02 / proposed FWFS EP07 revisions until TC01–TC04 state, gap and transition beats have been reviewed.",
+  "user_approval_required_for": [
+    "New connecting passages and intercuts",
+    "Any newly described contact not already in existing scenes",
+    "Reindexing or modifying old episodes"
+  ]
+}
