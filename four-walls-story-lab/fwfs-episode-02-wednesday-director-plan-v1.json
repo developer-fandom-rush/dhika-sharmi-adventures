@@ -1,0 +1,133 @@
+{
+  "schema": "fwfs.episode-02.wednesday.timeline.v1",
+  "title": "FWFS Episode 02 — Wednesday 21 October 2026 · One Mehta Family Dinner",
+  "status": "EDITOR_SELECTED_PROPOSED_DAY_ORDER_NOT_CANON_REWRITE",
+  "follows": "FWFS E01 six parts ending Tuesday 20 October 2026; E03 Shivani P1 crosses Tue evening to Wed morning, must not duplicate Tue section",
+  "date": "Wednesday 21 October 2026",
+  "concept": "One shared family dinner of Ankita/Ritvik/Rey at Shreya/Samar/Mahi/Mahendra home. Ankita and Shreya are both active leads; Shivani closes a Tuesday-night-to-Wednesday morning bridge. Taniya has no established appearance on this date and will not receive a forced visit.",
+  "sourceManuscript": "data/stories/fwfs_e02_integrated_reader_data_20261026.json",
+  "existingSourceStatus": "Scenes 01–14 are marked user_approved in the existing reader; this document only proposes day-wise grouping and continuity review.",
+  "beats": [
+    {
+      "id": "E02-01",
+      "time": "Wednesday morning, by ~8:10 AM",
+      "location": "Sinha Apartment",
+      "people": "Shivani, Aditya",
+      "event": "The existing Tuesday-night Shivani–Aditya chapter resolves on Wednesday morning. She knows about her awkward encounter with Chirag and damaged blouse string; Aditya only knows the partial clothing explanation.",
+      "visual": "Daybreak kitchen light → course brochures left on table → Shivani closes notebook → Aditya leaves for work.",
+      "source": "e03_shivani_part1_tuesday_night_revised_reader.md lines 017–022",
+      "status": "EXISTING_BRIDGE"
+    },
+    {
+      "id": "E02-02",
+      "time": "7:32 PM",
+      "location": "Mehta residence entrance",
+      "people": "Shreya, Ankita, Ritvik, Samar, Rey, Mahi, Mahendra",
+      "event": "Ankita, Ritvik, Rey arrive; Rey brings Mahi a handmade rocket drawing. Shreya hugs Ankita; Samar welcomes Ritvik. Mahendra notices Ankita. Two families already know one another; no new social invitation needed.",
+      "visual": "Doorbell → child rocket drawing → Shreya–Ankita hug → Ritvik–Samar handshake → Mahendra stands from sofa.",
+      "source": "FWFS E02 integrated Scene 01",
+      "status": "EXISTING"
+    },
+    {
+      "id": "E02-03",
+      "time": "After arrival; before dinner",
+      "location": "Mehta side counter and kitchen",
+      "people": "Ankita, Samar, Shreya, Ritvik",
+      "event": "Ankita arranges glasses with Samar. They notice the other's increased attention, while separately Shreya and Ritvik exchange a kitchen remark and moment of recognition. These are two distinct couples' boundaries and different motives.",
+      "visual": "Side-counter two-shot → cut to separate kitchen jug → cut back to families",
+      "source": "FWFS E02 integrated Scenes 02–03",
+      "status": "EXISTING"
+    },
+    {
+      "id": "E02-04",
+      "time": "During dinner",
+      "location": "Mehta dining area",
+      "people": "Ankita, Shreya, Ritvik, Samar, Mahendra, Rey, Mahi",
+      "event": "Food and ordinary family conversation continue while multiple adults privately interpret previous glances; Mahendra is present and watching Ankita. Children remain family context, not witnesses to private sexual content.",
+      "visual": "One wide shot of shared dinner → ordinary serving → short eye contact / changed attention → return to table.",
+      "source": "FWFS E02 integrated Scene 04",
+      "status": "EXISTING"
+    },
+    {
+      "id": "E02-05",
+      "time": "Mid-dinner",
+      "location": "Mehta dining area → bedroom passage",
+      "people": "Mahendra, Ankita, Ritvik",
+      "event": "Rey asks for milk and Mahendra volunteers to get it. Ankita follows after he deviates from the kitchen route. She sees signs linking him to her missing Saturday laundry and discovers a private boundary violation.",
+      "visual": "Glass set down → Mahendra leaves table → open corridor view → Ankita stops at half-open doorway.",
+      "source": "FWFS E02 integrated Scenes 05–06",
+      "status": "EXISTING_BUT_COPY_MECHANISM_FLAGGED"
+    },
+    {
+      "id": "E02-06",
+      "time": "Immediately afterward",
+      "location": "Mehta kitchen / nearby passage",
+      "people": "Ankita; Mahendra not initially aware",
+      "event": "Ankita withdraws and processes shock, unanswered laundry complaints and uncertainty about how to respond. She chooses not to disclose the discovery immediately.",
+      "visual": "Close view of phone complaint → Ankita rests at kitchen counter → sound of family dinner off-screen.",
+      "source": "FWFS E02 integrated Scene 07",
+      "status": "EXISTING"
+    },
+    {
+      "id": "E02-07",
+      "time": "Later dinner, after first discovery",
+      "location": "Mehta dining counter; flashback as labelled in source",
+      "people": "Shreya, Ritvik, Ankita, Samar, Mahendra",
+      "event": "Shreya separately processes a hidden discovery, and later seeks a follow-up interaction with Ritvik. Ankita and Samar also have a second private exchange. Use one meal timeline; Scene 08 includes a flashback and must not be misconstrued as a second dinner.",
+      "visual": "Present-frame at dinner → clearly labelled brief flashback → return to dining-side counter → independent conversations.",
+      "source": "FWFS E02 integrated Scenes 08–10",
+      "status": "EXISTING_WITH_FLASHBACK_ORDER_QA"
+    },
+    {
+      "id": "E02-08",
+      "time": "After dinner, late evening",
+      "location": "Mehta doorway → Bansal and Mehta homes",
+      "people": "Ankita, Ritvik, Rey, Shreya, Samar, Mahi",
+      "event": "Family goodbye happens once. At Bansal home after Rey sleeps, Ankita and Ritvik have a changed but private marital conversation/intimate aftermath. At Mehta home Shreya and Samar have their distinct aftermath. The saved source gives the departure and Bansal night two separate Scene 11 segments sharing IDs.",
+      "visual": "Family goodbye wide shot → Bansal closing door → separate Mehta bedroom lamplight → two distinct time/location captions.",
+      "source": "FWFS E02 integrated scene-11-exit, scene-11-night, Scene 12",
+      "status": "EXISTING_DUPLICATE_ID_QA"
+    },
+    {
+      "id": "E02-09",
+      "time": "Later the same night",
+      "location": "Mehta corridor / private washroom",
+      "people": "Mahendra",
+      "event": "Mahendra overhears private household sounds and later privately violates another boundary. The story must establish that his knowledge comes from what he actually hears or sees; it does not prove anyone agreed to his actions.",
+      "visual": "Hallway low light → a paused figure outside room → cut to closed bathroom door, not explicit action.",
+      "source": "FWFS E02 integrated Scenes 13–14",
+      "status": "EXISTING_CONTINUITY_QA"
+    }
+  ],
+  "recommendedRevisions": [
+    {
+      "issue": "Strong DHIKA E02 overlap",
+      "proposal": "Keep Wednesday Mehta dinner and two independent cross-couple interactions as primary FWFS identity. Preserve the historical milk/discovery scene as existing text but mark its Dhika E02 parallel for revision before canon rewrite; do not assume it is already original.",
+      "approval": "UNAPPROVED"
+    },
+    {
+      "issue": "No real cross-story thread for Anika/Sahil later",
+      "proposal": "Do not force them into Wednesday dinner. Next friend-circle contact requires a grounded wedding follow-up, specific time and realistic knowledge.",
+      "approval": "UNAPPROVED"
+    },
+    {
+      "issue": "Taniya absent from written Wednesday dinner",
+      "proposal": "Do not invent an unearned Taniya visit; her Arora/Colonel and four-devar storyline can proceed on established later dates.",
+      "approval": "UNAPPROVED"
+    },
+    {
+      "issue": "Scene 11 identifiers overlap",
+      "proposal": "Preserve text, assign distinct episode review identifiers only in new storyboard index, not in original reader, before any publication.",
+      "approval": "UNAPPROVED"
+    }
+  ],
+  "timelineGuardrails": [
+    "No new meeting scheduled in Wednesday daytime solely to give all four leads equal page count.",
+    "No duplicate Wednesday dinner between Ankita and Shreya viewpoints: one room, one continuous time axis.",
+    "No Friday Sinha dinner or Ankita–Chirag kiss imported into Wednesday. Friday 23 October is later.",
+    "Shivani's Wednesday morning scene belongs here only; Tuesday 8:15 PM remains in Episode 01.",
+    "Exact closing time after dinner not recorded in source; use narrative anchors, not invented clock timestamps."
+  ],
+  "editorialNext": "Thursday 22 October Ankita Karan/Aman continuation is currently a distinct saved day; episode numbering after Wednesday pending user approval.",
+  "sourceIntegrity": "Old E02 and E03 original prose unchanged; this plan is not new approved story prose."
+}
