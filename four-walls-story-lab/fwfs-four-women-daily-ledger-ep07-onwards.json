@@ -1,8 +1,8 @@
 {
-  "schema": "fwfs.four-female.single-calendar.v1",
-  "title": "FWFS — One shared clock / four women's day-by-day ledger",
-  "readingConvention": "EP07–EP17 are PROPOSED CHRONOLOGICAL INSTALLMENT labels continuing after the six E01 review parts. They are not existing historical file names; six-review-part E01 source and existing earlier manuscripts are preserved unchanged.",
-  "editorialStatus": "NEW MASTER SCHEDULE_PROPOSED_AND_SOURCE_RECONCILED_NOT_CANON_REWRITE",
+  "schema": "fwfs.four-female.single-calendar.v2",
+  "title": "FWFS EP07 onward: parallel episodes sharing one real-world calendar",
+  "readingConvention": "EP07 covers Tuesday 20 evening through Wednesday 21 early evening. EP08 and EP09 both cover Wednesday 21 night in parallel (separate women). EP10 is Thursday 22. Later dates continue EP11 onward as editorial chronological installment labels.",
+  "editorialStatus": "DIRECTOR_SELECTED_EP07_EP09_STRUCTURE_EP10_PLAN_IN_REVIEW",
   "versionDate": "2026-11-01",
   "women": [
     "Ankita",
@@ -13,7 +13,7 @@
   "labels": {
     "WRITTEN": "Existing manuscript or recorded saved scene",
     "OUTLINE": "Selected outline/scheduled session or source-close draft, full canonical scene unverified",
-    "PROPOSED": "New director planning suggestion, not written canon",
+    "PROPOSED": "New planned scene, not in approved manuscript",
     "NO_SCENE_VERIFIED": "No completed scene found for that date; never assume an event"
   },
   "rules": [
@@ -35,9 +35,14 @@
       "detail": "Shreya 09:25, Taniya 14:00, Ankita 16:03, Shivani ~19:00; cumulative one-day state from E01"
     },
     {
+      "date": "2026-10-21",
+      "state": "ON_LEAVE_REPORTED_PROPOSED",
+      "detail": "EP09 Shivani and Taniya inquire at store; a NEW proposed Wednesday leave report, consistent with existing Thursday leave and Friday return."
+    },
+    {
       "date": "2026-10-22",
       "state": "ON_LEAVE_REPORTED",
-      "detail": "Shop owner tells Ankita Chirag is unexpectedly on leave during her stop"
+      "detail": "Shop owner confirms on Thursday that Chirag continues to be on leave; proposed Wednesday enquiry by Shivani+Taniya is an earlier first report"
     },
     {
       "date": "2026-10-23",
@@ -71,6 +76,7 @@
     }
   ],
   "issues": [
+    "Episode boundary correction: EP07 starts Tue 20 night and extends to Wed 21 pre-dinner, EP08 and EP09 are parallel Wed night; EP10 Thu 22. Older one-episode-per-day labels no longer apply.",
     "Historical E03 Shivani P1 reserves a Wednesday Arora lunch; later E05 P1 writes Saturday Oct24 lunch. Do not duplicate two Arora lunches.",
     "Ankita Karan/Aman Thursday Oct22 incident and Monday Oct26 first project session are written; an alleged Saturday Oct24 Karan/Aman encounter is not confirmed.",
     "Shreya Saturday Oct24 asks shop owner about Chirag. A direct Saturday Chirag meeting is not in that scene; new meeting must be proposed separately.",
@@ -80,166 +86,302 @@
     "User's 'EP07 onwards' numbering is currently an editorial day-wise alias. Existing E02–E05 manuscript numbering requires explicit later migration decision.",
     "Shreya Saturday E03 P3 and Ankita Thursday E02 P3 reuse Dhika E02 sequence. Revision backlog must retain original content until approved.",
     "Shivani's Tuesday night E03 P1 extends into Wed morning; source should be split by TIME not repeated in two installments.",
-    "Ankita Chirag Friday visit time unverified; Friday family dinner 7:30 PM is separate and does not involve him."
+    "Ankita Chirag Friday visit time unverified; Friday family dinner 7:30 PM is separate and does not involve him.",
+    "Proposed EP09 knowledge sharing is newly authored: Shivani/Taniya compare Tuesday experiences; neither automatically learns Ankita/Shreya stories.",
+    "Shivani Wednesday request and Thursday first lesson shift the Monday 26 original draft; save as proposed date migration, do not silently alter accepted text.",
+    "Taniya Thursday Colonel visit with Prakash is new proposed work-related visit; optional Sunday social visit must have distinct purpose."
   ],
   "days": [
     {
       "ep": "EP07",
-      "date": "2026-10-21",
-      "day": "Wednesday",
-      "title": "Ankita visits Shreya — One dinner, two leads",
+      "date": "2026-10-20",
+      "day": "Tuesday",
+      "title": "Four husbands return, marriage setups begin",
       "focus": [
         "Ankita",
-        "Shreya"
+        "Shreya",
+        "Shivani",
+        "Taniya"
+      ],
+      "people": {
+        "Ankita": {
+          "status": "PROPOSED",
+          "summary": "After Chirag's 4:03 PM verification visit, Ritvik returns around 6:30 PM. Ordinary marriage setup, Tuesday private memory and Wednesday Shreya dinner reminder to follow.",
+          "source": "EP01 Ankita P07; Tuesday return time proposed",
+          "note": "No finished Tuesday Ritvik-return prose checked."
+        },
+        "Shreya": {
+          "status": "PROPOSED",
+          "summary": "After 9:25 AM boutique photo work with Chirag, Samar returns around 8:30 PM. Couple introduction and ordinary dinner routine; Wednesday hosting plan already mutually established.",
+          "source": "EP01 Shreya P07; Wednesday E02 dinner",
+          "note": "No confirmed Tuesday Samar return hour."
+        },
+        "Shivani": {
+          "status": "WRITTEN",
+          "summary": "8:15 PM Aditya returns after Chirag's ~7 PM brochure visit. Their written evening and nighttime scene continues into Wed 7:50 AM breakfast.",
+          "source": "E03 Shivani Part1 L001–022",
+          "note": "This is the only source-confirmed husband Tuesday return among four."
+        },
+        "Taniya": {
+          "status": "PROPOSED",
+          "summary": "After Tuesday 2 PM Chirag photo visit, Dev returns around 7:30 PM. Marriage setup and normal wedding-album/family discussion; she does not know Chirag's other visits.",
+          "source": "EP01 Taniya P07; return time proposed",
+          "note": "No finished Tuesday Dev return prose checked."
+        }
+      },
+      "events": [
+        {
+          "time": "18:30 (suggested)",
+          "who": "Ankita + Ritvik",
+          "event": "Ritvik comes home; marriage background and Tuesday Chirag aftermath",
+          "status": "PROPOSED",
+          "source": "EP07 planned return",
+          "ep": "EP07"
+        },
+        {
+          "time": "19:30 (suggested)",
+          "who": "Taniya + Dev",
+          "event": "Dev comes home; household and marriage setup",
+          "status": "PROPOSED",
+          "source": "EP07 planned return",
+          "ep": "EP07"
+        },
+        {
+          "time": "20:15 (written)",
+          "who": "Shivani + Aditya",
+          "event": "Aditya returns; dinner, brochures, his exhaustion and Shivani's private thoughts",
+          "status": "WRITTEN",
+          "source": "Shivani E03 P1 L001–018",
+          "ep": "EP07"
+        },
+        {
+          "time": "20:30 (suggested)",
+          "who": "Shreya + Samar",
+          "event": "Samar returns; marriage setup and tomorrow's family dinner context",
+          "status": "PROPOSED",
+          "source": "EP07 planned return",
+          "ep": "EP07"
+        }
+      ]
+    },
+    {
+      "ep": "EP07 / EP08 / EP09",
+      "date": "2026-10-21",
+      "day": "Wednesday",
+      "title": "EP07 morning setups → EP08 Ankita+Shreya dinner / EP09 Shivani+Taniya friendship",
+      "focus": [
+        "Ankita",
+        "Shreya",
+        "Shivani",
+        "Taniya"
       ],
       "people": {
         "Ankita": {
           "status": "WRITTEN",
-          "summary": "7:32 PM onwards: arrives at Shreya's home with Ritvik and Rey, has a private side-counter exchange with Samar, sees Mahendra linked to her missing laundry, then returns home for a separate conversation with Ritvik.",
+          "summary": "EP07 morning: Ritvik reminds Ankita about 7:32 PM dinner invitation (proposed short bridge). EP08 7:32 PM onwards: Ankita and Ritvik/Rey visit Shreya; existing separate interactions, discovery and late-night aftermath.",
           "source": "FWFS E02 integrated Scenes 01–14",
-          "note": "The Tuesday Chirag encounter is in her personal memory; no Wednesday Chirag meeting is recorded."
+          "note": "Written Wednesday dinner must stay single shared event with Shreya. Tuesday husband-return is proposed EP07."
         },
         "Shreya": {
           "status": "WRITTEN",
-          "summary": "Hosts Ankita and family; separately interacts with Ritvik and has her own discovery. After guests leave, she and Samar have distinct overnight aftermath scenes.",
+          "summary": "EP07 morning: Shreya and Samar prepare for Ankita's family dinner (proposed short bridge). EP08: hosts dinner, participates in separate interactions and has her own later aftermath.",
           "source": "FWFS E02 integrated Scenes 01–14",
           "note": "The dinner is ONE shared event, not a duplicated Shreya-only visit."
         },
         "Shivani": {
           "status": "WRITTEN",
-          "summary": "7:50–8:10 AM: concludes her overnight conversation with Aditya. Chirag's Tuesday brochure/fastening incident remains undisclosed in full.",
+          "summary": "EP07 7:50 AM existing breakfast with Aditya. Proposed afternoon: Raghav/Rishabh account-tutoring request and quick apartment orientation only, relocated from Monday draft. EP09 7:40 PM: clubhouse best-friend meetup with Taniya; Tuesday Chirag details shared and Saturday lunch invitation.",
           "source": "e03_shivani_part1_tuesday_night_revised_reader.md lines 019–022",
-          "note": "No other Wednesday appearance is verified."
+          "note": "Moving tutoring request/house-showing to Wednesday replaces original Monday-draft timeline only IF later prose revision is approved; first lesson proposed Thursday."
         },
         "Taniya": {
-          "status": "NO_SCENE_VERIFIED",
-          "summary": "No Wednesday appearance written. Proposed optional continuity caption: following up on the wedding album and work responsibilities—do not imply a new encounter.",
-          "source": "E01 P06 Taniya establishes the Tuesday album deadline",
-          "note": "Caption needs its own time and exact action before being promoted to written scene."
+          "status": "PROPOSED",
+          "summary": "EP07 morning: hostel video call with four familiar devars for upcoming marketing exam help. EP09 7:40 PM: Taniya meets Shivani; they compare Tuesday Chirag memories and enquire at store, learning he is on leave. Taniya invites Shivani/Aditya to Saturday lunch.",
+          "source": "E01 Taniya/devar context + EP09 director plan",
+          "note": "New Wednesday interaction, not in published manuscript."
         }
       },
       "events": [
         {
           "time": "07:50–08:10",
           "who": "Shivani",
-          "event": "Breakfast, Aditya, audit files; Tuesday Chirag recollection",
+          "event": "Existing Aditya coffee and audit breakfast; she remembers Tuesday Chirag incident",
           "status": "WRITTEN",
-          "source": "E03 Shivani Part 1 lines 019–022",
-          "note": ""
+          "source": "E03 Shivani Part1 L019–022",
+          "ep": "EP07"
         },
         {
-          "time": "Daytime — no source hour",
-          "who": "Taniya",
-          "event": "Optional low-key work/album status; no new social meeting",
+          "time": "08:45 (suggested)",
+          "who": "Ankita + Ritvik",
+          "event": "Brief reminder: Ankita and family visit Shreya tonight; prior invitation was already arranged",
           "status": "PROPOSED",
-          "source": "E01 P06 Taniya existing album obligations",
-          "note": ""
+          "source": "Wednesday E02 dinner existing 19:32",
+          "ep": "EP07"
         },
         {
-          "time": "19:32",
-          "who": "Ankita, Shreya",
-          "event": "Ankita/Ritvik/Rey arrive at Shreya/Samar/Mahi home; relatives greet each other",
+          "time": "09:10 (suggested)",
+          "who": "Shreya + Samar",
+          "event": "Brief household preparation for Ankita/Ritvik/Rey coming to dinner",
+          "status": "PROPOSED",
+          "source": "Wednesday E02 dinner",
+          "ep": "EP07"
+        },
+        {
+          "time": "10:30 (suggested)",
+          "who": "Taniya + four devars",
+          "event": "Hostel video call: exam/marketing campaign assistance requested for a future visit, no fresh introduction",
+          "status": "PROPOSED",
+          "source": "E01 devar relationships, director outline",
+          "ep": "EP07"
+        },
+        {
+          "time": "~12:00 (suggested)",
+          "who": "Shivani + Raghav + Rishabh",
+          "event": "Office accounting help request; propose follow-up sessions and learn their motives",
+          "status": "PROPOSED",
+          "source": "Monday E05 P2 L079–105 needs redate",
+          "ep": "EP07"
+        },
+        {
+          "time": "~17:45 (suggested)",
+          "who": "Shivani + Raghav + Rishabh",
+          "event": "Short apartment-location orientation, not first lesson; revise old Monday home-entry draft",
+          "status": "PROPOSED",
+          "source": "E05 P2 L106–121 original Monday",
+          "ep": "EP07"
+        },
+        {
+          "time": "19:32 (written)",
+          "who": "Ankita + Shreya",
+          "event": "Ankita/Ritvik/Rey arrive at Shreya/Samar/Mahi home for ONE dinner",
           "status": "WRITTEN",
           "source": "E02 integrated Scene 01",
-          "note": ""
+          "ep": "EP08"
         },
         {
-          "time": "Dinner — order fixed, exact minute open",
-          "who": "Ankita, Shreya",
-          "event": "Separate Ankita–Samar and Shreya–Ritvik exchanges; shared dining scene",
-          "status": "WRITTEN",
-          "source": "E02 integrated Scenes 02–04",
-          "note": ""
+          "time": "19:40–20:45 (suggested)",
+          "who": "Shivani + Taniya",
+          "event": "Clubhouse friendship conversation; recount and mime Tuesday Chirag moments; subjective closeness contest where Shivani wins; both form private competitive feelings",
+          "status": "PROPOSED",
+          "source": "EP09 director review plan",
+          "ep": "EP09"
         },
         {
-          "time": "Mid-dinner",
-          "who": "Ankita, Shreya",
-          "event": "Mahendra's errand, Ankita's discovery, Shreya's separate perspective and follow-up exchanges",
-          "status": "WRITTEN",
-          "source": "E02 integrated Scenes 05–10",
-          "note": ""
+          "time": "20:20 (suggested, during meetup)",
+          "who": "Shivani + Taniya",
+          "event": "Store enquiry: Chirag is on leave Wednesday; subsequent Thursday shop response confirms continued absence",
+          "status": "PROPOSED",
+          "source": "EP09 director review plan",
+          "ep": "EP09"
         },
         {
-          "time": "Late night",
-          "who": "Ankita, Shreya",
-          "event": "One departure; different family aftermaths, Mahendra's later private scenes",
+          "time": "20:40 (suggested, during meetup)",
+          "who": "Shivani + Taniya",
+          "event": "Saturday 24 Oct 1 PM lunch invitation for Shivani and Aditya",
+          "status": "PROPOSED",
+          "source": "Three Gazes Saturday source invite callback",
+          "ep": "EP09"
+        },
+        {
+          "time": "During dinner (written)",
+          "who": "Ankita + Shreya",
+          "event": "Separate Ankita/Samar and Shreya/Ritvik exchanges, Mahendra discovery and late-night family aftermath",
           "status": "WRITTEN",
-          "source": "E02 integrated Scenes 11–14",
-          "note": "Duplicate Scene 11 IDs in source; review only"
+          "source": "E02 integrated Scenes 02–14",
+          "ep": "EP08"
         }
       ]
     },
     {
-      "ep": "EP08",
+      "ep": "EP10",
       "date": "2026-10-22",
       "day": "Thursday",
-      "title": "Ankita — Karan and Aman, with other three tracked",
+      "title": "Ankita's freelance orientation; Shreya mystery; Shivani lesson; Taniya Colonel visit",
       "focus": [
-        "Ankita"
+        "Ankita",
+        "Shreya",
+        "Shivani",
+        "Taniya"
       ],
       "people": {
         "Ankita": {
           "status": "WRITTEN",
-          "summary": "~12 PM Karan/Aman propose extra project work. Later shop visit reveals Chirag absent; at home an accidental outfit incident occurs. At night she tells Ritvik; Friday morning thoughts form a Chirag hook.",
+          "summary": "~12 PM Karan/Aman request independent freelance project guidance. After office Ankita asks for Chirag, learns he is on leave; colleagues accompany her for brief apartment orientation. An accidental saree-drape slip creates awkwardness, followed by a nighttime discussion with Ritvik; Monday planned working sessions remain separate.",
           "source": "FWFS E02 Part 3 lines 079–150",
-          "note": "Closely echoes Dhika E02 L079–150; structural differentiation needed."
+          "note": "Existing Thursday written L079–150; no additional intimate event invented. Wednesday store leave report is NEW proposed bridge."
         },
         "Shreya": {
-          "status": "NO_SCENE_VERIFIED",
-          "summary": "No new Thursday scene written. Last grounded event is Wednesday's dinner; Friday she will visit Shivani. A short aftermath transition is a proposed option.",
-          "source": "E02 dinner; Friday E03 P2",
-          "note": ""
+          "status": "PROPOSED",
+          "summary": "The morning after Wednesday dinner, Shreya finds garments missing from the washing area and cannot identify who took them. She messages Aarav/Neel about Saturday music discussion without moving Saturday's formal lesson agreement.",
+          "source": "E02 integrated Scene14 and Saturday E03 P3",
+          "note": "No evidence Shreya currently knows Mahendra took them; residue is NOT found in place."
         },
         "Shivani": {
-          "status": "NO_SCENE_VERIFIED",
-          "summary": "No completed Thursday event. Wednesday breakfast is the last recorded beat; Friday she hosts Shreya and family.",
-          "source": "Shivani E03 P1; Friday E03 P2",
-          "note": ""
+          "status": "PROPOSED",
+          "summary": "First private accounting tutoring session at her apartment after Wednesday request and short orientation, with a real study objective, distinct personalities and clear end time.",
+          "source": "Shivani E05 P2 draft presently Monday; redate proposal",
+          "note": "Requires revising saved Monday draft's day and future Wednesday lesson promise before canon migration."
         },
         "Taniya": {
-          "status": "NO_SCENE_VERIFIED",
-          "summary": "No Thursday scene. Possible status update about consultancy/wedding photographs, but exact action is not source-recorded.",
-          "source": "E01 Taniya Wednesday gap",
-          "note": ""
+          "status": "PROPOSED",
+          "summary": "Thursday post-wedding society paperwork visit to Colonel Virendra with her father-in-law Prakash. Different from optional Sunday tea; no additional intimacy claimed.",
+          "source": "Taniya Colonel devar director brief",
+          "note": "Colonel is NOT Taniya's father-in-law. Prakash is."
         }
       },
       "events": [
         {
-          "time": "~12:00",
-          "who": "Ankita",
-          "event": "Karan and Aman compliment her, request help with their independent project",
+          "time": "~12:00 (written)",
+          "who": "Ankita + Karan + Aman",
+          "event": "Office independent freelance project request; Monday working-session start proposed",
           "status": "WRITTEN",
-          "source": "FWFS E02 P3 L079–109",
-          "note": ""
+          "source": "E02 P3 L079–109",
+          "ep": "EP10"
         },
         {
-          "time": "After office, exact hour unspecified",
-          "who": "Ankita",
-          "event": "Shop stop, Chirag on leave, both colleagues accompany Ankita home; awkward incident and departure",
-          "status": "WRITTEN",
-          "source": "FWFS E02 P3 L110–135",
-          "note": ""
-        },
-        {
-          "time": "Night",
-          "who": "Ankita",
-          "event": "Ritvik hears about the incident and responds differently than Ankita expected",
-          "status": "WRITTEN",
-          "source": "FWFS E02 P3 L136–149",
-          "note": ""
-        },
-        {
-          "time": "Unclocked continuity slots",
-          "who": "Shreya, Shivani, Taniya",
-          "event": "Status-only bridge slots if needed; no confirmed encounters for these women",
+          "time": "Before mid-afternoon (suggested)",
+          "who": "Shreya",
+          "event": "Finds personal clothing missing after Wednesday incident; asks sensible practical questions without solving culprit",
           "status": "PROPOSED",
-          "source": "Previous and next existing episode beats",
-          "note": ""
+          "source": "E02 integrated Wednesday Scene14",
+          "ep": "EP10"
+        },
+        {
+          "time": "~16:30 (suggested)",
+          "who": "Taniya + Prakash + Colonel Virendra",
+          "event": "Attend society/wedding documentation handover at Colonel's home",
+          "status": "PROPOSED",
+          "source": "Taniya director direction, Thursday new encounter",
+          "ep": "EP10"
+        },
+        {
+          "time": "After office (written)",
+          "who": "Ankita + Karan + Aman",
+          "event": "Shop enquiry confirms Chirag on leave; apartment location orientation and accidental drape slip; early departure",
+          "status": "WRITTEN",
+          "source": "E02 P3 L110–135",
+          "ep": "EP10"
+        },
+        {
+          "time": "~18:30–19:30 (suggested)",
+          "who": "Shivani + Raghav + Rishabh",
+          "event": "First actual accounting lesson at home, distinct from Wednesday orientation",
+          "status": "PROPOSED",
+          "source": "E05 P2 redate needed",
+          "ep": "EP10"
+        },
+        {
+          "time": "Later evening (written)",
+          "who": "Ankita + Ritvik",
+          "event": "Ankita describes accident; Ritvik reacts; next morning Chirag hook",
+          "status": "WRITTEN",
+          "source": "E02 P3 L136–150",
+          "ep": "EP10"
         }
       ]
     },
     {
-      "ep": "EP09",
+      "ep": "EP11",
       "date": "2026-10-23",
       "day": "Friday",
       "title": "Ankita meets Chirag; Shreya visits Shivani",
@@ -318,7 +460,7 @@
       ]
     },
     {
-      "ep": "EP10",
+      "ep": "EP12",
       "date": "2026-10-24",
       "day": "Saturday",
       "title": "Shreya music; Shivani visits Taniya; Ankita reflects",
@@ -406,7 +548,7 @@
       ]
     },
     {
-      "ep": "EP11",
+      "ep": "EP13",
       "date": "2026-10-25",
       "day": "Sunday",
       "title": "Taniya visits Colonel; potential Shreya–Chirag follow-up",
@@ -468,7 +610,7 @@
       ]
     },
     {
-      "ep": "EP12",
+      "ep": "EP14",
       "date": "2026-10-26",
       "day": "Monday",
       "title": "Shivani twins, Taniya mentoring, Ankita project, Shreya music",
@@ -548,7 +690,7 @@
       ]
     },
     {
-      "ep": "EP13",
+      "ep": "EP15",
       "date": "2026-10-27",
       "day": "Tuesday",
       "title": "Ankita prep; Taniya–Chirag meeting still unassigned",
@@ -602,7 +744,7 @@
       ]
     },
     {
-      "ep": "EP14",
+      "ep": "EP16",
       "date": "2026-10-28",
       "day": "Wednesday",
       "title": "Ankita second project session; Shreya and Shivani study slots",
@@ -665,7 +807,7 @@
       ]
     },
     {
-      "ep": "EP15",
+      "ep": "EP17",
       "date": "2026-10-29",
       "day": "Thursday",
       "title": "Continuity gap — no completed major scenes",
@@ -708,7 +850,7 @@
       ]
     },
     {
-      "ep": "EP16",
+      "ep": "EP18",
       "date": "2026-10-30",
       "day": "Friday",
       "title": "Continuity gap — schedule not yet authored",
@@ -751,7 +893,7 @@
       ]
     },
     {
-      "ep": "EP17",
+      "ep": "EP19",
       "date": "2026-10-31",
       "day": "Saturday",
       "title": "Ankita pantry follow-up — date provisional",
