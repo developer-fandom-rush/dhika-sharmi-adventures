@@ -3,13 +3,31 @@
 <title>FWFS · Director Rebuild Board (Proposed)</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#101724;color:#e9eef6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#223850 0,transparent 34%),#101724;line-height:1.52}a{color:#9bc8ff}header{padding:24px 5vw;background:#142339;border-bottom:1px solid #374354;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap}h1{font-size:clamp(22px,4vw,34px);margin:2px 0}h2{font-size:22px;margin:0 0 6px}h3{font-size:17px;margin:0 0 5px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:#aac6dd;font-weight:700}.sub{color:#b2c0cf;margin:3px 0 0}.button-link{color:#e8f0f6;background:#25425a;padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid #54708b}main{max-width:1260px;margin:24px auto;padding:0 20px 70px}.intro{padding:20px;border:1px solid #50627a;border-radius:14px;background:#1a2a3c;margin-bottom:20px}section{margin:24px 0} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(315px,1fr));gap:14px}.card{background:#192638;border:1px solid #394d62;border-radius:13px;padding:17px}.card h3{margin:5px 0}.muted{color:#aebed0;font-size:13px}.tag{font-size:11px;font-weight:800;color:#dfbd85;letter-spacing:.08em;text-transform:uppercase}.events{margin:10px 0 0;padding-left:18px}.events li{margin:8px 0}.events li::marker{color:#a4c8e5}details{border-radius:10px}summary{cursor:pointer;font-weight:650;color:#dbe7f2}summary:hover{color:#fff}.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}.mini{background:#22344b;border:1px solid #526a80;padding:6px 11px;border-radius:8px;font-size:12px}.task{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;margin:10px 0;border:1px solid #445369;background:#1b2b3d;border-radius:10px}.task input{width:20px;height:20px;accent-color:#93bfe8;flex:none;cursor:pointer;margin-top:3px}.task .detail{color:#b2bfce;font-size:13px;margin-top:4px}.task label{font-weight:650;cursor:pointer}.done .task{background:#1b2d31;border-color:#516b69}.count{color:#e1eaf6;font-weight:700}footer{font-size:12px;color:#9eadbf;margin-top:30px}.sources{display:flex;gap:10px;flex-wrap:wrap}.sources a{font-size:12px}.flag{display:inline-block;padding:3px 7px;background:#543d28;color:#ffe6ac;border-radius:4px;font-size:11px}.list-note{font-size:13px;color:#bdcadd}.line{border:none;border-top:1px solid #34475b;margin:24px 0}button{cursor:pointer;background:#213c54;color:#e4f1fc;border:1px solid #4a647b;border-radius:9px;padding:9px 12px}button:hover{background:#315270}.toolbar{display:flex;gap:7px;flex-wrap:wrap}.empty{padding:16px;color:#9fb5c9;border:1px dashed #516476;border-radius:10px}
+
+/* Simple Focus Mode: optional full director record is still available, never deleted. */
+.focus-selector{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:17px 20px;background:#1c3344;border:1px solid #5c7790;border-radius:12px;margin-bottom:20px}
+.focus-selector .toolbar button[aria-pressed="true"]{background:#b5daed;color:#112238;border-color:#b5daed;font-weight:750}
+body.focus-mode main>.intro,body.focus-mode main>section:not(#chirag-review),body.focus-mode main>footer{display:none}
+body.focus-mode #chiragGaps,body.focus-mode #chirag-review .travel-heading,body.focus-mode #chirag-review .travel-reference{display:none}
+body.focus-mode #chiragVisits{grid-template-columns:minmax(0,1fr);max-width:820px;margin:0 auto}
+.review-card{border-color:#5a7488;padding:21px}
+.review-card .scene-order{font-size:12px;color:#a6cde6;font-weight:750}
+.review-card p{margin:12px 0 0}
+.review-card .review-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.review-card .review-head h3{font-size:19px}
+.review-card .review-head small{color:#bbcad6}
+.review-card details{margin-top:14px;padding:12px;background:#213249}
+#chirag-review>.list-note{max-width:870px;margin:0 auto 14px}
+@media(max-width:680px){.focus-selector{align-items:stretch}.focus-selector .toolbar{width:100%}.focus-selector .toolbar button{flex:1}.review-card{padding:15px}}
 </style></head>
-<body>
-<header><div><div class="kicker">Four Walls · Story Lab / Director planning</div><h1>Chronological Rebuild Board</h1><p class="sub">New proposal, not an edit to any approved episode. Dhika E02 review and FWFS E02–E03 comparison.</p></div><a class="button-link" href="./index.html">← Existing FWFS Story Lab</a></header>
+<body class="focus-mode">
+<header><div><div class="kicker">Four Walls · Story Lab / Director planning</div><h1>FWFS · Chirag Tuesday Review</h1><p class="sub">Focus view: only the four linked encounters from Tuesday 20 Oct 2026. Other planning is hidden until you request it.</p></div><a class="button-link" href="./index.html">← Existing FWFS Story Lab</a></header>
 <main>
+<div class="focus-selector"><div><strong>Abhi sirf EP01 · Tuesday · 4 Chirag encounters review karo.</strong><div class="muted">All existing episodes remain unchanged. Cards contain proposed plot corrections, not new final prose.</div></div><div class="toolbar"><button type="button" id="focusMode" aria-pressed="true">Only 4 scenes</button><button type="button" id="fullMode" aria-pressed="false">Show full board</button></div></div>
+<section id="chirag-review"><div class="bar"><h2>Start here — EP01 Tuesday 20 Oct · 4 encounters</h2><span class="flag">PENDING BEFORE NEXT EPISODE</span></div><p class="list-note">Updated V2: A continuously escalating Chirag day. Each later visit carries exact memories of earlier Tuesday encounters; each woman knows only her own scene. All scene durations below are proposed, not source-confirmed. Original stories remain unchanged.</p><div class="grid" id="chiragVisits"><div class="empty">Loading the continuous day plan…</div></div><h3 class="travel-heading" style="margin-top:18px">Unverified travel / between-visit gaps</h3><div class="grid" id="chiragGaps"></div><p class="list-note travel-reference"><a href="./fwfs-chirag-tuesday-continuity-v2.json" target="_blank" rel="noopener">Open the complete proposed continuity plan</a> · All four cross-visit transitions are unapproved until reviewed.</p></section>
 <div class="intro"><span class="tag">Unapproved · Existing stories protected</span><p><strong>Director instruction:</strong> keep all previous FWFS E01–E05 prose, reader views, timestamps and approvals untouched. The six-episode split is for discussion only. No rewrite or renumber until explicitly confirmed.</p><p class="list-note">Source checklist entries start unchecked. Ticking a task moves it into the “Finalised (my review)” section <strong>in this browser only</strong>; it is not a published director approval or a GitHub change. For shared/canon approval, update the plan through the connected editor.</p></div>
 <section><div class="bar"><h2>To Be Done / Finalised</h2><span class="mini" id="progress">0 / 21 locally checked</span></div><div class="grid"><div class="card"><h3>To Be Done <span class="count" id="todoCount"></span></h3><p class="muted">All tasks unchecked by default — review and discuss before checking.</p><div id="todo"></div></div><div class="card done"><h3>Finalised — My Review <span class="count" id="doneCount"></span></h3><p class="muted">Personal checklist only. It does not lock or rewrite the story.</p><div id="done"></div><button id="reset" type="button">Reset local ticks</button></div></div></section>
-<section><div class="bar"><h2>Priority Review · Tuesday 20 Oct · One Chirag, Four Visits</h2><span class="flag">PENDING BEFORE NEXT EPISODE</span></div><p class="list-note">Updated V2: A continuously escalating Chirag day. Each later visit carries exact memories of earlier Tuesday encounters; each woman knows only her own scene. All scene durations below are proposed, not source-confirmed. Original stories remain unchanged.</p><div class="grid" id="chiragVisits"><div class="empty">Loading the continuous day plan…</div></div><h3 style="margin-top:18px">Unverified travel / between-visit gaps</h3><div class="grid" id="chiragGaps"></div><p class="list-note"><a href="./fwfs-chirag-tuesday-continuity-v2.json" target="_blank" rel="noopener">Open the complete proposed continuity plan</a> · All four cross-visit transitions are unapproved until reviewed.</p></section>
+
 <section><div class="bar"><h2>Proposed E01 → Six Day-Wise Episodes</h2><span class="flag">NOT APPLIED TO CANON</span></div><p class="list-note">Dates inferred by placing original Saturday–Tuesday on 17–20 Oct 2026; verify before finalisation. Click a proposed episode for its exact event order.</p><div class="grid" id="recut"></div></section>
 <section><h2>Dhika Episode 02 — Source Event Study</h2><p class="list-note">Complete event groups L005–155, from original source. These are source chronology, not FWFS scene approvals.</p><div class="grid" id="dhika"></div></section>
 <section><h2>Existing FWFS E02 and E03 — Events to Reconcile</h2><p class="list-note">Real saved episode data, separated from suggestions. Watch for copied dramatic structure, repeated scenes and day gaps.</p><div class="grid" id="existing"></div></section>
@@ -20,6 +38,11 @@
 </main><script>
 (function(){
 const KEY="fwfs.rebuild.board.v1.localchecks";
+const focusButton=document.getElementById("focusMode"),fullButton=document.getElementById("fullMode");
+function setFocus(on){document.body.classList.toggle("focus-mode",on);focusButton.setAttribute("aria-pressed",String(on));fullButton.setAttribute("aria-pressed",String(!on));}
+focusButton.addEventListener("click",()=>setFocus(true));
+fullButton.addEventListener("click",()=>setFocus(false));
+
 const $=id=>document.getElementById(id);
 const node=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 const list=(entries,tag="ul")=>{const ul=node(tag,"events");for(const s of entries){ul.appendChild(node("li","",s));}return ul};
@@ -59,20 +82,35 @@ $("reset").addEventListener("click",()=>{if(confirm("Reset all personal review t
 fetch("./fwfs-chirag-tuesday-continuity-v2.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Tuesday plan HTTP "+r.status);return r.json()}).then(data=>{
   $("chiragVisits").replaceChildren();
   for(const v of data.continuityCurve){
-    const card=node("article","card");
-    card.appendChild(node("div","tag",v.sourceStart+"–"+v.proposedEnd+" · "+v.location+" · proposed duration "+v.proposedMinutes+"min"));
-    card.appendChild(node("h3","",v.order+" · "+v.who));
-    card.appendChild(node("div","muted","EXISTING: "+v.onPage));
-    card.appendChild(node("p","","PROPOSED ENTRY STATE: "+v.chiragEntering));
-    card.appendChild(node("p","","RISING MOMENT: "+v.concreteEscalation));
-    card.appendChild(node("p","","PHYSICAL / OBSERVABLE STEP (PROPOSED): "+v.physical));
-    card.appendChild(node("p","muted","EXIT / CARRY-FORWARD: "+v.chiragLeaving));
+    const card=node("article","card review-card");
+    card.id="chirag-visit-"+v.order;
+    card.appendChild(node("div","scene-order","VISIT "+v.order+" OF 4 · "+v.sourceStart+" start · "+v.location));
+    const head=node("div","review-head");
+    head.appendChild(node("h3","",v.who));
+    head.appendChild(node("small","","Proposed finish: "+v.proposedEnd));
+    card.appendChild(head);
+    const existing=node("p","","");
+    existing.appendChild(node("strong","","Already written: "));
+    existing.appendChild(document.createTextNode(v.onPage));
+    card.appendChild(existing);
+    const change=node("p","","");
+    change.appendChild(node("strong","","New plot change: "));
+    change.appendChild(document.createTextNode(v.concreteEscalation));
+    card.appendChild(change);
+    const visible=node("p","","");
+    visible.appendChild(node("strong","","Visible reaction: "));
+    visible.appendChild(document.createTextNode(v.physical));
+    card.appendChild(visible);
+    const consequence=node("p","","");
+    consequence.appendChild(node("strong","","Carries to next visit: "));
+    consequence.appendChild(document.createTextNode(v.chiragLeaving));
+    card.appendChild(consequence);
     const details=node("details","");
-    const summary=node("summary","","Full staging, duration and knowledge contrast");
-    details.appendChild(summary);
-    details.appendChild(node("p","","Scene duration: "+v.durationPlan));
-    details.appendChild(node("p","","What she knows: "+v.womanKnowledge));
-    details.appendChild(node("p","","Reader hook: "+v.readerHook));
+    details.appendChild(node("summary","","More details (optional)"));
+    details.appendChild(node("p","","Previous memory: "+v.chiragEntering));
+    details.appendChild(node("p","","Proposed duration: "+v.durationPlan));
+    details.appendChild(node("p","","Her knowledge: "+v.womanKnowledge));
+    details.appendChild(node("p","","Reader perspective: "+v.readerHook));
     card.appendChild(details);
     $("chiragVisits").appendChild(card);
   }
