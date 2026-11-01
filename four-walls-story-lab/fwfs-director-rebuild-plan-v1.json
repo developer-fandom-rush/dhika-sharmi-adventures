@@ -112,7 +112,36 @@
         "Around 7 Shivani at Sinha home: course brochures, deliberately chosen blouse; an unexpected fastening issue alters what she planned; she must separate intention from accident.",
         "8:15 PM Shivani–Aditya at Sinha flat: existing FWFS E03 P1 begins directly after her Chirag meeting. She tells him the decorative blouse fastening broke, not the complete encounter; conversation and evening routine continue to Wednesday morning. Retain original part reference, do not duplicate it in EP07."
       ],
-      "source": "E01 P06; P07 four scenes"
+      "source": "E01 P06; P07 four scenes",
+      "continuityReview": {
+        "priority": "BLOCKING_NEXT_EPISODE",
+        "status": "PENDING_DIRECTOR_REVIEW",
+        "planningFile": "four-walls-story-lab/fwfs-chirag-tuesday-continuity-v2.json",
+        "sourceManuscriptsChanged": false,
+        "timelineProposals": [
+          [
+            "Shreya",
+            "09:25",
+            "10:55"
+          ],
+          [
+            "Taniya",
+            "14:00",
+            "15:00"
+          ],
+          [
+            "Ankita",
+            "16:03",
+            "17:00"
+          ],
+          [
+            "Shivani",
+            "~19:00",
+            "19:55"
+          ]
+        ],
+        "keyRule": "Keep a single Chirag viewpoint across the day: memory, anticipation and personal tension build with specific callbacks at each later visit; no unexplained narrative reset. Proposed exit times are NOT in existing source."
+      }
     }
   ],
   "originalE02": [
@@ -319,7 +348,7 @@
     {
       "id": "C21",
       "name": "Chirag Tuesday continuous viewpoint and travel audit",
-      "details": "Review four Tuesday visits in one chronological thread. Confirm travel windows, mood carry-forward, earlier same-day memories and separate women's knowledge. Do not proceed to the next episode before this director review. Detailed plan: fwfs-chirag-tuesday-continuity-v1.json."
+      "details": "Priority before planning EP07. Chirag has ONE continuous, increasingly charged Tuesday: Shreya 09:25, Taniya 14:00, Ankita 16:03, Shivani about 19:00. Each later encounter must recall earlier SAME-DAY encounters; each woman knows only her own reaction. Plan proposed durations/travel, visible changes in composure and reader dramatic irony. Do not reset his memory or narrative tension. Detailed proposed v2: fwfs-chirag-tuesday-continuity-v2.json. Leave task unchecked until director review."
     }
   ],
   "copyEvidence": [
