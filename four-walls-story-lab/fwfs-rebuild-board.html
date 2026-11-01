@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FWFS · Director Rebuild Board (Proposed)</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#101724;color:#e9eef6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#223850 0,transparent 34%),#101724;line-height:1.52}a{color:#9bc8ff}header{padding:24px 5vw;background:#142339;border-bottom:1px solid #374354;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap}h1{font-size:clamp(22px,4vw,34px);margin:2px 0}h2{font-size:22px;margin:0 0 6px}h3{font-size:17px;margin:0 0 5px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:#aac6dd;font-weight:700}.sub{color:#b2c0cf;margin:3px 0 0}.button-link{color:#e8f0f6;background:#25425a;padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid #54708b}main{max-width:1260px;margin:24px auto;padding:0 20px 70px}.intro{padding:20px;border:1px solid #50627a;border-radius:14px;background:#1a2a3c;margin-bottom:20px}section{margin:24px 0} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(315px,1fr));gap:14px}.card{background:#192638;border:1px solid #394d62;border-radius:13px;padding:17px}.card h3{margin:5px 0}.muted{color:#aebed0;font-size:13px}.tag{font-size:11px;font-weight:800;color:#dfbd85;letter-spacing:.08em;text-transform:uppercase}.events{margin:10px 0 0;padding-left:18px}.events li{margin:8px 0}.events li::marker{color:#a4c8e5}details{border-radius:10px}summary{cursor:pointer;font-weight:650;color:#dbe7f2}summary:hover{color:#fff}.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}.mini{background:#22344b;border:1px solid #526a80;padding:6px 11px;border-radius:8px;font-size:12px}.task{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;margin:10px 0;border:1px solid #445369;background:#1b2b3d;border-radius:10px}.task input{width:20px;height:20px;accent-color:#93bfe8;flex:none;cursor:pointer;margin-top:3px}.task .detail{color:#b2bfce;font-size:13px;margin-top:4px}.task label{font-weight:650;cursor:pointer}.done .task{background:#1b2d31;border-color:#516b69}.count{color:#e1eaf6;font-weight:700}footer{font-size:12px;color:#9eadbf;margin-top:30px}.sources{display:flex;gap:10px;flex-wrap:wrap}.sources a{font-size:12px}.flag{display:inline-block;padding:3px 7px;background:#543d28;color:#ffe6ac;border-radius:4px;font-size:11px}.list-note{font-size:13px;color:#bdcadd}.line{border:none;border-top:1px solid #34475b;margin:24px 0}button{cursor:pointer;background:#213c54;color:#e4f1fc;border:1px solid #4a647b;border-radius:9px;padding:9px 12px}button:hover{background:#315270}.toolbar{display:flex;gap:7px;flex-wrap:wrap}.empty{padding:16px;color:#9fb5c9;border:1px dashed #516476;border-radius:10px}
+</style></head>
+<body>
+<header><div><div class="kicker">Four Walls · Story Lab / Director planning</div><h1>Chronological Rebuild Board</h1><p class="sub">New proposal, not an edit to any approved episode. Dhika E02 review and FWFS E02–E03 comparison.</p></div><a class="button-link" href="./index.html">← Existing FWFS Story Lab</a></header>
+<main>
+<div class="intro"><span class="tag">Unapproved · Existing stories protected</span><p><strong>Director instruction:</strong> keep all previous FWFS E01–E05 prose, reader views, timestamps and approvals untouched. The six-episode split is for discussion only. No rewrite or renumber until explicitly confirmed.</p><p class="list-note">Source checklist entries start unchecked. Ticking a task moves it into the “Finalised (my review)” section <strong>in this browser only</strong>; it is not a published director approval or a GitHub change. For shared/canon approval, update the plan through the connected editor.</p></div>
+<section><div class="bar"><h2>To Be Done / Finalised</h2><span class="mini" id="progress">0 / 20 locally checked</span></div><div class="grid"><div class="card"><h3>To Be Done <span class="count" id="todoCount"></span></h3><p class="muted">All tasks unchecked by default — review and discuss before checking.</p><div id="todo"></div></div><div class="card done"><h3>Finalised — My Review <span class="count" id="doneCount"></span></h3><p class="muted">Personal checklist only. It does not lock or rewrite the story.</p><div id="done"></div><button id="reset" type="button">Reset local ticks</button></div></div></section>
+<section><div class="bar"><h2>Proposed E01 → Six Day-Wise Episodes</h2><span class="flag">NOT APPLIED TO CANON</span></div><p class="list-note">Dates inferred by placing original Saturday–Tuesday on 17–20 Oct 2026; verify before finalisation. Click a proposed episode for its exact event order.</p><div class="grid" id="recut"></div></section>
+<section><h2>Dhika Episode 02 — Source Event Study</h2><p class="list-note">Complete event groups L005–155, from original source. These are source chronology, not FWFS scene approvals.</p><div class="grid" id="dhika"></div></section>
+<section><h2>Existing FWFS E02 and E03 — Events to Reconcile</h2><p class="list-note">Real saved episode data, separated from suggestions. Watch for copied dramatic structure, repeated scenes and day gaps.</p><div class="grid" id="existing"></div></section>
+<section><h2>Verified source records</h2><div class="sources" id="sources"></div></section>
+<footer>FWFS Director Rebuild Board · v1 · 01 Nov 2026 · No previously written manuscripts changed. Full discussion continues through original Dhika E10 before any episode rewriting.</footer>
+</main><script>
+(function(){
+const KEY="fwfs.rebuild.board.v1.localchecks";
+const $=id=>document.getElementById(id);
+const node=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
+const list=(entries,tag="ul")=>{const ul=node(tag,"events");for(const s of entries){ul.appendChild(node("li","",s));}return ul};
+let plan;
+function makeCard(item,what){
+  const card=node("article","card");
+  const top=node("div","tag",what==="recut"?item.date+" · "+item.time:what==="dhika"?item.when:item.when+" · "+item.status);card.appendChild(top);
+  card.appendChild(node("h3","",what==="recut"?item.id+" · "+item.title:item.label));
+  const desc=what==="dhika"?[item.event]:item.events;
+  const details=node("details","");if(what==="recut")details.open=false;
+  const sum=node("summary","","Show "+desc.length+" exact event"+(desc.length===1?"":"s"));
+  details.appendChild(sum);details.appendChild(list(desc,"ol"));
+  if(item.source||item.evidence)details.appendChild(node("p","muted","Source: "+(item.source||item.evidence)));
+  card.appendChild(details);return card;
+}
+function renderTasks(){
+  let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+  $("todo").replaceChildren();$("done").replaceChildren();
+  let done=0;
+  for(const issue of plan.issues){
+    const checked=!!saved[issue.id];if(checked)done++;
+    const parent=checked?$("done"):$("todo");
+    const wrap=node("div","task"),check=document.createElement("input");
+    check.type="checkbox";check.checked=checked;check.id="fwfs-task-"+issue.id;
+    const body=node("div","");const title=node("label","",issue.id+" · "+issue.name);title.htmlFor=check.id;
+    const detail=node("div","detail",issue.details);
+    body.append(title,detail);wrap.append(check,body);parent.appendChild(wrap);
+    check.addEventListener("change",()=>{let state={};try{state=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}state[issue.id]=check.checked;try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}renderTasks();});
+  }
+  $("progress").textContent=done+" / "+plan.issues.length+" locally checked";
+  $("todoCount").textContent="("+ (plan.issues.length-done)+")";
+  $("doneCount").textContent="("+done+")";
+  if(!done)$("done").append(node("div","empty","No tasks locally checked yet."));
+  if(done===plan.issues.length)$("todo").append(node("div","empty","All tasks locally reviewed. Source canon is still unchanged."));
+}
+$("reset").addEventListener("click",()=>{if(confirm("Reset all personal review ticks for this browser?")){try{localStorage.removeItem(KEY)}catch(e){}renderTasks();}});
+fetch("./fwfs-director-rebuild-plan-v1.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Planning JSON HTTP "+r.status);return r.json()}).then(data=>{
+  plan=data;renderTasks();for(const x of data.recut)$("recut").appendChild(makeCard(x,"recut"));
+  for(const x of data.originalE02)$("dhika").appendChild(makeCard(x,"dhika"));
+  for(const x of data.existingFWFS)$("existing").appendChild(makeCard(x,"existing"));
+  for(const [key,url]of Object.entries(data.sources)){const a=node("a","",key);a.href=url;a.target="_blank";a.rel="noopener noreferrer";$("sources").appendChild(a);}
+}).catch(e=>{const p=node("div","empty","Could not load the planned board data: "+e.message);$("todo").appendChild(p);});
+})();
+</script></body></html>
