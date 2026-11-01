@@ -1,0 +1,78 @@
+{
+  "schema": "fwfs.director.ep09.v1",
+  "episode": "EP09",
+  "day": "Wednesday, 21 October 2026",
+  "range": "7:45–8:45 PM (proposed times)",
+  "title": "Shivani & Taniya · Friendship Turns Competitive",
+  "status": "DIRECTOR_APPROVED_PLOT_OUTLINE_NOT_PROSE",
+  "relationToEP08": "Parallel to Wed 7:32 PM onwards Ankita-Shreya dinner; do not combine the gatherings.",
+  "scenes": [
+    {
+      "id": "09.01",
+      "time": "Wed 21 Oct · 7:45 PM",
+      "people": "Shivani, Taniya",
+      "action": "At the clubhouse, the two friends compare wedding photographs and expenses. Their familiarity makes the conversation natural; neither has yet told the other what happened with Chirag on Tuesday.",
+      "visual": "Clubhouse table → photo album and notes → laughing over wedding errors",
+      "knowledge": "Each knows only her own Tuesday interaction.",
+      "escalation": "Friends are comfortable enough to discuss private surprises.",
+      "origin": "Conversation EP09 director review",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.02",
+      "time": "Wed 21 Oct · ~7:55 PM",
+      "people": "Shivani, Taniya; shop staff by phone",
+      "action": "They ask at the shop whether Chirag is working. They learn he has taken sudden leave. No cause is stated. That uncertainty prompts the friends to wonder whether Tuesday's awkward events contributed.",
+      "visual": "Phone on speaker → shop confirms leave → women exchange surprised looks",
+      "knowledge": "Neither knows why Chirag is absent and neither should state a cause as fact.",
+      "escalation": "A shared unresolved absence becomes the trigger for comparison.",
+      "origin": "Director's explicit inquiry-before-comparison sequence",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.03",
+      "time": "Wed 21 Oct · ~8:02 PM",
+      "people": "Shivani, Taniya",
+      "action": "Taniya describes Tuesday's photo review and Chirag's abrupt departure with an unfinished image. Shivani describes Tuesday's course-brochure visit and the unexpected blouse-fastener problem. Both name what they directly noticed, not what they assume he felt.",
+      "visual": "Taniya gestures toward phone photo → Shivani traces brochure/doorway location → two perspectives",
+      "knowledge": "They now know one another's shared descriptions but not Chirag's private thoughts, other household visits or reasons for leave.",
+      "escalation": "Personal stories become comparable without claiming objective proof.",
+      "origin": "EP06 separate Tuesday experiences",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.04",
+      "time": "Wed 21 Oct · ~8:12 PM",
+      "people": "Shivani, Taniya",
+      "action": "The teasing becomes a small competition. They mime his stammering, pauses and attempts to leave, comparing who stood nearest, what each actually witnessed and how he reacted. Their reconstructions are subjective, not independently verified.",
+      "visual": "Two friends act out a doorstep reaction → laugh → compare their memories",
+      "knowledge": "Each account can differ in interpretation; they cannot know Shreya or Ankita's visits.",
+      "escalation": "Friendly contest escalates from private recollection to competitive attention.",
+      "origin": "Director's requested physical mimicry",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.05",
+      "time": "Wed 21 Oct · ~8:22 PM",
+      "people": "Shivani, Taniya",
+      "action": "The friends jokingly declare Shivani the winner of the comparison because her account feels more intense. Taniya smiles but privately wants a stronger response next time. Shivani privately decides she would prefer Chirag's special attention to stay hers. They do not speak these final intentions aloud.",
+      "visual": "Playful mock trophy gesture → Taniya thoughtful pause → Shivani briefly possessive expression",
+      "knowledge": "Winning is subjective; no confirmed Chirag preference.",
+      "escalation": "Both acquire opposed private intentions; tomorrow's behaviour will diverge.",
+      "origin": "Director decision: Shivani wins, both private motivations",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.06",
+      "time": "Wed 21 Oct · ~8:35–8:45 PM",
+      "people": "Shivani, Taniya",
+      "action": "Taniya invites Shivani AND Aditya to Saturday 24 October 1 PM lunch at the Arora residence. Both accept it as an ordinary friends-and-spouses plan and leave for their respective homes.",
+      "visual": "Phone calendar Saturday 1 PM → agreement → clubhouse exit",
+      "knowledge": "EP08 dinner occurs elsewhere at the same time. Saturday lunch already has a separate draft.",
+      "escalation": "Taniya-Shivani social bridge into Saturday without inventing a second invitation.",
+      "origin": "Existing Saturday lunch director draft",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    }
+  ],
+  "futureBoundary": "EP10 Thursday 22 October. Ankita enquires about Chirag independently; she has not heard the clubhouse conversation."
+}
