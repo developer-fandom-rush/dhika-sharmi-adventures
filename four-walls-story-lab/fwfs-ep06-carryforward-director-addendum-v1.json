@@ -126,5 +126,57 @@
     "ep09Written": "four-walls-story-lab/fwfs-ep09-private-written-draft-v1.json",
     "ep09Status": "NEW_DIRECTOR_WRITTEN_DRAFT_PENDING_APPROVAL",
     "confidentiality": "Only Taniya and Shivani share their own prior Tuesday stories. No Shreya/Ankita knowledge is transferred."
+  },
+  "emotionalContinuityReview": {
+    "episode": "EP06",
+    "scene": "06.06",
+    "stage": "DIRECTOR_REVIEW_NOT_PROSE_REWRITE",
+    "basis": "Shivani 51-paragraph revised source, 43-block original and Google Doc Tab 2 director instructions.",
+    "findings": [
+      {
+        "id": "E1",
+        "stage": "Arrival → teasing",
+        "gap": "Chirag is already visibly distressed by three previous experiences, but the story moves from this state to intense attention before showing his specific embarrassment, confusion or attempt to reset his task focus.",
+        "repair": "Use a short non-graphic internal decision/hesitation that names one specific memory and explains why he keeps trying to finish the paperwork."
+      },
+      {
+        "id": "E2",
+        "stage": "Shivani curiosity → confidence",
+        "gap": "Shivani assumes his unusual behaviour is entirely caused by her. The jump from uncertain observation to confident teasing is abrupt.",
+        "repair": "Establish a small interpretation/second-guessing beat grounded in what she actually sees; keep the reader informed she cannot know the three earlier encounters."
+      },
+      {
+        "id": "E3",
+        "stage": "Fastening surprise → renewed engagement",
+        "gap": "The first fastener failure visibly surprises her, but the scene moves quickly toward a deliberate next decision. Emotional cost and uncertainty are missing.",
+        "repair": "Let her register the garment problem and make a deliberate practical choice; keep the two-stage mechanical failure separate from her personal feelings."
+      },
+      {
+        "id": "E4",
+        "stage": "Repair assistance → change of behaviour",
+        "gap": "Chirag's hesitancy and uncertainty do not transition through a clear interpersonal signal before subsequent actions. The reader cannot tell when either character decides to cross the earlier interaction's boundaries.",
+        "repair": "Clarify both characters' expressed intention and response, rather than treating their physical proximity as permission."
+      },
+      {
+        "id": "E5",
+        "stage": "Stop instruction → later initiation",
+        "gap": "After Shivani says 'Bas. Kaam khatam karo. Phir chale jaana.', the current next decision conflicts with her stated instruction, and spatial separation is not resolved.",
+        "repair": "Treat 'Bas' as a real boundary. For any new continuation, require an explicit mutual decision and physically coherent positioning; otherwise end the interaction at that boundary."
+      },
+      {
+        "id": "E6",
+        "stage": "Departure → EP07 transition",
+        "gap": "Chirag leaves abruptly and paperwork remains unfinished, but the emotional consequences and Shivani's need to manage the situation before Aditya returns at 20:15 are underdeveloped.",
+        "repair": "Allow a brief non-graphic aftermath: embarrassment, uncertainty, incomplete task, and what she chooses not to share at the next existing scene."
+      },
+      {
+        "id": "E7",
+        "stage": "Fifty-five-minute scene",
+        "gap": "The 19:00–19:55 timing exists in editorial metadata, not in adequately grounded on-page work and transitions.",
+        "repair": "Ground the proposed 55-minute window in real brochure/fee/form review, practical pauses and credible visit steps; do not insert unsupported exact times as if canonical."
+      }
+    ],
+    "directorStatus": "No changes to intimate prose approved by this audit; findings may be applied in a separate revision after director review.",
+    "safeguard": "Original 43 source blocks and submitted 51-paragraph prose must not be silently overwritten."
   }
 }
