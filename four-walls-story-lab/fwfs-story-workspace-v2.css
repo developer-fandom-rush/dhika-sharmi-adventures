@@ -67,3 +67,15 @@
 #fwfs-planning .fwfs2-written-grid button{font-size:12px;text-align:left;line-height:1.5;margin:0}
 #fwfs-reader .fwfs2-md-prose strong{font-weight:750;color:#f2d6ae}
 #fwfs-reader .fwfs2-md-prose em{font-style:italic;color:#e9d8c1}
+
+/* Director-only submitted scene drafts — never presented as canonical reader text */
+#fwfs-planning .fwfs2-review-panel{border:1px solid #806e51;background:#29364a;padding:14px;margin:18px 0;border-radius:12px}
+#fwfs-planning .fwfs2-review-panel>summary{color:#f0d3a0;font-weight:750;padding:5px 0 12px;cursor:pointer}
+#fwfs-planning .fwfs2-review-panel .fwfs2-review-anchor{display:inline-block;color:#f0d2a0;text-decoration:underline;margin:8px 12px 10px 0}
+#fwfs-planning .fwfs2-review-panel button{display:inline-block;margin:6px 0 12px}
+#fwfs-planning .fwfs2-review-preview{font:13px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border:1px solid #557087;background:#132438;color:#f1ecdf;max-height:65vh;overflow:auto;border-radius:9px}
+#fwfs-planning .fwfs2-proposed-bridge{border-top:1px solid #607088;margin-top:16px;padding:12px 0}
+#fwfs-planning .fwfs2-proposed-bridge summary{font-weight:700;color:#f0d3a0}
+#fwfs-planning .fwfs2-proposed-bridge strong{display:block;font-size:12px;color:#f0d3a0;margin:14px 0 3px}
+#fwfs-planning .fwfs2-proposed-bridge p{font-size:13px;line-height:1.7;color:#c8d7e7}
+@media(max-width:600px){#fwfs-planning .fwfs2-review-preview{padding:10px;font-size:12px}}
