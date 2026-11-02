@@ -38,3 +38,25 @@
 #fwfs-reader .fwfs-r-episodes{flex-wrap:nowrap}
 #fwfs-planning .fwfs2-select{min-width:100%}
 }
+
+/* EP07 partial-source reading and EP08/EP12 manuscript fidelity */
+#fwfs-reader .fwfs2-source-caution{padding:12px 14px;border-left:3px solid #d8ac70;background:#263647;color:#f1d8b6;font-size:13px;line-height:1.65;margin-bottom:20px}
+#fwfs-reader .fwfs2-source-details{border-top:1px solid #3f546c;margin-top:27px;padding:13px 0}
+#fwfs-reader .fwfs2-source-details summary{cursor:pointer;color:#e4cb9e;font-size:13px;font-weight:750}
+#fwfs-reader .fwfs2-source-details p{font-size:12px;color:#b7c8d9;margin:11px 0}
+#fwfs-reader .fwfs2-raw-original{font:13px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:45vh;overflow:auto;background:#0c1c2c;border:1px solid #465a6b;border-radius:8px;padding:13px;color:#d9e6f2}
+#fwfs-reader .fwfs2-subheading{color:#eac892;border-top:1px solid #46596c;padding-top:15px;margin-top:22px;font-size:17px}
+#fwfs-reader .fwfs2-source-sub{font-size:13px;line-height:1.6;white-space:pre-wrap;color:#aabed0;margin:12px 0}
+#fwfs-reader .fwfs2-md-prose{font-family:inherit;line-height:1.85;white-space:pre-wrap}
+#fwfs-reader .fwfs2-prose strong,#fwfs-reader .fwfs2-prose b{font-weight:750;color:#f4dfbc}
+#fwfs-reader .fwfs2-empty{border:1px dashed #5b6f86;border-radius:12px;background:#15283c;padding:40px clamp(15px,4vw,30px);margin:15px auto}
+#fwfs-reader .fwfs2-empty h2{font-size:23px;margin-bottom:11px;color:#e7c58d}
+#fwfs-reader .fwfs2-empty p{max-width:60ch;margin:0 auto 20px;color:#c0d0df}
+#fwfs-reader .fwfs2-empty button{padding:11px 18px}
+#fwfs-reader .fwfs2-scenes button{max-width:270px;line-height:1.4}
+#fwfs-reader .fwfs-r-episodes button{font-size:12px}
+#fwfs-planning .fwfs2-plan-content button{display:block;margin:15px 0 2px}
+@media(max-width:640px){
+ #fwfs-reader .fwfs2-empty{padding:25px 14px}
+ #fwfs-reader .fwfs2-raw-original{font-size:12px}
+}
