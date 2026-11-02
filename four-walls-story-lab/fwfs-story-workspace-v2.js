@@ -128,6 +128,18 @@ function renderOriginalHtml(body,section){
  }
  return n;
 }
+function appendReadableMarkdown(to,value){
+ const re=/(\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
+ let last=0,match;
+ while((match=re.exec(value))!==null){
+  if(match.index>last)to.append(document.createTextNode(value.slice(last,match.index)));
+  const bold=match[0].startsWith("**");
+  const el=document.createElement(bold?"strong":"em");
+  el.textContent=match[0].slice(bold?2:1,bold?-2:-1);
+  to.append(el);last=match.index+match[0].length;
+ }
+ if(last<value.length)to.append(document.createTextNode(value.slice(last)));
+}
 function renderOriginalMarkdown(body,section){
  const raw=section.rawText;
  const lines=raw.split(/\r?\n/),groups=[];
@@ -139,7 +151,12 @@ function renderOriginalMarkdown(body,section){
   if(line!==""||g.length)g.push(line);
  }
  flush();
- for(const group of groups)body.append(node("p","fwfs2-prose fwfs2-md-prose",group));
+ for(const group of groups){
+  const p=node("p","fwfs2-prose fwfs2-md-prose");
+  const lines=group.split("\n");
+  lines.forEach((line,i)=>{if(i)p.append(document.createElement("br"));appendReadableMarkdown(p,line)});
+  body.append(p);
+ }
  const exact=node("details","fwfs2-source-details");
  exact.append(node("summary","","Show exact saved Markdown source"));
  exact.append(node("pre","fwfs2-raw-original",raw));
@@ -177,6 +194,12 @@ function renderReader(){
    if(state.showIds&&line.id)p.prepend(node("small","fwfs2-source-id",line.id+" · "));
    body.append(p);
   });count=rows.length;
+  if(section.originalRaw){
+   const original=node("details","fwfs2-source-details");
+   original.append(node("summary","","Show exact original numbered excerpt"));
+   original.append(node("pre","fwfs2-raw-original",section.originalRaw));
+   body.append(original);
+  }
  }
  const src=section.source||section.originalPart;
  if(src)body.append(node("p","fwfs2-original-source","Original reference: "+src+(section.originalSceneId?" · "+section.originalSceneId:"")));
@@ -256,6 +279,17 @@ function renderPlans(){
  pane.append(node("h2","",episode.id+" · "+episode.title));
  pane.append(node("p","fwfs2-muted",episode.status||"DIRECTOR PLOT"));
  pane.append(node("p","fwfs2-muted",episode.scenes.length+" planning scene records"));
+ if(state.planEp==="EP12"&&state.pack?.episodes?.EP12?.sections){
+   const written=state.pack.episodes.EP12.sections;
+   const index=node("details","fwfs2-plan-scene fwfs2-written-index");
+   index.append(node("summary","","Written manuscript index · "+written.length+" separate scenes"));
+   const items=node("div","fwfs2-written-grid");
+   written.forEach((section,i)=>{
+     const b=elButton("Scene "+two(i+1)+" · "+section.label.replace(/^Scene \d+\s*[—-]\s*/,""),"data-go","story-fwfs-unified");
+     b.dataset.fwfs2GotoEp="EP12";b.dataset.fwfs2GotoScene=String(i);items.append(b);
+   });
+   index.append(items);pane.append(index);
+  }
  for(const s of episode.scenes){
   const d=node("details","fwfs2-plan-scene");
   const sum=node("summary","","Scene "+s.id+" · "+(s.time||"")+" · "+(s.people||""));
@@ -339,6 +373,7 @@ function init(){
     d.episodes.EP07={status:"PLOT_ONLY",sections:data.scenes.map(s=>({label:s.id+" · "+s.people,sceneId:s.id,sourceStatus:"PLOT_ONLY"}))};
   }
   state.pack=d;initializeReader();
+  if(state.plans)renderPlans();
  }).catch(err=>{
   const body=$("fwfs-reader")?.querySelector(".fwfs-r-body");if(body)body.textContent="Reader could not load original sources: "+err.message;
  });
