@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><title>FWFS · Episode 09 · Private Comparison</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f2f0e9;background:#102035}
+*{box-sizing:border-box}body{margin:0}.shell{max-width:980px;margin:auto;padding:20px 18px 90px}
+a{color:#f3ca95}header{padding:32px 0 20px;border-bottom:1px solid #445a73}
+h1{margin:8px 0;font-size:clamp(25px,4vw,38px)}.status{color:#efd1a8;font-size:13px;line-height:1.65}
+main{max-width:790px;margin:24px auto}nav{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
+button,select{border:1px solid #72849a;background:#27415b;color:white;border-radius:9px;padding:10px 13px;font:inherit;cursor:pointer}
+button[aria-current="true"]{background:#8b6841;border-color:#e1b47e}
+h2{font-size:clamp(23px,3.5vw,31px);line-height:1.35}.prose{font-size:17px;line-height:1.9;padding:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.quote{border-left:3px solid #dba75b;padding-left:16px}.src{color:#b8c9da;font-size:12px;line-height:1.5;margin-top:3px}
+.panels{border:1px solid #3e5771;padding:18px;border-radius:13px;background:#152a40;margin:18px 0}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.low{font-size:13px;color:#b8c9da}.pager{display:flex;justify-content:space-between;gap:15px;margin-top:30px}
+@media(max-width:540px){.shell{padding:16px 13px 60px}.prose{font-size:16px}.panels{padding:13px}}
+</style></head>
+<body><div class="shell"><header><a href="./#fwfs-e09-p01-s01">← Main Story Lab</a>
+<h1>Episode 09 · Private Comparison</h1>
+<p class="status">Six-scene director manuscript draft. Wednesday dialogue is newly written; exact excerpts from Tuesday's EP06 sources are identified individually. Not yet canon-approved.</p></header>
+<main><div class="top"><label for="scene">Jump to a scene</label><select id="scene" aria-label="Choose scene"><option>Loading scene list…</option></select></div>
+<nav id="scene-nav" aria-label="Scene index"></nav>
+<section class="panels" id="reader" aria-live="polite"><p>Loading the EP09 draft…</p></section>
+<div class="pager"><button id="prev" type="button">← Previous scene</button><button id="next" type="button">Next scene →</button></div>
+<p class="low">Source: <a href="./fwfs-ep09-private-written-draft-v1.json">EP09 written draft data</a> · <a href="./fwfs-ep09-director-private-v2.json">Director plot</a>.</p></main></div>
+<script>
+(function(){
+"use strict";
+var scenes=[],n=0,nav=document.getElementById("scene-nav"),select=document.getElementById("scene"),host=document.getElementById("reader");
+function entry(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+function update(index){
+ if(!scenes.length)return;n=Math.max(0,Math.min(scenes.length-1,index));
+ var s=scenes[n];select.value=String(n);nav.querySelectorAll("button").forEach(function(b,i){b.setAttribute("aria-current",String(i===n))});
+ host.replaceChildren();host.append(entry("div","low","Scene "+s.sceneId+" · "+(s.time||"Wednesday")));
+ host.append(entry("h2","",s.label));
+ s.blocks.forEach(function(b){
+  var p=entry("p","prose"+(b.sourceType==="EXACT_EP06_QUOTE"?" quote":""),b.text);host.append(p);
+  if(b.sourceType==="EXACT_EP06_QUOTE"){host.append(entry("div","src","Verbatim EP06 source · "+b.sourceId))}
+ });
+ document.getElementById("prev").disabled=n===0;document.getElementById("next").disabled=n===scenes.length-1;
+ history.replaceState(null,"","?scene="+encodeURIComponent(s.sceneId));
+}
+fetch("./fwfs-ep09-private-written-draft-v1.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(function(d){
+ if(!Array.isArray(d.sections)||d.sections.length!==6)throw Error("Incomplete EP09 draft");
+ scenes=d.sections;select.replaceChildren();nav.replaceChildren();
+ scenes.forEach(function(s,i){var o=entry("option","",s.sceneId+" · "+s.label);o.value=String(i);select.append(o);
+ var b=entry("button","",s.sceneId+" · "+s.label);b.type="button";b.addEventListener("click",function(){update(i)});nav.append(b)});
+ var requested=new URLSearchParams(location.search).get("scene");var found=scenes.findIndex(function(s){return s.sceneId===requested});
+ update(found>=0?found:0);
+}).catch(function(err){host.replaceChildren(entry("p","","Unable to load EP09: "+err.message));});
+select.addEventListener("change",function(){update(Number(select.value))});
+document.getElementById("prev").addEventListener("click",function(){update(n-1)});
+document.getElementById("next").addEventListener("click",function(){update(n+1)});
+})();
+</script></body></html>
