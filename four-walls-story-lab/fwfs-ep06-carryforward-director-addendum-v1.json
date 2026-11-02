@@ -1,0 +1,81 @@
+{
+  "schema": "fwfs.ep06.director.carryforward.addendum.v1",
+  "episode": "EP06",
+  "title": "One continuous Tuesday — reader-visible carry-forward through all four visits",
+  "status": "DIRECTOR_REQUESTED_PLOT_UPDATE_PROPOSED_PROSE_NOT_REWRITTEN",
+  "created": "2026-11-02",
+  "sourcePolicy": "Append-only director directions. Original plot record and all existing written manuscripts remain unchanged. These new beats are not yet finished prose, and are not evidence that the original text contains them.",
+  "originalPlot": "four-walls-story-lab/fwfs-episode-01-six-part-review-v1.json",
+  "originalWritten": "four-walls-story-lab/fwfs-written-reading-pack-01-08-12.json#EP06",
+  "standingRules": [
+    "Four visits are ordered Shreya → Taniya → Ankita → Shivani on Tuesday 20 Oct; one character history, not four independent beginnings.",
+    "The reader has seen the earlier meetings, so later scenes should use brief concrete callbacks from Chirag's perspective, not an explanatory recap that interrupts the scene.",
+    "Ankita knows only her own encounter. She can interpret his uncharacteristic attention as a response to her; she has no information about Shreya or Taniya.",
+    "Shivani knows only what occurs at her apartment. Her unexpected blouse-fastener failure must stay an accident, not a planned result of another encounter.",
+    "Observable signs can be conveyed non-explicitly through speech, interrupted focus, eye contact, heavier breathing, guarded posture, and a rushed attempt to recover his composure.",
+    "No new intimate action, garment fall, wardrobe outcome, or explicit anatomical description is to be treated as existing written canon.",
+    "Do not change original prose while synchronizing the director plot. Proposed bridges must be commissioned and separately approved before appearing in Read Story."
+  ],
+  "scenes": {
+    "06.01": {
+      "flag": "BASELINE_CONFIRMED",
+      "intent": "Shreya's preparation establishes a deliberate visual contrast, while the practical photo assignment remains credible. No carry-forward from later visits is possible here."
+    },
+    "06.02": {
+      "flag": "PROSE_SOURCE_PRESENT; TRANSITION_BRIDGE_MISSING",
+      "entryState": "Chirag begins with the prior Sunday memory only; this is the first encounter of this Tuesday sequence.",
+      "observableChange": "His usual easy banter and task focus become less steady across the photo comparison.",
+      "exitCarry": "After leaving, retain a SPECIFIC remembered moment from the image comparison, not merely a generic attraction.",
+      "readerKnowledge": "Reader is explicitly positioned to recognize that this experience will influence the afternoon encounter.",
+      "editorialInstruction": "One brief reader-only transition after Shreya, before Taniya. Proposed bridge; no rewrite authorized."
+    },
+    "06.03": {
+      "flag": "EXISTING_PREPARATION",
+      "intent": "Taniya's own planned photo presentation is established. She cannot know about Shreya's earlier Tuesday meeting."
+    },
+    "06.04": {
+      "flag": "PROSE_SOURCE_PRESENT; CUMULATIVE_COMPARISON_NOT_EXPLICITLY_ESTABLISHED",
+      "entryState": "Chirag arrives remembering Shreya's two-photo comparison; the work is a new photo/decor task, not a reset.",
+      "observableChange": "Taniya's playful banter interrupts his concentration sooner than it did at Shreya's visit; he has difficulty finishing the final photo.",
+      "womanInterpretation": "Taniya can see her own influence and enjoy the teasing; she cannot infer the previous morning's cause.",
+      "exitCarry": "He leaves with two distinct, vivid events from the same day in mind. Reader expects these to affect his behaviour at Ankita's visit.",
+      "editorialInstruction": "A short, specific memory contrast at Taniya's entry and another at her exit must be added in approved prose. Plot-only directive until then."
+    },
+    "06.05": {
+      "flag": "PRIMARY_REVISION_NEEDED; ORIGINAL_PROSE_HAS_NO_EXPLICIT_EARLIER_VISIT_CALLBACK",
+      "entryState": "Before the document-verification door opens, Chirag has not shaken off the morning photoshoot or the afternoon photo review. He anticipates another unexpectedly personal exchange and is visibly struggling to maintain professional composure.",
+      "onPageCause": "Ankita's document checking and photo-upload workflow gives him a reason to remain. She notices his unusually hesitant replies, sustained attention, shifted gaze, and effort to return to the paperwork.",
+      "womanChoice": "Seeing his response, Ankita deliberately prolongs ordinary conversation and watches his expression more carefully. She interprets the reaction as something she uniquely provoked.",
+      "readerContrast": "The reader understands that Ankita is responding to an accumulated day-long state, even though her own presence also matters. Ankita must NOT think about Shreya or Taniya by name or magically know of their private visits.",
+      "exitConsequence": "Verification still completes, but a quick goodbye reveals that Chirag is less composed than at arrival. An anticipatory beat then connects to the final Shivani appointment.",
+      "proseGap": "The current Ankita manuscript has visible reactions and intentional attention, but does not explicitly show the mental handoff from Shreya and Taniya. Do not describe this new causality as already in published prose.",
+      "editorialInstruction": "Required plot-to-prose revision, separately staged; maintain original 39 blocks untouched until an approved revised manuscript exists."
+    },
+    "06.06": {
+      "flag": "PRIMARY_REVISION_NEEDED; FINAL_VISIT_MUST_PAY_OFF_ALL_THREE_PRIOR_ENCOUNTERS",
+      "entryState": "By the brochure visit, Chirag privately remembers distinct moments from Shreya, Taniya, and Ankita. The opening must register the cumulative distraction while the routine course-paperwork task remains believable.",
+      "characterContrast": "Shivani's ordinarily reserved manner and the unfamiliar deliberate clothing choice catch him off guard. She sees only the reactions occurring in her own home.",
+      "turningPoint": "The already-written fastening problem is accidental, interrupts the ordinary task, and creates confusion and embarrassment. Do not silently upgrade it into a complete garment fall or an additional physical event: the exact original manuscript remains the authority.",
+      "exitConsequence": "His attempt to resume normal composure fails; he apologizes and leaves abruptly. That departure must feel different from Shreya's completed task, Taniya's unfinished image, and Ankita's hurried verification goodbye.",
+      "readerContrast": "Reader has witnessed four visits in sequence; Shivani cannot know anything about the other three.",
+      "proseGap": "The Shivani source has the fastener event and reactions but not an explicit memory bridge from the previous three visits. A reader-only bridge is proposed, not yet in the original prose.",
+      "editorialInstruction": "Separate proposed entry/exit transition. No new garment outcome, nonconsensual act, or explicit scene is automatically approved."
+    }
+  },
+  "ep09Continuity": {
+    "09.01": "Neither Taniya nor Shivani knows about other visits. Their Wednesday exchange begins without shared knowledge.",
+    "09.02": "The shop leave inquiry precedes direct comparison; a cause for leave is not confirmed.",
+    "09.03": "The two women compare ONLY the events they personally witnessed Tuesday. Their descriptions are subjective.",
+    "09.04": "Their friendly competition is meaningful because each believes her own reaction caused his response. The reader alone knows he was carrying a continuous series of experiences.",
+    "09.05": "Shivani's reported experience may win the friends' subjective comparison, but does not establish Chirag's objective preference."
+  },
+  "acceptanceChecks": [
+    "Ankita opening shows the internal transition from two previous visits, not a fresh-start reaction.",
+    "Ankita's private interpretation remains limited to her room; reader's understanding is wider.",
+    "The task (verification) is completed rather than replaced by the director's escalation idea.",
+    "Shivani entrance references three previous private memories in Chirag POV without leaking them to Shivani.",
+    "The source fastener malfunction and exit remain unchanged until a director-approved revision.",
+    "EP09 conversation still follows leave enquiry and uses only what Taniya and Shivani could actually know.",
+    "All new prose gaps stay visibly labelled proposed; the reading pack remains verbatim."
+  ]
+}
