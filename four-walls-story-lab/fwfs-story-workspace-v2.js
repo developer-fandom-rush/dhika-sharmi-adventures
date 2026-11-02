@@ -7,7 +7,7 @@ const focusAnkitaDraft=new URLSearchParams(location.search).get("draft")==="ep06
 const ankitaDraftUrl="?draft=ep06-ankita#fwfs-director-planning";
 const focusShivaniPlot=new URLSearchParams(location.search).get("plot")==="ep06-shivani";
 const shivaniPlotUrl="?plot=ep06-shivani#fwfs-director-planning";
-const state={ep:"EP01",part:0,scene:0,pack:null,plans:null,ep06Addendum:null,planEp:"EP01",showIds:false,font:17,ticket:0};
+const state={ep:"EP01",part:0,scene:0,pack:null,plans:null,ep06Addendum:null,originalShivani:null,shivaniRevision:null,shivaniVersion:"revised",planEp:"EP01",showIds:false,font:17,ticket:0};
 const $=id=>document.getElementById(id);
 const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
 const two=n=>String(n).padStart(2,"0");
@@ -46,6 +46,10 @@ function enrichSavedScenes(pack){
  pack.episodes.EP12.sections.forEach(section=>section.sourceStatus="SAVED_MARKDOWN_SOURCE");
 }
 
+function applyShivaniVersion(){
+ if(!state.pack||!state.originalShivani||!state.shivaniRevision)return;
+ state.pack.episodes.EP06.sections[6]=state.shivaniVersion==="original"?state.originalShivani:state.shivaniRevision;
+}
 function sceneAt(){return getParts(state.ep)[state.part]?.[state.scene]}
 function currentSceneNumber(){return state.part*3+state.scene+1}
 function elButton(text,attr,val){const b=node("button","fwfs2-btn",text);b.type="button";if(attr)b.setAttribute(attr,val);return b}
@@ -193,9 +197,23 @@ function renderReader(){
   link.href=ankitaDraftUrl;p.append(" ",link);body.append(p);
  }
  if(state.ep==="EP06"&&currentSceneNumber()===7){
-  const p=node("p","fwfs2-review-note","Director scene 06.06 · Shivani. Original 43-block manuscript; updated director direction remains separate. ");
-  const a=node("a","fwfs2-review-anchor","Open 06.06 director plot");
-  a.href=shivaniPlotUrl;p.append(a);body.append(p);
+  const status=state.shivaniVersion==="revised"?"Updated Shivani director draft · 51 written paragraphs · pending final canon approval. Original 43-block source preserved.":"Original Shivani source · 43 blocks · unchanged.";
+  const p=node("p","fwfs2-review-note",status);
+  const a=node("a","fwfs2-review-anchor","Open scene 06.06 director plot");a.href=shivaniPlotUrl;p.append(" ",a);
+  body.append(p);
+  if(state.shivaniRevision){
+   const versions=node("div","fwfs2-shivani-versions");
+   for(const [value,label] of [["revised","Updated draft · 51"],["original","Original · 43"]]){
+    const b=elButton(label,"data-fwfs2-shivani-version",value);
+    b.setAttribute("aria-pressed",String(value===state.shivaniVersion));versions.append(b);
+   }
+   body.append(versions);
+   if(state.shivaniVersion==="revised"){
+    const src=node("a","fwfs2-review-anchor","Open submitted Google Doc (Tab 1)");
+    src.href="https://docs.google.com/document/d/18UUX8TkEFHPz34RLkxiQfPsD9rtObJKwxhCn8Jic0GY/edit";
+    src.target="_blank";src.rel="noopener noreferrer";body.append(src);
+   }
+  }
  }
  if(section.sourceStatus==="WORKING_SOURCE")body.append(node("p","fwfs2-source-caution","Existing revised Shivani draft. Wording preserved; full canon approval still pending."));
  if(section.sourceStatus==="RECONSTRUCTED_FROM_APPROVED_BEATS")body.append(node("p","fwfs2-source-caution","Scene 01 was reconstructed from approved beats. The missing original wording was not recovered."));
@@ -412,6 +430,10 @@ function init(){
   if(b.hasAttribute("data-fwfs2-side-part")){chooseReader(state.ep,Number(b.dataset.fwfs2SidePart),0);return}
   if(b.hasAttribute("data-fwfs-prev")){moveScene(-1);return}
   if(b.hasAttribute("data-fwfs-next")){moveScene(1);return}
+  if(b.hasAttribute("data-fwfs2-shivani-version")){
+   state.shivaniVersion=b.getAttribute("data-fwfs2-shivani-version");
+   applyShivaniVersion();renderReader();return;
+  }
   if(b.hasAttribute("data-fwfs2-ids")){state.showIds=!state.showIds;renderReader();return}
   if(b.hasAttribute("data-fwfs2-font")){state.font=Math.min(23,Math.max(14,state.font+(b.dataset.fwfs2Font==="plus"?1:-1)));renderReader();return}
   if(b.hasAttribute("data-fwfs2-review-open")){
@@ -454,7 +476,21 @@ function init(){
     const data=await fetchJSON("./fwfs-ep07-scenes-director-lock-v2.json");
     d.episodes.EP07={status:"PLOT_ONLY",sections:data.scenes.map(s=>({label:s.id+" · "+s.people,sceneId:s.id,sourceStatus:"PLOT_ONLY"}))};
   }
-  state.pack=d;initializeReader();
+  try{
+   const revision=await fetchJSON("./fwfs-ep06-shivani-director-revised-v1.json");
+   if(revision.blocks?.length!==51||revision.directorSceneId!=="06.06")throw Error("Shivani revised-source count mismatch");
+   state.originalShivani=d.episodes.EP06.sections[6];
+   state.shivaniRevision={
+    label:"Shivani — updated director draft · 51 paragraphs",
+    sceneId:"06.06",
+    blocks:revision.blocks,
+    status:revision.status,
+    sourceStatus:"DIRECTOR_REVISED_PROSE",
+    originalPart:"Updated director-reviewed Google Doc · original 43 blocks backed up in saved source pack",
+    source:revision.sourceDocUrl
+   };
+  }catch(err){console.warn("Expanded Shivani draft unavailable; original 43 blocks remain",err);}
+  state.pack=d;applyShivaniVersion();initializeReader();
   if(state.plans)renderPlans();
  }).catch(err=>{
   const body=$("fwfs-reader")?.querySelector(".fwfs-r-body");if(body)body.textContent="Reader could not load original sources: "+err.message;
