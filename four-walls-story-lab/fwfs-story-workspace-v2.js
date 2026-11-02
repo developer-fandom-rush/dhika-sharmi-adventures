@@ -3,6 +3,8 @@
 (()=>{"use strict";
 const PACK="./fwfs-written-reading-pack-01-08-12.json";
 const ids=Array.from({length:15},(_,i)=>"EP"+String(i+1).padStart(2,"0"));
+const focusAnkitaDraft=new URLSearchParams(location.search).get("draft")==="ep06-ankita";
+const ankitaDraftUrl="?draft=ep06-ankita#fwfs-director-planning";
 const state={ep:"EP01",part:0,scene:0,pack:null,plans:null,ep06Addendum:null,planEp:"EP01",showIds:false,font:17,ticket:0};
 const $=id=>document.getElementById(id);
 const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
@@ -183,6 +185,14 @@ function renderReader(){
  const ref="FWFS "+state.ep+" · Part "+two(state.part+1)+" · "+(section.sceneId||"Scene "+two(currentSceneNumber()));
  body.append(node("div","fwfs2-scene-label",ref));
  body.append(node("h2","fwfs2-scene-title",section.displayTitle||section.label));
+ if(state.ep==="EP06"&&currentSceneNumber()===6){
+  const p=node("p","fwfs2-review-note","This is the original Ankita scene · Director 06.05. The submitted revision is saved separately.");
+  const link=node("a","fwfs2-review-anchor","Open updated Ankita director-review draft");
+  link.href=ankitaDraftUrl;p.append(" ",link);body.append(p);
+ }
+ if(state.ep==="EP06"&&currentSceneNumber()===7){
+  body.append(node("p","fwfs2-review-note","Director scene 06.06 · Shivani. Original 43-block manuscript; updated director direction remains separate."));
+ }
  if(section.sourceStatus==="WORKING_SOURCE")body.append(node("p","fwfs2-source-caution","Existing revised Shivani draft. Wording preserved; full canon approval still pending."));
  if(section.sourceStatus==="RECONSTRUCTED_FROM_APPROVED_BEATS")body.append(node("p","fwfs2-source-caution","Scene 01 was reconstructed from approved beats. The missing original wording was not recovered."));
  let count=0;
@@ -275,6 +285,15 @@ function renderPlans(){
  const read=elButton("Open Episode Reader","data-go","story-fwfs-unified");read.dataset.fwfs2ReadEp=state.planEp;top.append(read);
  root.append(top);
  const pane=node("section","fwfs2-plan-pane");
+ if(state.planEp==="EP06"){
+  const jump=node("div","fwfs2-direct-navigation");
+  jump.append(node("strong","","EP06 · Quick scene access"));
+  const ankita=node("a","fwfs2-review-anchor","06.05 · Ankita · Open new review draft");
+  ankita.href=ankitaDraftUrl;jump.append(ankita);
+  const shivani=node("a","fwfs2-review-anchor","06.06 · Shivani · Open existing manuscript");
+  shivani.href="#fwfs-e06-p03-s01";jump.append(shivani);
+  pane.append(jump);
+ }
  pane.append(node("div","fwfs2-muted",episode.date||episode.day||""));
  pane.append(node("h2","",episode.id+" · "+episode.title));
  pane.append(node("p","fwfs2-muted",episode.status||"DIRECTOR PLOT"));
@@ -338,6 +357,16 @@ function renderPlans(){
       }
       panel.append(plan);
     }
+    if(focusAnkitaDraft){
+      d.open=true;panel.open=true;
+      const original=btn.textContent;
+      btn.textContent="Loading submitted Ankita draft…";btn.disabled=true;
+      pre.hidden=false;pre.textContent="Opening submitted director-review draft…";
+      fetchText(btn.dataset.fwfs2ReviewPath).then(raw=>{
+        pre.textContent=raw;btn.textContent="Hide submitted draft";btn.disabled=false;
+        requestAnimationFrame(()=>d.scrollIntoView({block:"start",behavior:"auto"}));
+      }).catch(err=>{pre.textContent="Draft could not load: "+err.message;btn.textContent=original;btn.disabled=false;});
+    }
     box.append(panel);
   }
   d.append(box);pane.append(d);
@@ -345,6 +374,7 @@ function renderPlans(){
  root.append(pane);
 }
 function initPlanning(){
+ if(focusAnkitaDraft)state.planEp="EP06";
  $("fwfs-planning").append(node("p","fwfs2-muted","Loading saved plot records…"));
  Promise.all([
   fetchJSON("./fwfs-episode-01-six-part-review-v1.json"),
