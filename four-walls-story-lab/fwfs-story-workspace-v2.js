@@ -9,6 +9,39 @@ const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.classNam
 const two=n=>String(n).padStart(2,"0");
 function chunks(arr,size=3){const out=[];for(let i=0;i<arr.length;i+=size)out.push(arr.slice(i,i+size));return out}
 function getParts(ep){return chunks(state.pack?.episodes?.[ep]?.sections||[],3)}
+const EP07_SOURCE="../data/stories/e03_shivani_part1_tuesday_night_revised_reader.md";
+async function loadEP07Slots(){
+ const [plan,raw]=await Promise.all([fetchJSON("./fwfs-ep07-scenes-director-lock-v2.json"),fetchText(EP07_SOURCE)]);
+ if(plan.scenes?.length!==11)throw Error("EP07 expected 11 planned scene records");
+ const found=[...raw.matchAll(/^(\d{3})[ \t]+([^\r\n]*)/gm)].map(m=>({id:m[1],text:m[2]}));
+ if(found.length!==22||found[0].id!=="001"||found[21].id!=="022")throw Error("EP07 existing Shivani passage source lines 001–022 cannot be verified");
+ const ranges={"07.03":[1,18],"07.05":[19,22]};
+ return {status:"PARTIAL_WORKING_SOURCE_2_OF_11",date:"Tue 20 Oct → Wed 21 Oct",scenesTotal:11,sourceExcerptCount:2,
+ sections:plan.scenes.map(scene=>{
+   const range=ranges[scene.id],written=Boolean(range);
+   return {label:scene.id+" · "+scene.people+" · "+scene.time,sceneId:scene.id,
+     status:written?"REVISED_WORKING_SOURCE_NOT_FULLY_CANON_APPROVED":"PLOT_ONLY",
+     sourceStatus:written?"WORKING_SOURCE":"PLOT_ONLY",
+     originalPart:written?"Shivani original source (previous E03 numbering) · "+range[0]+"–"+range[1]:"Director-locked plot scene only",
+     source:written?EP07_SOURCE:null,
+     originalRaw:written?raw.split(/\r?\n/).filter(l=>{const m=/^(\d{3})\s/.exec(l);return m&&Number(m[1])>=range[0]&&Number(m[1])<=range[1]}).join("\n"):null,
+     blocks:written?found.slice(range[0]-1,range[1]).map(x=>({id:x.id,text:x.text})):null
+   };
+ })};
+}
+async function fetchText(path){const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw Error(path+" HTTP "+r.status);return r.text()}
+function enrichSavedScenes(pack){
+ const ep8=pack.episodes.EP08;
+ if(ep8?.sections?.length!==15||pack.episodes.EP12?.sections?.length!==12)throw Error("EP08/EP12 source scene coverage incomplete");
+ ep8.sections.forEach((section,i)=>{
+  const parsed=new DOMParser().parseFromString(section.originalHtml,"text/html");
+  section.displayTitle=parsed.querySelector("h2")?.textContent?.trim()||"Scene "+two(i+1);
+  section.sourceStatus=i===0?"RECONSTRUCTED_FROM_APPROVED_BEATS":"SAVED_WRITTEN_SOURCE";
+  section.originalSceneId=section.label;
+ });
+ pack.episodes.EP12.sections.forEach(section=>section.sourceStatus="SAVED_MARKDOWN_SOURCE");
+}
+
 function sceneAt(){return getParts(state.ep)[state.part]?.[state.scene]}
 function currentSceneNumber(){return state.part*3+state.scene+1}
 function elButton(text,attr,val){const b=node("button","fwfs2-btn",text);b.type="button";if(attr)b.setAttribute(attr,val);return b}
@@ -25,13 +58,14 @@ function episodeRail(){
  const box=host.querySelector(".fwfs-r-episodes");box.replaceChildren();
  ids.forEach(id=>{
    const written=Boolean(state.pack.episodes[id]?.sections?.length);
-   const b=elButton(id+" · "+(written?"Read":"Plot"),"data-fwfs2-ep",id);
+   const b=elButton(id+" · "+(id==="EP07"?"2 drafts / 11":written?"Read":"Plot"),"data-fwfs2-ep",id);
    b.setAttribute("aria-selected",String(id===state.ep));b.title=written?"Saved written scenes":"Planning only — no completed prose";
    box.append(b);
  });
 }
 function sceneRows(section){
  if(section.blocks)return section.blocks.map(b=>({id:b.id,text:b.text}));
+ if(section.sourceStatus==="PLOT_ONLY")return [];
  if(typeof section.rawText==="string"){
    return section.rawText.split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean).map(t=>({id:"",text:t}));
  }
@@ -47,7 +81,7 @@ function setReaderMeta(){
  const host=$("fwfs-reader");if(!host)return;
  const written=state.pack.episodes[state.ep];
  host.querySelector(".fwfs-r-title").textContent="FWFS · Episode "+state.ep.slice(2);
- host.querySelector(".fwfs-r-status").textContent=written?"WRITTEN SOURCE · Saved wording preserved · Part/scene splits are editorial only":"PLOT ONLY · No finished manuscript available for this episode";
+ host.querySelector(".fwfs-r-status").textContent=state.ep==="EP07"?"PARTIAL WORKING SOURCE · 2 of 11 scenes have saved revised passages; 9 are plot only. These excerpts were NOT fully canon-approved.":written?"WRITTEN SOURCE · Saved wording preserved · Part/scene splits are editorial only":"PLOT ONLY · No finished manuscript available for this episode";
  const parts=host.querySelector(".fwfs-r-parts");parts.replaceChildren();
  getParts(state.ep).forEach((group,i)=>{
    let start=i*3+1,end=i*3+group.length;
@@ -56,10 +90,61 @@ function setReaderMeta(){
  });
  const sceneNav=host.querySelector(".fwfs2-scenes");sceneNav.replaceChildren();
  if(written) getParts(state.ep)[state.part]?.forEach((scene,i)=>{
-   const b=elButton("Scene "+two(state.part*3+i+1)+" · "+scene.label,"data-fwfs2-scene",String(i));
+   const b=elButton((scene.sceneId||"Scene "+two(state.part*3+i+1))+" · "+(scene.displayTitle||scene.label)+(scene.sourceStatus==="PLOT_ONLY"?" · Unwritten":""),"data-fwfs2-scene",String(i));
    b.setAttribute("aria-selected",String(state.scene===i));sceneNav.append(b);
  });
  host.querySelector(".fwfs-r-label").textContent=written?"Part "+two(state.part+1)+" · Scene "+two(currentSceneNumber()):"Unwritten episode";
+}
+function appendSafeInline(from,to){
+ for(const child of from.childNodes){
+  if(child.nodeType===3){to.appendChild(document.createTextNode(child.nodeValue));continue}
+  if(child.nodeType!==1)continue;
+  const tag=child.tagName.toLowerCase();
+  if(tag==="br"){to.append(document.createElement("br"));continue}
+  const allowed=["strong","b","em","i","u","small","code","span"];
+  if(allowed.includes(tag)){const safe=document.createElement(tag);appendSafeInline(child,safe);to.append(safe)}
+  else appendSafeInline(child,to);
+ }
+}
+function renderOriginalHtml(body,section){
+ const doc=new DOMParser().parseFromString(section.originalHtml,"text/html");
+ const editorial=[];
+ let n=0;
+ for(const item of doc.body.children){
+  const tag=item.tagName.toLowerCase();
+  if(tag==="h2")continue;
+  if(tag==="div"||tag==="span"){editorial.push(item.textContent.trim());continue}
+  if(tag==="h3"){body.append(node("h3","fwfs2-subheading",item.textContent));continue}
+  if(tag!=="p"&&tag!=="blockquote")continue;
+  if(item.classList.contains("e02-context")){editorial.push(item.textContent.trim());continue}
+  const p=node(tag==="blockquote"?"blockquote":"p",item.classList.contains("sub")?"fwfs2-source-sub":"fwfs2-prose");
+  appendSafeInline(item,p);body.append(p);n++;
+ }
+ if(editorial.length){
+  const meta=node("details","fwfs2-source-details"),summary=node("summary","","Saved source notes / provenance");
+  meta.append(summary);
+  editorial.filter(Boolean).forEach(note=>meta.append(node("p","fwfs2-source-sub",note)));
+  body.append(meta);
+ }
+ return n;
+}
+function renderOriginalMarkdown(body,section){
+ const raw=section.rawText;
+ const lines=raw.split(/\r?\n/),groups=[];
+ let g=[];
+ function flush(){if(g.length){groups.push(g.join("\n"));g=[]}}
+ for(const line of lines){
+  if(/^E\d+-S\d+-L\d{3}\./.test(line)&&g.length)flush();
+  if(line===""&&g.length){flush();continue}
+  if(line!==""||g.length)g.push(line);
+ }
+ flush();
+ for(const group of groups)body.append(node("p","fwfs2-prose fwfs2-md-prose",group));
+ const exact=node("details","fwfs2-source-details");
+ exact.append(node("summary","","Show exact saved Markdown source"));
+ exact.append(node("pre","fwfs2-raw-original",raw));
+ body.append(exact);
+ return groups.length;
 }
 function renderReader(){
  if(!state.pack)return;
@@ -67,28 +152,35 @@ function renderReader(){
  episodeRail();setReaderMeta();setSidebar();
  const body=host.querySelector(".fwfs-r-body");body.replaceChildren();
  const section=sceneAt(),counter=host.querySelector(".fwfs-r-counter");
- if(!section){
-  const msg=node("div","fwfs2-empty");
-  msg.append(node("h2","", "Episode "+state.ep.slice(2)+" · Plot only"));
-  msg.append(node("p","", "Is episode ki planning saved hai, lekin complete prose available nahi hai. Planning ko actual story nahi maana jayega."));
-  const b=elButton("View director plot","data-go","fwfs-director-planning");msg.append(b);body.append(msg);
-  counter.textContent="No written scenes · Director planning separate";return;
- }
- const ref="FWFS "+state.ep+" · Part "+two(state.part+1)+" · Scene "+two(currentSceneNumber());
- body.append(node("div","fwfs2-scene-label",ref));
- body.append(node("h2","fwfs2-scene-title",section.label));
- const rows=sceneRows(section);
- for(const line of rows){
-   const p=node("p","fwfs2-prose",line.text);
-   if(state.showIds&&line.id){p.prepend(node("small","fwfs2-source-id",line.id+" · "));}
-   body.append(p);
- }
- const src=section.source||section.originalPart;
- if(src)body.append(node("p","fwfs2-original-source","Source: "+src));
- counter.textContent=rows.length+" original reading blocks · Scene "+currentSceneNumber()+" / "+state.pack.episodes[state.ep].sections.length;
  host.querySelector(".fwfs2-font-label").textContent=state.font+"px";
  body.style.setProperty("--fwfs2-font",state.font+"px");
- const toggle=host.querySelector("[data-fwfs2-ids]");toggle.textContent=state.showIds?"Hide source IDs":"Show source IDs";
+ host.querySelector("[data-fwfs2-ids]").textContent=state.showIds?"Hide source IDs":"Show source IDs";
+ if(!section||section.sourceStatus==="PLOT_ONLY"){
+  const msg=node("div","fwfs2-empty");
+  msg.append(node("h2","",section?(section.sceneId+" · Not yet written"):"Episode "+state.ep.slice(2)+" · Plot only"));
+  msg.append(node("p","","No approved full prose is available for this scene. Its original director plot is saved separately and will not be substituted into the story."));
+  const b=elButton("Open this episode in Director Planning","data-go","fwfs-director-planning");
+  b.dataset.fwfs2PlanEp=state.ep;msg.append(b);body.append(msg);
+  counter.textContent=section?"Scene "+currentSceneNumber()+" / "+state.pack.episodes[state.ep].sections.length+" · Plot only":"No written scenes";return;
+ }
+ const ref="FWFS "+state.ep+" · Part "+two(state.part+1)+" · "+(section.sceneId||"Scene "+two(currentSceneNumber()));
+ body.append(node("div","fwfs2-scene-label",ref));
+ body.append(node("h2","fwfs2-scene-title",section.displayTitle||section.label));
+ if(section.sourceStatus==="WORKING_SOURCE")body.append(node("p","fwfs2-source-caution","Existing revised Shivani draft. Wording preserved; full canon approval still pending."));
+ if(section.sourceStatus==="RECONSTRUCTED_FROM_APPROVED_BEATS")body.append(node("p","fwfs2-source-caution","Scene 01 was reconstructed from approved beats. The missing original wording was not recovered."));
+ let count=0;
+ if(section.originalHtml)count=renderOriginalHtml(body,section);
+ else if(typeof section.rawText==="string")count=renderOriginalMarkdown(body,section);
+ else {
+  const rows=sceneRows(section);
+  rows.forEach(line=>{const p=node("p","fwfs2-prose",line.text);
+   if(state.showIds&&line.id)p.prepend(node("small","fwfs2-source-id",line.id+" · "));
+   body.append(p);
+  });count=rows.length;
+ }
+ const src=section.source||section.originalPart;
+ if(src)body.append(node("p","fwfs2-original-source","Original reference: "+src+(section.originalSceneId?" · "+section.originalSceneId:"")));
+ counter.textContent=count+" original reading blocks · Scene "+currentSceneNumber()+" / "+state.pack.episodes[state.ep].sections.length;
 }
 function chooseReader(ep,part=0,scene=0,scroll=true,updateHash=true){
  if(!ids.includes(ep))ep="EP01";
@@ -157,7 +249,7 @@ function renderPlans(){
  state.plans.forEach(ep=>{const o=node("option","",ep.id+" · "+ep.title);o.value=ep.id;if(ep.id===state.planEp)o.selected=true;select.append(o);});
  select.dataset.fwfs2PlanSelect="true";
  top.append(select);
- const read=elButton("Read written scenes","data-go","story-fwfs-unified");read.dataset.fwfs2ReadEp=state.planEp;top.append(read);
+ const read=elButton("Open Episode Reader","data-go","story-fwfs-unified");read.dataset.fwfs2ReadEp=state.planEp;top.append(read);
  root.append(top);
  const pane=node("section","fwfs2-plan-pane");
  pane.append(node("div","fwfs2-muted",episode.date||episode.day||""));
@@ -171,6 +263,18 @@ function renderPlans(){
   const box=node("div","fwfs2-plan-content");
   for(const [title,value] of [["Plot",s.action],["Visual",s.visual],["Knowledge",s.knowledge],["Consequence",s.escalation],["Status",s.status]]){
    if(value) {box.append(node("strong","",title));box.append(node("p","",String(value)));}
+  }
+  if(["EP07","EP08","EP12"].includes(state.planEp)){
+   const sceneId=String(s.id||"");
+   let corresponding=-1;
+   if(state.planEp==="EP07"&&["07.03","07.05"].includes(sceneId))corresponding=Number(sceneId.split(".")[1])-1;
+   if(state.planEp==="EP08")corresponding=Number(sceneId.split(".")[1])-1;
+   if(state.planEp==="EP12")corresponding=episode.scenes.indexOf(s);
+   if(corresponding>=0){
+    const b=elButton("Open saved scene in Reader","data-go","story-fwfs-unified");
+    b.dataset.fwfs2GotoEp=state.planEp;b.dataset.fwfs2GotoScene=String(corresponding);
+    box.append(b);
+   }
   }
   d.append(box);pane.append(d);
  }
@@ -211,6 +315,11 @@ function init(){
   if(b.hasAttribute("data-fwfs2-read-ep")){
    chooseReader(b.dataset.fwfs2ReadEp,0,0,false);return;
   }
+  if(b.hasAttribute("data-fwfs2-plan-ep")){state.planEp=b.dataset.fwfs2PlanEp;renderPlans();return;}
+  if(b.hasAttribute("data-fwfs2-goto-ep")){
+   const ep=b.dataset.fwfs2GotoEp,index=Number(b.dataset.fwfs2GotoScene)||0;
+   chooseReader(ep,Math.floor(index/3),index%3,false);return;
+  }
  });
  $("fwfs-planning")?.addEventListener("change",e=>{
   if(e.target.matches("[data-fwfs2-plan-select]")){
@@ -221,8 +330,14 @@ function init(){
   const r=parseReadingHash();if(r)chooseReader(r.ep,r.p,r.s,false,false);
  });
  window.FWFSReader={select:(ep,p=1)=>chooseReader("EP"+String(ep).replace(/^EP/,"").padStart(2,"0"),Number(p)-1),selectEpisode:ep=>chooseReader("EP"+String(ep).replace(/^EP/,"").padStart(2,"0")),episodes:ids};
- fetchJSON(PACK).then(d=>{
+ fetchJSON(PACK).then(async d=>{
   if(d.sourceBlockTotal!==946||!d.episodes?.EP01?.sections?.length||!d.episodes?.EP12?.sections?.length)throw Error("Expected the verified 946-block source reading pack");
+  enrichSavedScenes(d);
+  try{d.episodes.EP07=await loadEP07Slots()}catch(err){
+    console.warn("EP07 source unavailable; exposing plot only",err);
+    const data=await fetchJSON("./fwfs-ep07-scenes-director-lock-v2.json");
+    d.episodes.EP07={status:"PLOT_ONLY",sections:data.scenes.map(s=>({label:s.id+" · "+s.people,sceneId:s.id,sourceStatus:"PLOT_ONLY"}))};
+  }
   state.pack=d;initializeReader();
  }).catch(err=>{
   const body=$("fwfs-reader")?.querySelector(".fwfs-r-body");if(body)body.textContent="Reader could not load original sources: "+err.message;
