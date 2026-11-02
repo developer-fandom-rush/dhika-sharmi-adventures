@@ -19,8 +19,17 @@
       "status": "active_source_portrait_user_supplied_previous_casting",
       "source": "four-walls-story-lab/assets/prologue-v1/reference-shivani.jpg",
       "sourceRepository": "developer-fandom-rush/dhika-sharmi-adventures",
-      "goaV1": "deprecated_wrong_face",
-      "futureUse": "Use source portrait's facial features; never reuse Goa v1 face"
+      "goaV1": "archived_wrong_face_retained",
+      "futureUse": "Use source portrait's facial features; approved standing Goa look is a costume example only; never reuse Goa v1 face",
+      "goaApproved": {
+        "status": "approved_user_positive_feedback",
+        "kind": "noncanonical_standing_swimwear_concept",
+        "driveFileId": "1g8QpGOrAujfk0W6dbV8VXtCEo1cGZhtQ",
+        "driveFolderId": "1V2GcQnVFZGGuhXVFa-o0PKtJsTrkSnt4",
+        "costume": "deep emerald green one-piece swimsuit",
+        "sourcePortrait": "four-walls-story-lab/assets/prologue-v1/reference-shivani.jpg",
+        "note": "Approved standing Goa look; old Goa v1 image remains deprecated."
+      }
     },
     {
       "id": "FWFS-SHR-01",
@@ -58,7 +67,9 @@
     "allFiveCollage": "https://drive.google.com/file/d/1RXGQE6z_9dhnYvhUNOY88_HtjJv9RqnB/view",
     "imagesChanged": false,
     "allowedUse": "Historical error review only",
-    "prohibitedUse": "Character face casting, visual continuity, episode illustration reference or prompt identity input"
+    "prohibitedUse": "Character face casting, visual continuity, episode illustration reference or prompt identity input",
+    "shivaniOldImageId": "1SUVAf3WeMByqf33IgLZWnA-uUR-5dUWx",
+    "shivaniArchiveVerified": true
   },
   "episodeOne": {
     "firstScene": "Wedding Courtyard, Sat Oct 17 2026 12:20 PM",
@@ -70,5 +81,22 @@
     ],
     "anika": "voice note only",
     "wardrobe": "Follow original manuscript; Goa v1 is non-canonical"
+  },
+  "lastGoaUpdate": "2026-11-02",
+  "approvedGoaImages": {
+    "folderId": "1V2GcQnVFZGGuhXVFa-o0PKtJsTrkSnt4",
+    "approved": [
+      {
+        "characterId": "FWFS-SHV-01",
+        "driveFileId": "1g8QpGOrAujfk0W6dbV8VXtCEo1cGZhtQ",
+        "standing": true
+      }
+    ],
+    "remaining": [
+      "FWFS-ANK-01",
+      "FWFS-SHR-01",
+      "FWFS-TAN-01",
+      "FWFS-ANI-01"
+    ]
   }
 }
