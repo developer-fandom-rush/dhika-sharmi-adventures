@@ -1,0 +1,408 @@
+{
+  "schema": "fwfs.plots.EP11-E15.v1",
+  "created": "2026-11-02",
+  "readers": {
+    "EP01toEP08": "fwfs-written-reading-pack-01-08-12.json",
+    "EP12": "fwfs-written-reading-pack-01-08-12.json"
+  },
+  "ambiguities": [
+    "The old UI numbers Wed 21 Oct dinner EP08. A separate old chronological Drive copy incorrectly labels that dinner EP07; this board preserves the UI's EP07 Tue-to-Wed bridge and EP08 Wed dinner.",
+    "EP11 raw director prompt is not a final full prose episode.",
+    "EP15 B Shreya/Chirag kiss is proposed, not confirmed finished prose."
+  ],
+  "episodes": [
+    {
+      "id": "EP11",
+      "title": "Taniya · Colonel Virendra / Prakash · Thursday Discoveries",
+      "day": "Thursday 22 Oct 2026",
+      "range": "Scene times pending final prose",
+      "status": "DIRECTOR_RAW_SOURCE_NOT_FINISHED",
+      "source": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/fwfs-ep11-taniya-director-verbatim-prompt-2026-11-01.md",
+      "theme": "Raw director instructions preserved; plot beats shown without inventing missing scene staging. EP10 and Friday tracks are separate.",
+      "scenes": [
+        {
+          "id": "11.01",
+          "time": "Colonel Virendra encounter",
+          "people": "Taniya, Colonel Virendra",
+          "action": "Director's Taniya-only Thursday source: a visit involving Colonel Virendra, a photograph-related private incident Taniya witnesses, and an unresolved personal reaction. This is an existing director-provided instruction, not finished prose.",
+          "origin": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/fwfs-ep11-taniya-director-verbatim-prompt-2026-11-01.md",
+          "status": "DIRECTOR_RAW_SOURCE_NOT_FINISHED"
+        },
+        {
+          "id": "11.02",
+          "time": "Prakash at Arora home",
+          "people": "Taniya, Prakash",
+          "action": "Taniya separately witnesses Prakash's private interest in Shivani; Prakash is unaware that Taniya observed him. This knowledge is a prerequisite for the later Saturday shared discovery.",
+          "origin": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/fwfs-ep11-taniya-director-verbatim-prompt-2026-11-01.md",
+          "status": "DIRECTOR_RAW_SOURCE_NOT_FINISHED"
+        },
+        {
+          "id": "11.03",
+          "time": "Nighttime with husband",
+          "people": "Taniya, Dev",
+          "action": "Taniya's evening with Dev carries the personal aftermath of both earlier discoveries. She keeps the private elder-man observations undisclosed; next-day continuity must reflect the changed emotional state.",
+          "origin": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/fwfs-ep11-taniya-director-verbatim-prompt-2026-11-01.md",
+          "status": "DIRECTOR_RAW_SOURCE_NOT_FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "EP12",
+      "title": "Shreya & Shivani · Sinha Family Dinner",
+      "day": "Friday 23 Oct 2026",
+      "range": "Scene times pending final prose",
+      "status": "EXISTING_WRITTEN_12_SCENES",
+      "source": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/e03-friday-scenes-manifest.json",
+      "theme": "Existing full 12-scene written manuscript included verbatim in the board's reader.",
+      "scenes": [
+        {
+          "id": "12.01",
+          "time": "Scenes 01–12 — Original written manuscript",
+          "people": "Shreya, Shivani, Samar, Aditya, Harish, Mahendra",
+          "action": "The source manifest lists 12 written Friday scenes, from the family arrival through distinct private discoveries, dinner-room reactions, departures and later husband/family aftermath. Read the original scenes in the Written Text section below. This is existing prose copied from the original files, not rewritten content.",
+          "origin": "https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/e03-friday-scenes-manifest.json",
+          "status": "EXISTING_WRITTEN_12_SCENES"
+        }
+      ]
+    },
+    {
+      "id": "EP13",
+      "title": "Ankita & Taniya · Two Friday Encounters",
+      "day": "Friday 23 Oct 2026",
+      "range": "Scene times pending final prose",
+      "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE",
+      "source": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+      "theme": "New Friday plot directions: Ankita/Chirag return and first kiss; Taniya's first four-devar marketing class and backdrop incident. Old ice-cream plot is archived, not an additional kiss.",
+      "scenes": [
+        {
+          "id": "13.01",
+          "time": "Scene A1 — Before the doorbell: anticipation and clothing choice",
+          "people": "Ankita, Chirag",
+          "action": "Friday morning/afternoon, before Chirag arrives. Ankita knows he is expected back after his absence. She attends to ordinary housework but checks the time and catches herself looking toward the door. She chooses a skirt and sleeveless top she had previously been hesitant to wear around familiar elders—not because anyone requested it but because she feels comfortable and curious how Chirag will see her. She is interested in his reaction, yet has planned no kiss or physical incident. Allow a small inward question (Will he notice?) followed by self-mockery for waiting for a delivery.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.02",
+          "time": "Scene A2 — Chirag arrives: first look and remembered incident",
+          "people": "Ankita, Chirag",
+          "action": "Chirag arrives with the normal delivery/paperwork he actually has a reason to bring. Initially focused on unloading and explaining the items, he only then notices Ankita's unfamiliar casual look. A sentence stalls; his gaze returns to her face as he tries to continue the task. Ankita catches the hesitation and lightly teases him, partly to hide her own anticipation. Chirag recalls a specific previous moment with Ankita from the established wedding/delivery encounters (pin the exact witnessed event from E01 during prose; do not invent a new earlier meeting). Show both perspectives through independently visible reactions and limited POV.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.03",
+          "time": "Scene A3 — Normal work creates proximity, not a seduction plan",
+          "people": "Ankita, Chirag",
+          "action": "They check the paperwork, arrange the delivered items and continue their familiar jokes. Ankita is comfortable enough to ask about the delivery, the absence and his day; Chirag responds naturally, sometimes overexplaining because he is distracted. Their positions change for practical reasons as they work, sit and exchange ordinary objects. Moments of closeness arise from this routine and are followed by tiny, believable reactions (missed answer, delayed smile, momentary retreat), rather than staged touching, a forced accident or another elaborate game. A pause can matter more than another compliment.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.04",
+          "time": "Scene A4 — Care, playfulness and the shift into mutual awareness",
+          "people": "Ankita, Chirag",
+          "action": "Ankita asks why Chirag was absent. He mentions the family bereavement; her teasing gives way to genuine sympathy. Give this subject room rather than using it as an instant flirtation device. A natural joke later restores their familiar rhythm. Chirag notices not just what she wore but how warmly she treats him; Ankita recognises that his awkwardness comes from genuine regard. Their conversation becomes easier, and then unexpectedly quiet after a laugh. Neither delivers a speech announcing attraction. Let each notice the other's expression and decide whether to stay close.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.05",
+          "time": "Scene A5 — Spontaneous first kiss, surprised response, departure",
+          "people": "Ankita, Chirag",
+          "action": "As the everyday interaction runs its course, a relaxed, affectionate pause becomes something neither anticipated. Chirag moves toward her but hesitates long enough for Ankita's own willingness to be unmistakable; she responds and the kiss is mutual. Do not force it at a preset beat: if the preceding ordinary scene has not earned the moment, allow the interaction more time. Both are surprised when it happens. Ankita withdraws toward her bedroom, turns back with a shy smile and says: “Chirag… I liked it.” Chirag, startled and uncertain what their relationship now means, collects his things and departs. Keep this endpoint while treating its exact timing/choreography as emerging from the scene.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.06",
+          "time": "Scene T1 — First marketing class",
+          "people": "Taniya, Vihaan, Laksh, Arjun, Dhruv",
+          "action": "Taniya arrives after her workday for the first BBA marketing project session. Vihaan prepares the assignment and plan, Dhruv handles research, Arjun prepares creative material, and Laksh handles presenting. Laksh jokes about the prior wedding storeroom chaos; Taniya answers playfully; Vihaan asks everyone to focus.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.07",
+          "time": "Scene T2 — Clear physical cause",
+          "people": "Taniya, Vihaan, Laksh, Arjun, Dhruv",
+          "action": "While demonstrating the marketing backdrop and banner, Taniya reaches across a portable stand to straighten the display. The edge of her saree pallu catches beneath a metal clamp. When she turns, the fabric pulls taut, tears at the fastening and slips out of position. Her blouse remains intact. The mishap is unexpected, with a visible physical mechanism.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.08",
+          "time": "Scene T3 — Four separate rescue actions",
+          "people": "Taniya, Vihaan, Laksh, Arjun, Dhruv",
+          "action": "Laksh is closest and catches her forearm when she loses balance, recalling their prior storeroom fall. Vihaan steadies the tilting backdrop frame. Arjun moves the portable whiteboard to shield the open doorway. Dhruv switches off the recording device and closes the room door. No four-person pile-on, deliberate touching or staged reveal. Taniya readjusts her own clothing.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.09",
+          "time": "Scene T4 — Each person's response",
+          "people": "Taniya, Vihaan, Laksh, Arjun, Dhruv",
+          "action": "The four become unexpectedly quiet. Laksh tries to joke, then thinks better of it; Vihaan apologises about the unsafe setup; Arjun focuses on the presentation; Dhruv checks that no footage of the mishap was retained. Taniya says: “Tum log marketing presentation bana rahe the ya mere liye obstacle course?” She chooses to finish the lesson.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        },
+        {
+          "id": "13.10",
+          "time": "Scene T5 — Class ends; Dev informed",
+          "people": "Taniya, Vihaan, Laksh, Arjun, Dhruv",
+          "action": "The assignment review finishes. Taniya secures the damaged drape and departs. Later at home, she tells her husband Dev about the equipment and clothing mishap. Dev learns what she discloses, not the four students’ private thoughts. This sets up further mentorship sessions without a duplicate 'first class' elsewhere.",
+          "origin": "https://docs.google.com/document/d/1Bjz04aptVGO5L_UHylKbDw-afOUgxJJUoWLyhgsziAA/edit",
+          "status": "DIRECTOR_APPROVED_PLOT_NOT_PROSE"
+        }
+      ]
+    },
+    {
+      "id": "EP14",
+      "title": "Taniya & Shivani · Shared Discoveries V3",
+      "day": "Saturday 24 Oct 2026",
+      "range": "Scene times pending final prose",
+      "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE",
+      "source": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+      "theme": "Director's Saturday V3 plot supersedes the old Saturday Arora lunch version. Night aftermath follows daytime events; exact travel clock still requires final prose reconciliation.",
+      "scenes": [
+        {
+          "id": "14.01",
+          "time": "14.01 — Sinha residence: Prakash and Shivani",
+          "people": "Taniya, Shivani and family",
+          "action": "Shivani is at her own Sinha residence. Prakash is there on an ordinary society-related visit. Shivani unexpectedly catches him in inappropriate private conduct focused on her. Her response is complicated by the existing Friday discoveries involving Harish and Mahendra and by her own private attraction and confusion. An initial practical reason for Prakash's visit needs only a concise bridge in prose.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.02",
+          "time": "14.02 — Taniya arrives and witnesses the same secret",
+          "people": "Taniya, Shivani and family",
+          "action": "Taniya enters while Shivani is still reacting privately. Taniya also becomes aware of Prakash's conduct and hears that Shivani is his focus. Shivani realises Taniya has seen her reaction; both discover they have observed Prakash. Prakash leaves. This is DIFFERENT from Thursday EP11: Taniya already knew of his fixation on Shivani, while Shivani has only now caught him directly.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.03",
+          "time": "14.03 — The two friends share an uneasy joke",
+          "people": "Taniya, Shivani and family",
+          "action": "After Prakash leaves, Taniya and Shivani have a surprised, awkward and teasing exchange. Both process the same compromising incident differently. The director specifies a provocative Taniya disclosure connected to intimate evidence, followed by Shivani rejecting it and leaving. The exact phrasing and physical details belong to the director source conversation rather than this non-graphic beat sheet.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.04",
+          "time": "14.04 — Cross-spouse attractions",
+          "people": "Taniya, Shivani and family",
+          "action": "In normal household conversation, Dev becomes noticeably attentive to Shivani and Aditya becomes noticeably attentive to Taniya. The interest is mutual in visibility, not necessarily an agreement or reciprocal romantic involvement. Neither husband knows the full secret history or that the two women have independently drawn conclusions about their behaviour. Keep these as two distinct ordinary interactions, not a single all-purpose flirtation scene.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.05",
+          "time": "14.05 — Harish follows Shivani",
+          "people": "Taniya, Shivani and family",
+          "action": "Harish (Shivani's father-in-law) recognises that Shivani is distracted and follows when she withdraws to the Sinha residence. He unexpectedly sees a private, intimate moment involving Shivani and her belongings. Harish withdraws without confronting her. Do not make Shivani magically aware that he observed her; that knowledge remains asymmetrical.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.06",
+          "time": "14.06 — Harish returns to the Arora residence; Taniya notices",
+          "people": "Taniya, Shivani and family",
+          "action": "Harish returns to the Arora apartment and encounters Taniya performing a mundane cleanup task. Her pallu is out of place as she bends to deal with the mess; Harish's visible response betrays his attraction. Taniya notices the changed behaviour but chooses not to break her ordinary activity or confront him. Give the cleaning task a specific, practical cause in prose without staging an accident to produce the encounter.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.07",
+          "time": "14.07 — Harish's second private incident; shared observation",
+          "people": "Taniya, Shivani and family",
+          "action": "Harish withdraws to a bathroom in the Arora home for a separate private incident. Taniya interprets his behaviour and discreetly brings Shivani to observe. Both women become aware of this second older man's conduct and share another increasingly complicated secret. This is a different discovery from their shared Prakash encounter earlier that day.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.08",
+          "time": "14.08 — Husbands interrupt; clothing discussion",
+          "people": "Taniya, Shivani and family",
+          "action": "A husband calls for them, pulling them back into the family gathering. The two friends briefly discuss changing clothing, then decide against it and continue the day as they are. Preserve the awkward humour, private knowledge and natural re-entry into ordinary conversation.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.09",
+          "time": "14.09 — Mahendra's errand",
+          "people": "Taniya, Shivani and family",
+          "action": "Mahendra (Shreya's father-in-law) arrives for his already-established society committee errand. His familiar look and manner revive Shivani's Friday memories. Taniya notices Shivani's pronounced change in expression without automatically knowing the private Friday cause. In this V3 plot Mahendra's arrival follows the preceding longer sequence; the older draft's 1:55 PM timestamp may need rescheduling rather than forcing all earlier scenes into fifteen minutes.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.10",
+          "time": "14.10 — Saturday night: Shivani and Aditya",
+          "people": "Taniya, Shivani and family",
+          "action": "Back at the Sinha residence, Shivani and her husband Aditya share an especially intense but consensual private evening following the day's events. Harish overhears and keeps his knowledge to himself. Shivani does not automatically know he heard.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.11",
+          "time": "14.11 — Saturday night: Dev leaves Taniya",
+          "people": "Taniya, Shivani and family",
+          "action": "At the Arora residence, Taniya and Dev begin an intimate evening, but an urgent office call interrupts it. Dev leaves for work, leaving Taniya alone with unresolved thoughts about the day.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        },
+        {
+          "id": "14.12",
+          "time": "14.12 — Late-night secret and discovered belonging",
+          "people": "Taniya, Shivani and family",
+          "action": "Alone, Taniya encounters Prakash in another compromising private situation. She keeps her observation undisclosed and leaves an intimate personal garment in the bathroom. Later Prakash discovers the garment and forms his own assumption about her emotional state. The garment is evidence only of its presence: he does not gain reliable knowledge of Taniya's private actions, emotions or observation. This becomes the episode's final unresolved thread.\n\nTANIYA: Already knows Prakash's focus on Shivani from Thursday EP11; on Saturday she shares that discovery with Shivani, notices Harish's interest in her, notices Aditya's attention, brings Shivani to the later Harish discovery, notices Shivani's reaction to Mahendra, and privately encounters Prakash again at night. She knows only the outward details of Shivani's Friday Harish/Mahendra experiences unless Shivani tells her.\n\nSHIVANI: Friday knowledge of Harish and Mahendra is carried forward. On Saturday she directly witnesses Prakash and learns that Taniya saw the same scene, notices Dev's attention, shares the later Harish observation with Taniya, and experiences further private conflict. She does not automatically know Harish followed and watched her earlier that afternoon.\n\nPRAKASH: Realises only what the director's eventual scene explicitly shows him noticing. Discovers Taniya's garment late at night and speculates. Thursday's Taniya observation and Saturday's Shivani observation do not automatically become known to him. Whether Prakash realised he was watched earlier Saturday remains to be fixed in prose.\n\nHARISH: Has prior Shreya-focused history, Friday Shivani-related history, and Saturday attention toward Taniya. He may know more of Shivani's private activity than she knows he does; later the two women discover his secret private conduct.\n\nMAHENDRA: Friday history with Shivani and his existing separate character relationships remain. Saturday he arrives for a committee errand; the women do not automatically disclose their observations.\n\nDEV / ADITYA: Each has a cross-spouse interest thread (Dev→Shivani; Aditya→Taniya) while remaining married to Taniya and Shivani respectively. Neither has verified knowledge of the women's discoveries. Both participate in independent private marital outcomes that night.\n\nTANIYA ↔ PRAKASH: Thursday secret + Saturday shared observation + late-night unresolved personal evidence. TANIYA ↔ HARISH: Saturday attraction / private conduct discovered. TANIYA ↔ ADITYA: Saturday cross-spouse interest. TANIYA ↔ DEV: husband, Saturday evening interrupted. Thursday Colonel memory stays available but Colonel does not visit Saturday.\n\nSHIVANI ↔ PRAKASH: Saturday direct discovery; Taniya witness. SHIVANI ↔ HARISH: Friday secret history, Saturday private follow-up, later shared observation, night overhearing. SHIVANI ↔ MAHENDRA: Friday history, Saturday glance triggers recollection. SHIVANI ↔ DEV: new cross-spouse interest. SHIVANI ↔ ADITYA: husband, Saturday night relationship aftermath.\n\nEscalation curve: individual prior knowledge → first shared Prakash secret → cross-spouse glances → separate Harish knowledge gap → shared Harish discovery → Mahendra callback → diverging marital aftereffects → late-night Prakash evidence. The curve is conceptual; no numeric intimacy score is implied.\n\nLOCATION: V3 opens at Shivani's Sinha home, whereas the V2 draft opened at the Saturday Arora lunch. A one-line society-document errand can place Prakash at the Sinha flat; a normal pickup/visit can bring Taniya there. The story then moves to the Arora home, briefly returns Shivani to the Sinha flat, and returns to Arora before evening. These are proposed geographical bridges, not newly established canon.\n\nTIME: Preserve Saturday 24 October and the existing lunch invitation; do not force a long series of new scenes between the older 1:40 PM Harish arrival and 1:55 PM Mahendra arrival. Exact V3 times require a new schedule. Keep Mahendra after the shared Harish event as the director ordered.\n\nKNOWLEDGE: Separate witnessed facts from fantasies, assumptions, attraction and private bodily response. Two people can witness one event while understanding it differently. If Harish follows Shivani unseen, she cannot know that without a later reveal. If Prakash finds an item, he can infer but not know why it was left.\n\nPACED WRITING: Give every movement an ordinary real-world reason (society paperwork, lunch hosting, cleaning, visit to change/collect something, committee errand, office call). No robotic sequence of conveniently staged revealing accidents or compulsory flirtation. Keep the women's friendship and familiar teasing visible between discoveries.\n\nARCHIVE: Previous V2 plot https://docs.google.com/document/d/1QgjIaiZvXatYaYan8-epz4B7Fodh3HLyXU7_rke29F4/edit ; previous 150-line source remains archived. V3 records this director plot in non-graphic sequence. Manuscript prose not yet rewritten.",
+          "origin": "https://docs.google.com/document/d/17tq0QyfdUYZo38rt_lAAybxvnjuL980eS_Trg2w1k5k/edit",
+          "status": "DIRECTOR_REVISED_PLOT_V3_NOT_PROSE"
+        }
+      ]
+    },
+    {
+      "id": "EP15",
+      "title": "Ankita & Shreya · Two Saturday Tracks",
+      "day": "Saturday 24 Oct 2026",
+      "range": "Morning → evening",
+      "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE",
+      "source": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+      "theme": "Part A: adult UX project session; Part B: boutique reunion and proposed kiss. Both director-review outlines with further modifications pending.",
+      "scenes": [
+        {
+          "id": "15.01",
+          "time": "A · 01 — Saturday morning: anticipation",
+          "people": "Ankita, Karan, Aman",
+          "action": "Ankita Friday ke Chirag kiss ke baare mein soch rahi hai. Thursday ke Karan–Aman incident ki awkwardness bhi present hai. Karan project mein ek genuine deadline change batata hai. Monday ka planned review Saturday shift karne ki request aati hai. Ankita apna schedule check karke accept karti hai. Ab uske paas do reasons hain nervous hone ke: Thursday ka embarrassment aur Friday ki private memory.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.02",
+          "time": "A · 02 — The return: same people, different atmosphere",
+          "people": "Ankita, Karan, Aman",
+          "action": "Karan apne usual confident manner mein aata hai; Aman laptop aur testing notes ke saath. Ankita unhe normal colleagues ki tarah welcome karti hai. Karan jokes about their problematic prototype. Aman pehle thoda formal hai. Thursday ka incident koi mention nahi karta, but Ankita notices ki Aman jaanbujhkar usse directly dekhne se bach raha hai. Woh usse lightly tease karti hai: “Aman, UX testing screen ki karni hai, meri permission ki nahi.” Is baar Aman hansta hai. First emotional barrier breaks.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.03",
+          "time": "A · 03 — Real work creates the first visual tension",
+          "people": "Ankita, Karan, Aman",
+          "action": "Projector ke bajay laptop aur phone par onboarding flow test hota hai. Karan demo present karta hai, Aman edge cases check karta hai. Ankita chair se uthkar screen par ek design flaw point out karti hai. Karan confident answer deta hai; Aman quietly proves Ankita correct. Karan: “Mere cofounder ne aaj meri side lena officially band kar diya.” Ankita: “Aman sensible hai. Tum bhi kabhi try kar lena.” Normal laughter. Ab scene naturally comfortable hai.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.04",
+          "time": "A · 04 — Ankita chooses her own comfort",
+          "people": "Ankita, Karan, Aman",
+          "action": "Long session mein uska dupatta chair ke corner mein baar-baar atak raha hai. Ankita use aside rakh deti hai. A little later she takes a break and changes from her formal outfit into comfortable home clothes. She considers the skirt-and-top combination she had worn Friday, remembers how conscious it made her feel around Chirag, then chooses what feels right for the present situation. Is baar clothing change Ankita ki own choice hai, koi accident nahi. Karan momentarily pauses when she returns, then resumes his usual humour. Aman notices her new look but keeps his response quieter. Ankita recognises the difference between their reactions and becomes curious.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.05",
+          "time": "A · 05 — The unexpected compliment",
+          "people": "Ankita, Karan, Aman",
+          "action": "Karan casually appreciates Ankita's relaxed confidence. She jokes that he is trying to improve his project-review score. Then Aman disagrees with one of Karan's assumptions and supports Ankita's design decision with a well-reasoned explanation. Ankita: “Aman, tum itna achha bol sakte ho toh office mein chup kyun rehte ho?” Aman: “Har jagah bolna zaroori nahi hota. Kabhi-kabhi sunna better hota hai.” Ankita recognises something new about him. He isn't only shy; he's observant and thoughtful.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.06",
+          "time": "A · 06 — A real testing problem changes the blocking",
+          "people": "Ankita, Karan, Aman",
+          "action": "Mobile prototype suddenly becomes unresponsive during a live test. Karan checks the device, Aman tries to reproduce the bug, and Ankita sits alongside them to compare the original flow. The three work closely around one phone for several minutes. At one point Ankita and Aman both reach to point at the same screen element. They pause and withdraw their hands, sharing an embarrassed smile. Karan notices, but doesn't turn it into a performance. No artificial fall, manufactured clothing accident or forced intimate gesture.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.07",
+          "time": "A · 07 — The actual emotional payoff",
+          "people": "Ankita, Karan, Aman",
+          "action": "Aman finally resolves the prototype issue. Ankita genuinely praises his work, rather than teasing him. Karan notices how comfortable both have become compared with Thursday. As they pack up, Aman quietly thanks Ankita for treating the earlier awkward incident normally. She tells him she trusts both colleagues to behave professionally. Karan makes one final joke, restoring their usual rhythm.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.08",
+          "time": "A · 08 — Saturday evening ending",
+          "people": "Ankita, Karan, Aman",
+          "action": "Karan and Aman leave after completing the review. Later Ritvik returns and asks whether the session went well. Ankita describes Karan's teasing and Aman's unexpectedly strong work. Friday's Chirag memory briefly returns, reminding her that her feelings about the two days are not the same. The session ends with new familiarity, curiosity and an unresolved professional-personal boundary—not another rushed kiss.\n\nKaran: confident, openly playful and quick to restore normality through humour. He holds a concealed earlier studio-stand secret; do not erase it or treat him as automatically innocent of all earlier incidents.\n\nAman: quiet and observant; Thursday's embarrassment makes him cautious. Saturday brings a more direct professional voice and genuine gratitude rather than scripted flirtation.\n\nAnkita: approaches the session with Thursday's embarrassment and Friday's kiss memory, chooses her own comfort, and distinguishes her reactions to both colleagues. She leads the UX review and remains an active professional, not merely the object of others' attention.\n\nReference mechanism from DHIKA Episode 03 L101–151: familiarity after awkwardness, character-led comfort choice, contrasted reactions and a stronger sense of trust. Source L152–183 describes a separate later incident; do NOT automatically squeeze it into the first session. Preserve the storytelling FUNCTION rather than reproducing the exact events.\n\nDirector will add any additional sexual/romantic escalation and precise choreography separately. Do not infer that escalation has already been written or approved. Keep this saved outline unchanged until the director supplies a revision. Preserve natural pacing: anticipation → normal work → different visual reactions → everyday interactions → a meaningful emotional consequence. Avoid forced collisions, redundant accidents, predetermined kiss beats and mind-reading.\n\nEnd of EP15 Part A outline. EP15 Part B (Shreya × Chirag) is a separate discussion and is NOT included or approved by this file.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.09",
+          "time": "B · 01. Ordinary errand becomes a reunion",
+          "people": "Shreya, Chirag",
+          "action": "After Shreya's Saturday music/household events, she stops at the society shop for packaging supplies. Chirag is back at work. She greets him in her usual teasing tone: 'Arre, Chotu Babu! Mujhe laga tumne meri boutique se retirement le li.' He smiles, but his reply is unexpectedly slow. She notices without knowing the cause; Friday's Ankita kiss is a private memory on his side. Shreya needs to finish genuine gift-hamper work at the boutique. Chirag has an ordinary job-related reason to bring or help with the remaining packaging materials.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.10",
+          "time": "B · 02. Ribbon callback: a small action remembered",
+          "people": "Shreya, Chirag",
+          "action": "At the boutique Shreya sorts gift boxes, tags, ribbon and wrapping sheets. She expects Chirag to hold the ribbon while she makes the bows, as on Sunday. Instead he ties the decorative knot she taught him correctly, on his own. She pauses: 'Tumhe abhi tak yaad hai?' He replies: 'Aapne sikhaya tha. Bhoolta kaise?' She starts to tease him, but the remembered lesson catches her by surprise. Work continues. Don't turn ribbon into an excuse for a pre-scripted touch.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.11",
+          "time": "B · 03. Singing memory changes how she sees him",
+          "people": "Shreya, Chirag",
+          "action": "While packing, Shreya unconsciously hums the tune she practised earlier. Chirag remembers her singing and quietly comments on how happy she looked while doing it. This is NOT the same as admiring her Tuesday styling. Shreya learns that he noticed details of her personality and happiness as well as her appearance. She briefly loses her confident teasing rhythm; then redirects the conversation to the next gift hamper.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.12",
+          "time": "B · 04. Her familiar teasing meets new hesitation",
+          "people": "Shreya, Chirag",
+          "action": "Working across the same counter, Chirag stays courteous but avoids sustained eye contact. Shreya asks: 'Tuesday ko toh bade honest photographer ban rahe the. Aaj itni sharam kyun?' Chirag recalls Tuesday's photo session and Friday's kiss with Ankita. His conflict is internal: Shreya is only able to observe his pause, changed answer, and deliberate concentration on the materials. She may misread the hesitation as lingering embarrassment from Tuesday, but she cannot know Friday's secret.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.13",
+          "time": "B · 05. Unexpectedly honest admission, not a planned seduction",
+          "people": "Shreya, Chirag",
+          "action": "When the final hamper is almost finished, Shreya admits that she had been curious about his honest opinion on Tuesday, not merely his technical photography skills. She does not announce 'I wanted you to kiss me'. He is momentarily surprised. She becomes a little more self-conscious than usual, then carries on with the normal task. He responds simply and sincerely rather than suddenly acquiring a new seductive personality. The exchange changes what each knows about the other's attention.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.14",
+          "time": "B · 06. The knot finished; a natural, mutual first kiss for Shreya",
+          "people": "Shreya, Chirag",
+          "action": "They finish the work, set the last hamper aside, check the delivery labels and stop near the shop exit. Instead of inserting a convenient fall, costume accident or forced finger touch, allow the conversation's quiet warmth to persist. As Chirag turns to leave, Shreya uses his actual name, 'Chirag', for an ordinary but unusually sincere goodbye. He turns back; she looks at him without joking. She takes one small voluntary step closer, or simply doesn't retreat when he returns. He hesitates, giving her room to choose. They move closer by mutual choice and share a kiss. This kiss is unplanned for them, even though the director has fixed the episode's intended outcome. During prose writing the gesture must be earned by preceding, independent actions, not mechanically attached to the goodbye.",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        },
+        {
+          "id": "15.15",
+          "time": "B · 07. The emotional aftermath is different from Ankita's",
+          "people": "Shreya, Chirag",
+          "action": "After the kiss they separate. Shreya doesn't rush away like Ankita did on Friday. She remains in the boutique long enough to face what it means that she made this choice; her confidence gives way to a brief, revealing uncertainty. Chirag is awkward and conflicted because Friday's kiss remains his private secret. He takes his work materials and departs. Shreya looks at the finished hamper knot and realises that an ordinary Saturday errand ended somewhere she never consciously planned. Do not add a new confession, a pledge of love, a third kiss, or knowledge-sharing about Ankita without director approval.\n\nP1 — WORKING DISTANCE. Initially a shop counter and real packaging work stand between them. The teasing is routine and their gestures are job-related. Ground their body positions in boxes, ribbon lengths, a worktable, labels and customers or staff in the background. No instant intimacy on entry.\n\nP2 — RECOGNITION. Chirag can tie the remembered knot without help. Shreya briefly stops what she is doing. The emotional change is the fact that he remembered, not the fact that their hands brushed. Show one specific reaction and let the next everyday action resume.\n\nP3 — SHARED ATTENTION. The singing callback creates a genuine personal exchange. Their eyes meet; one looks away to continue packing. They are not staring for paragraphs. Dialogue and physical action alternate rather than becoming a chain of symbolic glances.\n\nP4 — DIFFERENT READING OF THE SAME PAUSE. Shreya sees his hesitation and believes it concerns Tuesday. The reader understands he also remembers Friday's Ankita encounter. The information mismatch intensifies the scene without needing additional touching.\n\nP5 — CHOSEN NEARNESS. Once their work is done, neither is obliged to stay. A convincing close moment requires both characters to willingly pause the departure. The exact step, pause, glance and decision must come from the scene's emotional state, not from a countdown that says 'kiss now'.\n\nP6 — KISS AND SEPARATION. Their first mutual kiss should be visibly welcomed by both. Shreya's composed-but-shaken aftermath differentiates it from Ankita's surprised retreat. Close on consequence and secrecy, not a sudden repetitive sensual description.\n\nQA 01 — Arrival reason: PASS as plot logic. Shreya has a real hamper-packaging errand and Chirag has a delivery-work reason. This should remain interesting even without romance.\n\nQA 02 — Prior continuity: PASS. Sunday ribbon and singing, Tuesday conscious photo-styling test, Friday Ankita kiss and Saturday shop inquiry each perform different functions. Do not duplicate Tuesday's styling reveal on Saturday.\n\nQA 03 — Physical progression: PRESENT as a non-graphic blocking outline, NOT completed scene prose. Ordinary counter work → remembered technique → personal memory → different interpretation of silence → chosen nearness. During expansion, show precise movements but do not manufacture a wardrobe accident.\n\nQA 04 — 'Natural kiss' weakness to watch: The current version's goodbye can still feel overly engineered if the characters have only exchanged clever lines. Prose expansion needs a lived-in stretch where the packaging task matters, Shreya is genuinely moved by being remembered, and Chirag's departure is not merely a trigger for an automatic kiss. If that emotional work is missing, REVISE the scene; do not make readers perform this QA.\n\nQA 05 — Different intensity: Ankita's Friday endpoint is nervous surprise and her line 'I liked it'; Shreya's Saturday endpoint is a more composed recognition of a line crossed. Do not make 'hotter' mean copying the earlier kiss with extra physical acts. Distinguish through character choice, anticipation and immediate emotional fallout.\n\nQA 06 — Knowledge: Shreya doesn't know about Ankita; Chirag can't know Shreya's Friday family secrets or thoughts. Both have past observations but should not invent off-page conversations.\n\nQA 07 — Calendar: This is the final Saturday EP15 Part B track, suggested after Shreya's noon music/household sessions, her store enquiry and the EP15 Part A Ankita work meeting. Do not make Chirag attend two faraway locations at the same time. Suggested timing remains flexible.\n\nDIRECTOR EDIT SPACE: Further romantic progression, scene mechanics, dialogue, pacing, and any end-point changes are director-review items. Preserve this file as an independent baseline until the director supplies edits. No sexual escalation beyond the mutual kiss is added or approved by this draft.\n\nExisting FWFS E01 Chirag/Shreya backstory (Sunday boutique and Tuesday photo session): https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/data/stories/e01_all_seven_parts_continuous_reader_v1.json\n\nShreya Saturday approved source (Aarav/Neel activity and store inquiry): https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/data/stories/fwfs_e03_part03_shreya_next_day_approved_20261026.md\n\nEP15 Part A Ankita–Karan/Aman baseline, separate and unchanged: https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "origin": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit",
+          "status": "TWO_SAVED_DIRECTOR_REVIEW_PLOTS_NOT_PROSE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Part A — Ankita",
+          "url": "https://docs.google.com/document/d/13I_sD67FfSJOYe7sqwRk0S0m6kALWD3hxVBoQnm6i9g/edit"
+        },
+        {
+          "label": "Part B — Shreya",
+          "url": "https://docs.google.com/document/d/1CgI42JH-LuqKCn-Kyecnm075MJRhnJqf5VJg8zdDQD8/edit"
+        }
+      ]
+    }
+  ]
+}
