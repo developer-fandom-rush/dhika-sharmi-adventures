@@ -96,7 +96,8 @@
           "text": "Abhi tak kisi ne apne Tuesday encounter ka doosri ke saamne raaz nahi khola tha.",
           "sourceType": "NEW_EP09_PROSE"
         }
-      ]
+      ],
+      "sceneId": "09.01"
     },
     {
       "scene": "09.02",
@@ -172,7 +173,8 @@
           "text": "“Fair. Pehle main batati hoon mere yahan kya hua. Phir tum.”",
           "sourceType": "NEW_EP09_PROSE"
         }
-      ]
+      ],
+      "sceneId": "09.02"
     },
     {
       "scene": "09.03",
@@ -364,6 +366,24 @@
           "text": "Shivani ne dheere se kaha, “Mere case mein bhi ek cheez adhuri reh gayi thi.”",
           "sourceType": "NEW_EP09_PROSE"
         }
+      ],
+      "sceneId": "09.03",
+      "referenceBlocks": [
+        {
+          "source": "EP06 Taniya original",
+          "ids": [
+            "FWFS-E01-P7-TANIYA-012",
+            "FWFS-E01-P7-TANIYA-016",
+            "FWFS-E01-P7-TANIYA-018",
+            "FWFS-E01-P7-TANIYA-062",
+            "FWFS-E01-P7-TANIYA-072",
+            "FWFS-E01-P7-TANIYA-073",
+            "FWFS-E01-P7-TANIYA-083",
+            "FWFS-E01-P7-TANIYA-094",
+            "FWFS-E01-P7-TANIYA-109"
+          ],
+          "note": "Direct quotations and on-page observable interruptions; new Wednesday reconstruction separately authored."
+        }
       ]
     },
     {
@@ -548,6 +568,27 @@
           "text": "Taniya ne aankhen sikodi. “Par tumhare yahan hua kaafi kuch. Aur sab tumne mirror se dekha.”",
           "sourceType": "NEW_EP09_PROSE"
         }
+      ],
+      "sceneId": "09.04",
+      "referenceBlocks": [
+        {
+          "source": "EP06 Shivani expanded working source",
+          "ids": [
+            "S-REV-003",
+            "S-REV-015",
+            "S-REV-016",
+            "S-REV-017",
+            "S-REV-023",
+            "S-REV-025",
+            "S-REV-027",
+            "S-REV-029",
+            "S-REV-039",
+            "S-REV-043",
+            "S-REV-048",
+            "S-REV-049"
+          ],
+          "note": "Verbatim quotes and source positions in revised EP06, separately accessible in Reader."
+        }
       ]
     },
     {
@@ -621,10 +662,11 @@
         },
         {
           "id": "EP09-05-011",
-          "text": "Reader jaanta tha ki Chotu ke Tuesday ke din mein Shreya aur Ankita bhi thi. Dono friends ko yeh baat maloom nahi thi. Aur isi liye unka 'winner' sirf unka verdict tha.",
+          "text": "Shreya aur Ankita ki doosri mulaqaton ka zikr is kamre mein nahi hua. Dono friends ko unke baare mein koi andaaza nahi tha; isliye unka 'winner' unka khud ka verdict tha.",
           "sourceType": "NEW_EP09_PROSE"
         }
-      ]
+      ],
+      "sceneId": "09.05"
     },
     {
       "scene": "09.06",
@@ -694,7 +736,16 @@
           "text": "Future mein unka friendly rivalry kis taraf jaayega, yeh kisi ne decide nahi kiya tha. Us din bas uska ek chhota sa seed pada tha.",
           "sourceType": "NEW_EP09_PROSE"
         }
-      ]
+      ],
+      "sceneId": "09.06"
     }
-  ]
+  ],
+  "directorQA": {
+    "originalProseStatus": "EP06 source is referenced, not copied wholesale. 15 exact quoted excerpts; remaining Wednesday prose newly authored.",
+    "inquiryBeforeComparison": true,
+    "privateVenue": true,
+    "subjectiveWinner": "Shivani",
+    "shopLeaveCause": "unknown",
+    "ep07Availability": "EP07 currently only has 2 written source passages among 11 planning scenes."
+  }
 }
