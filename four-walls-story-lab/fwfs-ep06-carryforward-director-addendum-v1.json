@@ -77,5 +77,30 @@
     "The source fastener malfunction and exit remain unchanged until a director-approved revision.",
     "EP09 conversation still follows leave enquiry and uses only what Taniya and Shivani could actually know.",
     "All new prose gaps stay visibly labelled proposed; the reading pack remains verbatim."
-  ]
+  ],
+  "reviewSubmissions": {
+    "06.05": {
+      "status": "SUBMITTED_DIRECTOR_DRAFT_NOT_CANON",
+      "submitted": "2026-11-02",
+      "title": "Ankita × Chotu — cumulative continuity revision (user-supplied Grok draft)",
+      "file": "four-walls-story-lab/review-drafts/ep06-scene-06-05-ankita-grok-director-review-2026-11-02.md",
+      "originalScene": "A-P7-GR-001–039",
+      "automatedCheck": {
+        "originalBlocks": 39,
+        "exactlyPreserved": 35,
+        "additionalFormattingOnlyMatch": 1,
+        "expandedOrModifiedSourceBlocks": [
+          "A-P7-GR-012",
+          "A-P7-GR-013",
+          "A-P7-GR-017"
+        ],
+        "formattingChangedSourceBlock": [
+          "A-P7-GR-033"
+        ],
+        "unchangedCanon": "Original reading pack not replaced",
+        "reviewNeeded": "Director approve/reject revisions before promoting the scene",
+        "continuity": "Shreya and Taniya carry-forward added in submitted draft; Ankita has no knowledge of prior encounters"
+      }
+    }
+  }
 }
