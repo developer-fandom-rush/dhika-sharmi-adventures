@@ -60,6 +60,7 @@ function setSidebar(){
  const parts=getParts(state.ep);
  parts.forEach((part,i)=>{const b=elButton("Part "+two(i+1)+" · "+part.length+" scenes","data-fwfs2-side-part",String(i));b.className="side-button"+(state.part===i?" active":"");side.append(b)});
  const l=$("fwfs-episode-picker");if(l)l.value=state.ep.slice(2);
+ const quick=$("fwfs2-quick-episode");if(quick)quick.value=state.ep;
 }
 function episodeRail(){
  const host=$("fwfs-reader");if(!host)return;
@@ -70,6 +71,8 @@ function episodeRail(){
    b.setAttribute("aria-selected",String(id===state.ep));b.title=written?"Saved written scenes":"Planning only — no completed prose";
    box.append(b);
  });
+ const selected=box.querySelector('button[aria-selected="true"]');
+ if(selected)box.scrollLeft=Math.max(0,selected.offsetLeft-box.offsetLeft-box.clientWidth/2);
 }
 function sceneRows(section){
  if(section.blocks)return section.blocks.map(b=>({id:b.id,text:b.text}));
@@ -261,6 +264,26 @@ function parseReadingHash(){
 }
 function initializeReader(){
  const host=$("fwfs-reader");if(!host)return;
+ if(!host.querySelector(".fwfs2-reader-jump")){
+  const jumps=node("section","fwfs2-reader-jump");
+  jumps.append(node("strong","","Choose an episode — no horizontal scrolling"));
+  const select=node("select","fwfs2-quick-episode");
+  select.id="fwfs2-quick-episode";select.setAttribute("aria-label","Choose FWFS episode");
+  for(const id of ids){
+   const opt=node("option","","Episode "+id.slice(2)+(id==="EP09"?" · New written draft":id==="EP06"?" · Shivani updated":""));
+   opt.value=id;select.append(opt);
+  }
+  select.addEventListener("change",()=>chooseReader(select.value,0,0));
+  jumps.append(select);
+  const links=node("div","fwfs2-reader-fastlinks");
+  const ep09=node("a","fwfs2-quick-link","Read EP09 directly — all 6 scenes");
+  ep09.href="./ep09-reader.html";links.append(ep09);
+  const shivani=node("a","fwfs2-quick-link","Open Shivani EP06");
+  shivani.href="#fwfs-e06-p03-s01";shivani.addEventListener("click",e=>{
+    e.preventDefault();chooseReader("EP06",2,0)});
+  links.append(shivani);jumps.append(links);
+  host.querySelector(".fwfs-r-episodes").before(jumps);
+ }
  let controls=node("div","fwfs2-controls");
  controls.append(elButton("A−","data-fwfs2-font","minus"));
  controls.append(node("span","fwfs2-font-label",state.font+"px"));
@@ -287,7 +310,7 @@ function assemblePlans(results){
    action:new DOMParser().parseFromString(s.html,"text/html").querySelector("h2")?.textContent||"Saved dinner scene "+two(i+1),
    status:"EXISTING WRITTEN SCENE — view in Story Reader"
  })),status:"DIRECTOR BOARD · Original written scenes live in Reader"});
- all.push({id:"EP09",title:d.title,date:d.day,range:d.range,scenes:d.scenes,status:"PLOT · Director discussion pending"});
+ all.push({id:"EP09",title:d.title,date:d.day,range:d.range,scenes:d.scenes,status:"NEW WRITTEN DIRECTOR DRAFT · 6 scenes / 90 reading blocks; approval pending"});
  all.push({id:"EP10",title:e.title,date:e.day,range:e.range,scenes:e.scenes,status:"PLOT · Director discussion pending"});
  for(const ep of f.episodes)all.push({...ep,status:ep.status||"SAVED DIRECTOR PLOT"});
  if(all.length!==15)throw Error("Expected exactly 15 episode plans");
@@ -325,7 +348,10 @@ function renderPlans(){
  pane.append(node("p","fwfs2-muted",episode.status||"DIRECTOR PLOT"));
  pane.append(node("p","fwfs2-muted",episode.scenes.length+" planning scene records"));
  if(state.planEp==="EP09"&&state.pack?.episodes?.EP09?.sections){
+   const external=node("a","fwfs2-review-anchor","Open EP09 in dedicated simple reader");
+   external.href="./ep09-reader.html";external.target="_blank";external.rel="noopener noreferrer";pane.append(external);
    const index=node("details","fwfs2-plan-scene fwfs2-written-index");
+   index.open=true;
    index.append(node("summary","","EP09 new written draft · 6 scenes · open in Reader"));
    const btns=node("div","fwfs2-written-grid");
    state.pack.episodes.EP09.sections.forEach((se,i)=>{
