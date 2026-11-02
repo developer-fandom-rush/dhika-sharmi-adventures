@@ -89,7 +89,7 @@ function setReaderMeta(){
  const host=$("fwfs-reader");if(!host)return;
  const written=state.pack.episodes[state.ep];
  host.querySelector(".fwfs-r-title").textContent="FWFS · Episode "+state.ep.slice(2);
- host.querySelector(".fwfs-r-status").textContent=state.ep==="EP07"?"PARTIAL WORKING SOURCE · 2 of 11 scenes have saved revised passages; 9 are plot only. These excerpts were NOT fully canon-approved.":written?"WRITTEN SOURCE · Saved wording preserved · Part/scene splits are editorial only":"PLOT ONLY · No finished manuscript available for this episode";
+ host.querySelector(".fwfs-r-status").textContent=state.ep==="EP07"?"PARTIAL WORKING SOURCE · 2 of 11 scenes have saved revised passages; 9 are plot only. These excerpts were NOT fully canon-approved.":state.ep==="EP09"?"NEW DIRECTOR EP09 DRAFT · 6 written scenes · Tuesday quotations exact, Wednesday conversation newly drafted and not approved.":state.ep==="EP06"?"SAVED EP06 SOURCES · Shivani updated director draft available alongside preserved 43-block original.":written?"WRITTEN SOURCE · Saved wording preserved · Part/scene splits are editorial only":"PLOT ONLY · No finished manuscript available for this episode";
  const parts=host.querySelector(".fwfs-r-parts");parts.replaceChildren();
  getParts(state.ep).forEach((group,i)=>{
    let start=i*3+1,end=i*3+group.length;
@@ -198,7 +198,7 @@ function renderReader(){
  }
  if(state.ep==="EP06"&&currentSceneNumber()===7){
   const status=state.shivaniVersion==="revised"?"Updated Shivani director draft · 51 written paragraphs · pending final canon approval. Original 43-block source preserved.":"Original Shivani source · 43 blocks · unchanged.";
-  const p=node("p","fwfs2-review-note",status);
+  const p=node("p","fwfs2-review-note",status+" Proposed visit time: 7:00–7:55 PM. Course forms remain unfinished in revised version; subsequent 8:15 PM Aditya return is a separate scene.");
   const a=node("a","fwfs2-review-anchor","Open scene 06.06 director plot");a.href=shivaniPlotUrl;p.append(" ",a);
   body.append(p);
   if(state.shivaniRevision){
@@ -216,6 +216,8 @@ function renderReader(){
   }
  }
  if(section.sourceStatus==="WORKING_SOURCE")body.append(node("p","fwfs2-source-caution","Existing revised Shivani draft. Wording preserved; full canon approval still pending."));
+ if(section.sourceStatus==="DIRECTOR_REVISED_PROSE")body.append(node("p","fwfs2-source-caution","51-paragraph submitted Shivani revision, with four small continuity corrections. Original source is available using the switch above; final canon approval pending."));
+ if(section.sourceStatus==="NEW_EP09_DIRECTOR_DRAFT")body.append(node("p","fwfs2-source-caution","Newly written Wednesday dialogue; lines carrying original Tuesday block IDs are exact excerpts from EP06. This is an editorial draft, not previously existing prose."));
  if(section.sourceStatus==="RECONSTRUCTED_FROM_APPROVED_BEATS")body.append(node("p","fwfs2-source-caution","Scene 01 was reconstructed from approved beats. The missing original wording was not recovered."));
  let count=0;
  if(section.originalHtml)count=renderOriginalHtml(body,section);
@@ -322,6 +324,16 @@ function renderPlans(){
  pane.append(node("h2","",episode.id+" · "+episode.title));
  pane.append(node("p","fwfs2-muted",episode.status||"DIRECTOR PLOT"));
  pane.append(node("p","fwfs2-muted",episode.scenes.length+" planning scene records"));
+ if(state.planEp==="EP09"&&state.pack?.episodes?.EP09?.sections){
+   const index=node("details","fwfs2-plan-scene fwfs2-written-index");
+   index.append(node("summary","","EP09 new written draft · 6 scenes · open in Reader"));
+   const btns=node("div","fwfs2-written-grid");
+   state.pack.episodes.EP09.sections.forEach((se,i)=>{
+    const b=elButton(se.sceneId+" · "+se.label,"data-go","story-fwfs-unified");
+    b.dataset.fwfs2GotoEp="EP09";b.dataset.fwfs2GotoScene=String(i);btns.append(b);
+   });
+   index.append(btns);pane.append(index);
+ }
  if(state.planEp==="EP12"&&state.pack?.episodes?.EP12?.sections){
    const written=state.pack.episodes.EP12.sections;
    const index=node("details","fwfs2-plan-scene fwfs2-written-index");
@@ -341,11 +353,11 @@ function renderPlans(){
   for(const [title,value] of [["Plot",s.action],["Visual",s.visual],["Knowledge",s.knowledge],["Consequence",s.escalation],["Status",s.status]]){
    if(value) {box.append(node("strong","",title));box.append(node("p","",String(value)));}
   }
-  if(["EP07","EP08","EP12"].includes(state.planEp)){
+  if(["EP07","EP08","EP09","EP12"].includes(state.planEp)){
    const sceneId=String(s.id||"");
    let corresponding=-1;
    if(state.planEp==="EP07"&&["07.03","07.05"].includes(sceneId))corresponding=Number(sceneId.split(".")[1])-1;
-   if(state.planEp==="EP08")corresponding=Number(sceneId.split(".")[1])-1;
+   if(state.planEp==="EP08"||state.planEp==="EP09")corresponding=Number(sceneId.split(".")[1])-1;
    if(state.planEp==="EP12")corresponding=episode.scenes.indexOf(s);
    if(corresponding>=0){
     const b=elButton("Open saved scene in Reader","data-go","story-fwfs-unified");
@@ -409,7 +421,7 @@ function initPlanning(){
   fetchJSON("./fwfs-episode-01-six-part-review-v1.json"),
   fetchJSON("./fwfs-ep07-scenes-director-lock-v2.json"),
   fetchJSON("../data/stories/fwfs_e02_integrated_reader_data_20261026.json"),
-  fetchJSON("./fwfs-ep09-director-locked-v1.json"),
+  fetchJSON("./fwfs-ep09-director-private-v2.json"),
   fetchJSON("./fwfs-ep10-director-locked-v1.json"),
   fetchJSON("./fwfs-director-plot-ep11-15.json"),
   fetchJSON("./fwfs-ep06-carryforward-director-addendum-v1.json")
@@ -490,6 +502,11 @@ function init(){
     source:revision.sourceDocUrl
    };
   }catch(err){console.warn("Expanded Shivani draft unavailable; original 43 blocks remain",err);}
+  try{
+   const ep09=await fetchJSON("./fwfs-ep09-private-written-draft-v1.json");
+   if(ep09.sections?.length!==6||ep09.sections.some(section=>!section.blocks?.length))throw Error("EP09 manuscript draft incomplete");
+   d.episodes.EP09={status:ep09.status,sections:ep09.sections,date:ep09.date,sourceIndex:ep09.sourceReferences};
+  }catch(err){console.warn("EP09 draft unavailable; original director plot remains visible",err)}
   state.pack=d;applyShivaniVersion();initializeReader();
   if(state.plans)renderPlans();
  }).catch(err=>{
