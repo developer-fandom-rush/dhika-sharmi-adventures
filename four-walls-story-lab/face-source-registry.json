@@ -1,0 +1,74 @@
+{
+  "schema": "fwfs.face-reference-registry.v1",
+  "recordedOn": "2026-11-02",
+  "governingRule": "Original portrait/reference images are the sole facial identity inputs. No AI generated Goa images, crops or other scene images may override a face identity; all Goa v1 renders are deprecated. Manuscript is sole authority for written story and scene wardrobe.",
+  "generationGate": "Character identity must be locked to a source reference before generating/reviewing scenes; if status is candidate, show approval pending and do not claim verified face match.",
+  "characters": [
+    {
+      "id": "FWFS-ANK-01",
+      "name": "Ankita",
+      "status": "active_source_portrait_user_supplied_previous_casting",
+      "source": "four-walls-story-lab/assets/prologue-v1/reference-ankita.jpg",
+      "sourceRepository": "developer-fandom-rush/dhika-sharmi-adventures",
+      "goaV1": "deprecated_wrong_face",
+      "futureUse": "Use source portrait's facial features; never reuse Goa v1 face"
+    },
+    {
+      "id": "FWFS-SHV-01",
+      "name": "Shivani",
+      "status": "active_source_portrait_user_supplied_previous_casting",
+      "source": "four-walls-story-lab/assets/prologue-v1/reference-shivani.jpg",
+      "sourceRepository": "developer-fandom-rush/dhika-sharmi-adventures",
+      "goaV1": "deprecated_wrong_face",
+      "futureUse": "Use source portrait's facial features; never reuse Goa v1 face"
+    },
+    {
+      "id": "FWFS-SHR-01",
+      "name": "Shreya",
+      "status": "active_source_portrait_user_supplied_previous_casting",
+      "source": "four-walls-story-lab/assets/prologue-v1/reference-shreya.jpg",
+      "sourceRepository": "developer-fandom-rush/dhika-sharmi-adventures",
+      "goaV1": "deprecated_wrong_face",
+      "futureUse": "Use source portrait's facial features; never reuse Goa v1 face"
+    },
+    {
+      "id": "FWFS-TAN-01",
+      "name": "Taniya",
+      "status": "active_source_portrait_user_supplied_previous_casting",
+      "source": "four-walls-story-lab/assets/prologue-v1/reference-taniya.jpg",
+      "sourceRepository": "developer-fandom-rush/dhika-sharmi-adventures",
+      "goaV1": "deprecated_wrong_face",
+      "futureUse": "Use source portrait's facial features; never reuse Goa v1 face"
+    },
+    {
+      "id": "FWFS-ANI-01",
+      "name": "Anika",
+      "status": "candidate_not_confirmed",
+      "source": "assets/characters/MEERA_KHANA.png",
+      "sourceRepository": "developer-fandom-rush/Midnight-bet",
+      "goaV1": "deprecated_wrong_face",
+      "futureUse": "Do not lock without user confirming exact source photo",
+      "alternateCandidate": "assets/characters/ANANYA.jpg"
+    }
+  ],
+  "deprecatedAssets": {
+    "category": "historical_archives_only",
+    "reason": "Generated without locked source face inputs; visual identities are inconsistent/incorrect and must not be reused as references.",
+    "folder": "https://drive.google.com/drive/folders/1fRGHwhtUpdFAAfIR21YwPhegeK28igjJ",
+    "allFiveCollage": "https://drive.google.com/file/d/1RXGQE6z_9dhnYvhUNOY88_HtjJv9RqnB/view",
+    "imagesChanged": false,
+    "allowedUse": "Historical error review only",
+    "prohibitedUse": "Character face casting, visual continuity, episode illustration reference or prompt identity input"
+  },
+  "episodeOne": {
+    "firstScene": "Wedding Courtyard, Sat Oct 17 2026 12:20 PM",
+    "physicallyPresent": [
+      "Ankita",
+      "Shivani",
+      "Shreya",
+      "Taniya"
+    ],
+    "anika": "voice note only",
+    "wardrobe": "Follow original manuscript; Goa v1 is non-canonical"
+  }
+}
