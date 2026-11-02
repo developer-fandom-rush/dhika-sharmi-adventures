@@ -1,0 +1,700 @@
+{
+  "schema": "fwfs.episode.writtenDraft.v1",
+  "episode": "EP09",
+  "title": "Shivani & Taniya · Private Comparison",
+  "status": "NEW_DIRECTOR_WRITTEN_DRAFT_NOT_CANON_APPROVED",
+  "date": "Wednesday 21 October 2026",
+  "range": "7:45–8:45 PM proposed",
+  "location": "Clubhouse private meeting room, door closed",
+  "sourcePolicy": "New EP09 Wednesday dialogue is newly drafted; Tuesday EP06 quotations are exact matched substrings from user sources and carry original IDs.",
+  "sourceReferences": {
+    "taniya": "four-walls-story-lab/fwfs-written-reading-pack-01-08-12.json#EP06.sections[4]",
+    "shivani": "four-walls-story-lab/fwfs-ep06-shivani-director-revised-v1.json",
+    "previousPlot": "four-walls-story-lab/fwfs-ep09-director-locked-v1.json",
+    "revisedPlot": "four-walls-story-lab/fwfs-ep09-director-private-v2.json"
+  },
+  "knowledge": "The women do not know about Shreya and Ankita visits, nor the reason for Chirag's leave.",
+  "futureSeed": "Private rivalry seed, no committed later three-person storyline",
+  "sections": [
+    {
+      "scene": "09.01",
+      "label": "The Closed Door — Wedding Photos",
+      "time": "19:45–19:55",
+      "lines": [
+        "Clubhouse ke corridor se hansi aur bartan ki halki awaaz aa rahi thi. Taniya ne chhote meeting room ka darwaaza band kar diya. Andar sirf woh, Shivani, wedding album aur expense sheet thi.",
+        "“Chalo, is baar photos aaram se dekhte hain,” Taniya ne kaha.",
+        "Shivani ne receipts aur decoration bills alag kiye. “Yahan same decoration ka do baar charge hai.”",
+        "“Ek baar seedha tha, doosri baar kisi ne ulta latka diya hoga,” Taniya hans padi.",
+        "Dono ki hansi purani, bilkul aaraam se aane wali thi. Lekin wedding photos mein se ek dekhkar Taniya ka haath ruk gaya.",
+        "“Kya hua?” Shivani ne poochha.",
+        "“Chotu yaad aa gaya. Kal photo review ke liye aaya tha.”",
+        "Shivani ke chehre par bhi ek chhota sa pause aaya. “Mere yahan bhi kal aaya tha.”",
+        "“Achha? Kis kaam se?”",
+        "“Course brochures. Forms.”",
+        "Taniya ne album band nahi kiya. “Haan, pehle woh photos sort kar lete hain. Ek baat bhi poochhni hai.”",
+        "Abhi tak kisi ne apne Tuesday encounter ka doosri ke saamne raaz nahi khola tha."
+      ],
+      "sourceStatus": "NEW_EP09_DIRECTOR_DRAFT",
+      "blocks": [
+        {
+          "id": "EP09-01-001",
+          "text": "Clubhouse ke corridor se hansi aur bartan ki halki awaaz aa rahi thi. Taniya ne chhote meeting room ka darwaaza band kar diya. Andar sirf woh, Shivani, wedding album aur expense sheet thi.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-002",
+          "text": "“Chalo, is baar photos aaram se dekhte hain,” Taniya ne kaha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-003",
+          "text": "Shivani ne receipts aur decoration bills alag kiye. “Yahan same decoration ka do baar charge hai.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-004",
+          "text": "“Ek baar seedha tha, doosri baar kisi ne ulta latka diya hoga,” Taniya hans padi.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-005",
+          "text": "Dono ki hansi purani, bilkul aaraam se aane wali thi. Lekin wedding photos mein se ek dekhkar Taniya ka haath ruk gaya.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-006",
+          "text": "“Kya hua?” Shivani ne poochha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-007",
+          "text": "“Chotu yaad aa gaya. Kal photo review ke liye aaya tha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-008",
+          "text": "Shivani ke chehre par bhi ek chhota sa pause aaya. “Mere yahan bhi kal aaya tha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-009",
+          "text": "“Achha? Kis kaam se?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-010",
+          "text": "“Course brochures. Forms.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-011",
+          "text": "Taniya ne album band nahi kiya. “Haan, pehle woh photos sort kar lete hain. Ek baat bhi poochhni hai.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-01-012",
+          "text": "Abhi tak kisi ne apne Tuesday encounter ka doosri ke saamne raaz nahi khola tha.",
+          "sourceType": "NEW_EP09_PROSE"
+        }
+      ]
+    },
+    {
+      "scene": "09.02",
+      "label": "The Shop Call — No Confirmed Reason",
+      "time": "19:55–20:02",
+      "lines": [
+        "“Aaj shop mein dikha?” Taniya ne poochha.",
+        "“Nahi. Tumhe mila?”",
+        "“Nahi. Kal jis tarah nikal gaya tha, bas socha—”",
+        "Shivani ne phone uthaya. “Ek baar pata kar lete hain, duty par hai bhi ya nahi. Mere forms bhi pending hain.”",
+        "Unhone shop ko call lagaya. Speaker on tha, kamre ka darwaaza band.",
+        "“Chirag aaj kaam par hai?” Shivani ne seedha sawaal poochha.",
+        "Udhar se sirf itna confirm hua ki Chirag ne achanak leave li hai. Leave ka reason kisi ne nahi bataya.",
+        "Phone katte hi dono kuch der chup rahin.",
+        "“Tumhe bhi ajeeb laga?”",
+        "“Haan. Par bina reason jaane kal ko iska cause nahi keh sakte,” Shivani boli.",
+        "“Fair. Pehle main batati hoon mere yahan kya hua. Phir tum.”"
+      ],
+      "sourceStatus": "NEW_EP09_DIRECTOR_DRAFT",
+      "blocks": [
+        {
+          "id": "EP09-02-001",
+          "text": "“Aaj shop mein dikha?” Taniya ne poochha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-002",
+          "text": "“Nahi. Tumhe mila?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-003",
+          "text": "“Nahi. Kal jis tarah nikal gaya tha, bas socha—”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-004",
+          "text": "Shivani ne phone uthaya. “Ek baar pata kar lete hain, duty par hai bhi ya nahi. Mere forms bhi pending hain.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-005",
+          "text": "Unhone shop ko call lagaya. Speaker on tha, kamre ka darwaaza band.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-006",
+          "text": "“Chirag aaj kaam par hai?” Shivani ne seedha sawaal poochha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-007",
+          "text": "Udhar se sirf itna confirm hua ki Chirag ne achanak leave li hai. Leave ka reason kisi ne nahi bataya.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-008",
+          "text": "Phone katte hi dono kuch der chup rahin.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-009",
+          "text": "“Tumhe bhi ajeeb laga?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-010",
+          "text": "“Haan. Par bina reason jaane kal ko iska cause nahi keh sakte,” Shivani boli.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-02-011",
+          "text": "“Fair. Pehle main batati hoon mere yahan kya hua. Phir tum.”",
+          "sourceType": "NEW_EP09_PROSE"
+        }
+      ]
+    },
+    {
+      "scene": "09.03",
+      "label": "Taniya Recreates the Camera Test",
+      "time": "20:02–20:14",
+      "lines": [
+        "Taniya ne phone par Tuesday ki do photos kholi aur Shivani ke saamne rakh di. “Sheets lene aaya tha, lekin maine usko photo selection mein laga diya.”",
+        "“Kya kaha?” Shivani ne poochha.",
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-012"
+        },
+        "“Usne turant jawab diya tha.”",
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-016"
+        },
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-017"
+        },
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-018"
+        },
+        "Shivani muskuraayi. “Uski honesty kabhi-kabhi use khud phansa deti hai.”",
+        "“Bilkul. Phir maine actual photo aur second angle maanga.”",
+        "Taniya ne chair ko thoda side kiya aur phone haath mein lekar dikhaya ki pehla camera angle kahan tha. Shivani ne bhi uski batayi position ko dekha.",
+        "“Second angle par woh atak gaya. Main bol rahi thi, woh phone adjust kar raha tha.”",
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-072"
+        },
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-073"
+        },
+        "“Photo click ki?”",
+        "“Nahi. Wahi toh.”",
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-083"
+        },
+        "“Main mazaak kar rahi thi, lekin uski hichkichahat dekhkar khud bhi ek second ko serious ho gayi. Woh normally itna quiet nahi hota.”",
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-107"
+        },
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-108"
+        },
+        {
+          "q": "T",
+          "id": "FWFS-E01-P7-TANIYA-109"
+        },
+        "Taniya ne phone table par rakha. “Bas. Second photo adhuri. Mujhe uska reason nahi pata, sirf uska badla hua behaviour yaad hai.”",
+        "Shivani ne dheere se kaha, “Mere case mein bhi ek cheez adhuri reh gayi thi.”"
+      ],
+      "sourceStatus": "NEW_EP09_DIRECTOR_DRAFT",
+      "blocks": [
+        {
+          "id": "EP09-03-001",
+          "text": "Taniya ne phone par Tuesday ki do photos kholi aur Shivani ke saamne rakh di. “Sheets lene aaya tha, lekin maine usko photo selection mein laga diya.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-03-002",
+          "text": "“Kya kaha?” Shivani ne poochha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-012",
+          "text": "“Pehle in dono photographs mein se ek choose karo.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-012",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "EP09-03-004",
+          "text": "“Usne turant jawab diya tha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-016",
+          "text": "“Second.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-016",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-017",
+          "text": "“Reason?”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-017",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-018",
+          "text": "“Ismein aap actual kaam kar rahi ho. Pehli mein lag raha hai camera dekh ke smile di hai.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-018",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "EP09-03-008",
+          "text": "Shivani muskuraayi. “Uski honesty kabhi-kabhi use khud phansa deti hai.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-03-009",
+          "text": "“Bilkul. Phir maine actual photo aur second angle maanga.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-03-010",
+          "text": "Taniya ne chair ko thoda side kiya aur phone haath mein lekar dikhaya ki pehla camera angle kahan tha. Shivani ne bhi uski batayi position ko dekha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-03-011",
+          "text": "“Second angle par woh atak gaya. Main bol rahi thi, woh phone adjust kar raha tha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-072",
+          "text": "“Didi… second angle…”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-072",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-073",
+          "text": "“Second angle hi toh de rahi hoon.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-073",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "EP09-03-014",
+          "text": "“Photo click ki?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-03-015",
+          "text": "“Nahi. Wahi toh.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-083",
+          "text": "“Phir photograph complete kyun nahi hui?”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-083",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "EP09-03-017",
+          "text": "“Main mazaak kar rahi thi, lekin uski hichkichahat dekhkar khud bhi ek second ko serious ho gayi. Woh normally itna quiet nahi hota.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-107",
+          "text": "“Didi… main…”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-107",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-108",
+          "text": "Sentence complete nahi hua.",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-108",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "FWFS-E01-P7-TANIYA-109",
+          "text": "Usne phone sambhala, darwaaze ki taraf muda aur bina photograph complete kiye jaldi se bahar nikal gaya.",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "FWFS-E01-P7-TANIYA-109",
+          "sourceFile": "fwfs-written-reading-pack-01-08-12.json"
+        },
+        {
+          "id": "EP09-03-021",
+          "text": "Taniya ne phone table par rakha. “Bas. Second photo adhuri. Mujhe uska reason nahi pata, sirf uska badla hua behaviour yaad hai.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-03-022",
+          "text": "Shivani ne dheere se kaha, “Mere case mein bhi ek cheez adhuri reh gayi thi.”",
+          "sourceType": "NEW_EP09_PROSE"
+        }
+      ]
+    },
+    {
+      "scene": "09.04",
+      "label": "Shivani Recreates the Mirror and the Broken Fastening",
+      "time": "20:14–20:27",
+      "lines": [
+        "“Woh brochures lekar aaya tha,” Shivani ne shuru kiya. “Fees, batch timing, forms. Bilkul ordinary kaam tha.”",
+        "“Aur?”",
+        "“Aur woh already uneasy lag raha tha. Maine seedha poochha tha—”",
+        {
+          "q": "S",
+          "id": "S-REV-015",
+          "piece": "“Chotu… aaj tum bahut quiet ho. Kya hua? Itni der se papers dekh rahe ho, lekin dimaag kahin aur lag raha hai?”"
+        },
+        {
+          "q": "S",
+          "id": "S-REV-016",
+          "piece": "“Nahi didi… bas… form thoda complicated hai.”"
+        },
+        "Taniya hans padi. “Itna complicated form?”",
+        "Shivani bhi muskuraayi. “Maine wahi pakad liya.”",
+        {
+          "q": "S",
+          "id": "S-REV-017",
+          "piece": "“Complicated? Ya phir meri peeth dekh kar complicated ho gaya?”"
+        },
+        "Ab Taniya usse aur dhyaan se dekhne lagi. “Tumne waise hi bol diya?”",
+        "“Haan. Usne seedha jawab bhi nahi diya.”",
+        "Shivani chair ke paas khadi hui. “Mere ghar mirror yahan tha. Table is taraf. Main file lene ghoomi toh woh mujhse peeche aur thoda side mein tha.”",
+        "Usne bas relative positions dikhayi; photo album ko table aur deewar ko mirror maan liya. Taniya ne angle samjha, kisi intimacy ko physically recreate nahi kiya.",
+        "“Phir pehle ek kamzor fastening meri movement se toot gaya,” Shivani boli.",
+        "“Aur tumne usse help maangi?”",
+        "“Haan. Woh peeche aaya, remaining dori ko repair karne ki koshish ki. Zyada khinchav diya toh woh bhi toot gayi. Phir kapde sambhalne mein ek awkward situation ban gayi.”",
+        "Taniya ne haath se imaginary knot banakar poochha, “Toh do breaks? Pehla tumhari movement se, doosra uski repair ke time?”",
+        "“Exactly. Main mirror mein uska face dekh paa rahi thi. Woh ghabra gaya tha, baat bhi theek se nahi kar paa raha tha. Main bhi us moment se unexpectedly affected thi.”",
+        "“Aur tumne phir kya bola?”",
+        {
+          "q": "S",
+          "id": "S-REV-043",
+          "piece": "“Chotu… bas. Kaam khatam karo. Phir chale jaana.”"
+        },
+        "“Usne kaam khatam kiya?”",
+        "“Nahi. Course forms adhure rahe. Woh jaldi mein nikal gaya.”",
+        {
+          "q": "S",
+          "id": "S-REV-048",
+          "piece": "“Didi… sorry. Main… main chalta hoon.”"
+        },
+        "Shivani ne ek pal baithkar kaha, “Main jo dekh rahi thi woh uski reaction thi. Uske dimaag mein kya chal raha tha, woh mujhe nahi pata.”",
+        "Taniya ne aankhen sikodi. “Par tumhare yahan hua kaafi kuch. Aur sab tumne mirror se dekha.”"
+      ],
+      "sourceStatus": "NEW_EP09_DIRECTOR_DRAFT",
+      "blocks": [
+        {
+          "id": "EP09-04-001",
+          "text": "“Woh brochures lekar aaya tha,” Shivani ne shuru kiya. “Fees, batch timing, forms. Bilkul ordinary kaam tha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-002",
+          "text": "“Aur?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-003",
+          "text": "“Aur woh already uneasy lag raha tha. Maine seedha poochha tha—”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "S-REV-015",
+          "text": "“Chotu… aaj tum bahut quiet ho. Kya hua? Itni der se papers dekh rahe ho, lekin dimaag kahin aur lag raha hai?”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "S-REV-015",
+          "sourceFile": "fwfs-ep06-shivani-director-revised-v1.json"
+        },
+        {
+          "id": "S-REV-016",
+          "text": "“Nahi didi… bas… form thoda complicated hai.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "S-REV-016",
+          "sourceFile": "fwfs-ep06-shivani-director-revised-v1.json"
+        },
+        {
+          "id": "EP09-04-006",
+          "text": "Taniya hans padi. “Itna complicated form?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-007",
+          "text": "Shivani bhi muskuraayi. “Maine wahi pakad liya.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "S-REV-017",
+          "text": "“Complicated? Ya phir meri peeth dekh kar complicated ho gaya?”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "S-REV-017",
+          "sourceFile": "fwfs-ep06-shivani-director-revised-v1.json"
+        },
+        {
+          "id": "EP09-04-009",
+          "text": "Ab Taniya usse aur dhyaan se dekhne lagi. “Tumne waise hi bol diya?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-010",
+          "text": "“Haan. Usne seedha jawab bhi nahi diya.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-011",
+          "text": "Shivani chair ke paas khadi hui. “Mere ghar mirror yahan tha. Table is taraf. Main file lene ghoomi toh woh mujhse peeche aur thoda side mein tha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-012",
+          "text": "Usne bas relative positions dikhayi; photo album ko table aur deewar ko mirror maan liya. Taniya ne angle samjha, kisi intimacy ko physically recreate nahi kiya.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-013",
+          "text": "“Phir pehle ek kamzor fastening meri movement se toot gaya,” Shivani boli.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-014",
+          "text": "“Aur tumne usse help maangi?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-015",
+          "text": "“Haan. Woh peeche aaya, remaining dori ko repair karne ki koshish ki. Zyada khinchav diya toh woh bhi toot gayi. Phir kapde sambhalne mein ek awkward situation ban gayi.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-016",
+          "text": "Taniya ne haath se imaginary knot banakar poochha, “Toh do breaks? Pehla tumhari movement se, doosra uski repair ke time?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-017",
+          "text": "“Exactly. Main mirror mein uska face dekh paa rahi thi. Woh ghabra gaya tha, baat bhi theek se nahi kar paa raha tha. Main bhi us moment se unexpectedly affected thi.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-018",
+          "text": "“Aur tumne phir kya bola?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "S-REV-043",
+          "text": "“Chotu… bas. Kaam khatam karo. Phir chale jaana.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "S-REV-043",
+          "sourceFile": "fwfs-ep06-shivani-director-revised-v1.json"
+        },
+        {
+          "id": "EP09-04-020",
+          "text": "“Usne kaam khatam kiya?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-021",
+          "text": "“Nahi. Course forms adhure rahe. Woh jaldi mein nikal gaya.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "S-REV-048",
+          "text": "“Didi… sorry. Main… main chalta hoon.”",
+          "sourceType": "EXACT_EP06_QUOTE",
+          "sourceId": "S-REV-048",
+          "sourceFile": "fwfs-ep06-shivani-director-revised-v1.json"
+        },
+        {
+          "id": "EP09-04-023",
+          "text": "Shivani ne ek pal baithkar kaha, “Main jo dekh rahi thi woh uski reaction thi. Uske dimaag mein kya chal raha tha, woh mujhe nahi pata.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-04-024",
+          "text": "Taniya ne aankhen sikodi. “Par tumhare yahan hua kaafi kuch. Aur sab tumne mirror se dekha.”",
+          "sourceType": "NEW_EP09_PROSE"
+        }
+      ]
+    },
+    {
+      "scene": "09.05",
+      "label": "Shivani Wins — Rivalry Begins Privately",
+      "time": "20:27–20:35",
+      "lines": [
+        "Taniya ne dono ka record mazaak mein likhne ke liye expense sheet ka khali kona uthaya. “Chalo, contest. Meri taraf camera test, adhoori photo aur uska sudden exit.”",
+        "Shivani ne uska pen lekar hawa mein ek chhota sa tick banaya. “Meri taraf course meeting, mirror, do fastening breaks aur apology ke saath nikalna.”",
+        "“Theek hai,” Taniya ne muskura kar kaha, “aaj ki winner Shivani.”",
+        "“Aaj ki?”",
+        "“Haan, aaj ki. Yeh koi Chotu ke dimaag ka official result nahi hai.”",
+        "Shivani ne yeh baat maan li, lekin jeet ki khushi uske chehre par reh gayi.",
+        "Dono ne ek baar phir Chotu ke atke hue jawaab mimic kiye—Taniya ne camera frame ko, Shivani ne mirror ki direction ko. Usne kisi nayi ghatna ka dawa nahi kiya.",
+        "Taniya ke mann mein agli baar Chotu se pending photo poori karwaane ka khayal aaya. Kya uske response mein phir wohi badlaav hoga?",
+        "Shivani ne socha, woh bhi agle milne par usse itni aasaani se jawab taalne nahi degi.",
+        "Unki dosti apni jagah thi, lekin Chotu ke liye interest ab ek chupchaap comparison ban gaya tha.",
+        "Reader jaanta tha ki Chotu ke Tuesday ke din mein Shreya aur Ankita bhi thi. Dono friends ko yeh baat maloom nahi thi. Aur isi liye unka 'winner' sirf unka verdict tha."
+      ],
+      "sourceStatus": "NEW_EP09_DIRECTOR_DRAFT",
+      "blocks": [
+        {
+          "id": "EP09-05-001",
+          "text": "Taniya ne dono ka record mazaak mein likhne ke liye expense sheet ka khali kona uthaya. “Chalo, contest. Meri taraf camera test, adhoori photo aur uska sudden exit.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-002",
+          "text": "Shivani ne uska pen lekar hawa mein ek chhota sa tick banaya. “Meri taraf course meeting, mirror, do fastening breaks aur apology ke saath nikalna.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-003",
+          "text": "“Theek hai,” Taniya ne muskura kar kaha, “aaj ki winner Shivani.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-004",
+          "text": "“Aaj ki?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-005",
+          "text": "“Haan, aaj ki. Yeh koi Chotu ke dimaag ka official result nahi hai.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-006",
+          "text": "Shivani ne yeh baat maan li, lekin jeet ki khushi uske chehre par reh gayi.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-007",
+          "text": "Dono ne ek baar phir Chotu ke atke hue jawaab mimic kiye—Taniya ne camera frame ko, Shivani ne mirror ki direction ko. Usne kisi nayi ghatna ka dawa nahi kiya.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-008",
+          "text": "Taniya ke mann mein agli baar Chotu se pending photo poori karwaane ka khayal aaya. Kya uske response mein phir wohi badlaav hoga?",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-009",
+          "text": "Shivani ne socha, woh bhi agle milne par usse itni aasaani se jawab taalne nahi degi.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-010",
+          "text": "Unki dosti apni jagah thi, lekin Chotu ke liye interest ab ek chupchaap comparison ban gaya tha.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-05-011",
+          "text": "Reader jaanta tha ki Chotu ke Tuesday ke din mein Shreya aur Ankita bhi thi. Dono friends ko yeh baat maloom nahi thi. Aur isi liye unka 'winner' sirf unka verdict tha.",
+          "sourceType": "NEW_EP09_PROSE"
+        }
+      ]
+    },
+    {
+      "scene": "09.06",
+      "label": "Saturday Invitation — Private Conversation Ends",
+      "time": "20:35–20:45",
+      "lines": [
+        "Taniya ne phone calendar khola. “Achha, serious kaam. Saturday lunch hamare yahan. Tum aur Aditya—dono.”",
+        "“Kaunsa Saturday?”",
+        "“Twenty-four October. One PM. Arora residence.”",
+        "Shivani ne reminder set kiya. “Theek hai. Main Aditya ko bata dungi.”",
+        "“Aur haan,” Taniya ne phone photo dikhate hue kaha, “meri ek photo abhi bhi unfinished hai.”",
+        "Shivani hansi. “Mere forms bhi.”",
+        "Dono ne wedding album aur kharchon ki sheet sameti. Kamre ka darwaaza khula toh clubhouse ka normal shor waapas aa gaya.",
+        "Bahar nikalte waqt koi unki private conversation ka gawah nahi bana.",
+        "Dono apne-apne ghar ke liye niklin. Saturday ka family lunch ordinary plan tha. Kal ke Chotu waale incidents unke liye ordinary nahi rahe the.",
+        "Future mein unka friendly rivalry kis taraf jaayega, yeh kisi ne decide nahi kiya tha. Us din bas uska ek chhota sa seed pada tha."
+      ],
+      "sourceStatus": "NEW_EP09_DIRECTOR_DRAFT",
+      "blocks": [
+        {
+          "id": "EP09-06-001",
+          "text": "Taniya ne phone calendar khola. “Achha, serious kaam. Saturday lunch hamare yahan. Tum aur Aditya—dono.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-002",
+          "text": "“Kaunsa Saturday?”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-003",
+          "text": "“Twenty-four October. One PM. Arora residence.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-004",
+          "text": "Shivani ne reminder set kiya. “Theek hai. Main Aditya ko bata dungi.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-005",
+          "text": "“Aur haan,” Taniya ne phone photo dikhate hue kaha, “meri ek photo abhi bhi unfinished hai.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-006",
+          "text": "Shivani hansi. “Mere forms bhi.”",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-007",
+          "text": "Dono ne wedding album aur kharchon ki sheet sameti. Kamre ka darwaaza khula toh clubhouse ka normal shor waapas aa gaya.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-008",
+          "text": "Bahar nikalte waqt koi unki private conversation ka gawah nahi bana.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-009",
+          "text": "Dono apne-apne ghar ke liye niklin. Saturday ka family lunch ordinary plan tha. Kal ke Chotu waale incidents unke liye ordinary nahi rahe the.",
+          "sourceType": "NEW_EP09_PROSE"
+        },
+        {
+          "id": "EP09-06-010",
+          "text": "Future mein unka friendly rivalry kis taraf jaayega, yeh kisi ne decide nahi kiya tha. Us din bas uska ek chhota sa seed pada tha.",
+          "sourceType": "NEW_EP09_PROSE"
+        }
+      ]
+    }
+  ]
+}
