@@ -77,7 +77,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 <script>
 (()=>{"use strict";
 const $=id=>document.getElementById(id),el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt!==undefined)node.textContent=txt;return node};
-let episodes=[],selected=10,checked={},writtenPack=null;
+let episodes=[],selected=0,checked={},writtenPack=null;
 const KEY="fwfs-director-e01-e07-review-v1";
 try{checked=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){checked={}}
 function updateProgress(){let n=episodes.filter(x=>checked[x.id]===true).length;$("progress").textContent=n+"/"+episodes.length+" reviewed";$("bar").style.width=(episodes.length?100*n/episodes.length:0)+"%"}
@@ -101,11 +101,13 @@ function sourceText(html){
 function buildWrittenReader(id){
  const record=writtenPack?.episodes?.[id];if(!record||!record.sections?.length)return null;
  const outer=el("details","written-reader"),toggle=el("summary","reader-title","Read complete written source · "+record.sections.length+" sections");
+ if(id==="EP01")outer.open=true;
  outer.append(toggle);
  const info=el("p","reader-info",id==="EP12"?"Original Friday source: twelve saved Markdown scenes, no prose rewritten.":id==="EP08"?"Original approved Wednesday E02 story: Scene 1 was previously reconstructed from approved beats.":"Verbatim seven-part E01 archive arranged by story day; individual source block wording is unchanged.");
  outer.append(info);
- for(const section of record.sections){
+ for(const [sectionIndex,section] of record.sections.entries()){
    const item=el("details","written-section");
+   if(id==="EP01"&&sectionIndex===0)item.open=true;
    item.append(el("summary","",section.label));
    const trace=el("div","source","Original: "+(section.source||section.originalPart||record.sourceFile||"E01 source")+(section.sourceIds?" · "+section.sourceIds.join(" – "):""));
    item.append(trace);
@@ -175,7 +177,11 @@ episodes.push(...f.episodes);
 episodes.find(x=>x.id==="EP09").status="SAVED_PLOT_AWAITING_DIRECTOR_DISCUSSION";
 episodes.find(x=>x.id==="EP10").status="SAVED_PLOT_AWAITING_DIRECTOR_DISCUSSION";
 if(episodes.length!==15||new Set(episodes.map(x=>x.id)).size!==15)throw Error("Board must have 15 unique episodes");
-const nav=$("tabs");nav.replaceChildren();for(const [i,e] of episodes.entries()){const tab=el("button","tab");tab.type="button";tab.append(el("strong","",e.id),el("small","",i===6?"20–21 Oct":i===7||i===8?"Wed 21 Oct":i===9||i===10?"Thu 22 Oct":i===11||i===12?"Fri 23 Oct":i===13||i===14?"Sat 24 Oct":e.day.replace(/^(Saturday|Sunday|Monday|Tuesday) /,"").replace(" 2026","")));tab.setAttribute("aria-selected","false");tab.onclick=()=>{selected=i;draw()};nav.append(tab)}
+const initialId=location.hash.slice(1).toUpperCase();
+const initialIndex=episodes.findIndex(x=>x.id===initialId);
+if(initialIndex>=0)selected=initialIndex;
+const nav=$("tabs");nav.replaceChildren();for(const [i,e] of episodes.entries()){const tab=el("button","tab");tab.type="button";tab.append(el("strong","",e.id),el("small","",i===6?"20–21 Oct":i===7||i===8?"Wed 21 Oct":i===9||i===10?"Thu 22 Oct":i===11||i===12?"Fri 23 Oct":i===13||i===14?"Sat 24 Oct":e.day.replace(/^(Saturday|Sunday|Monday|Tuesday) /,"").replace(" 2026","")));tab.setAttribute("aria-selected","false");tab.onclick=()=>{selected=i;if(location.hash!=="#"+e.id)location.hash=e.id;draw()};nav.append(tab)}
+window.addEventListener("hashchange",()=>{const id=location.hash.slice(1).toUpperCase();const next=episodes.findIndex(x=>x.id===id);if(next>=0&&next!==selected){selected=next;draw()}});
 draw();updateProgress();
 }).catch(e=>$("view").replaceChildren(el("div","empty","Could not load director plan: "+e.message)));
 })();
