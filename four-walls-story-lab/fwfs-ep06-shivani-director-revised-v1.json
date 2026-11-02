@@ -1,0 +1,356 @@
+{
+  "schema": "fwfs.manuscript.submittedRevision.v1",
+  "episode": "EP06",
+  "directorSceneId": "06.06",
+  "label": "Shivani — revised visit · submitted director draft",
+  "title": "EP06 06.06 · Shivani × Chotu — active review draft",
+  "status": "DIRECTOR_REQUESTED_REVISED_PROSE_PENDING_FINAL_CANON_APPROVAL",
+  "sceneId": "06.06",
+  "sourceStatus": "DIRECTOR_REVISED_PROSE",
+  "date": "Tuesday 20 October 2026",
+  "location": "Sinha Apartment",
+  "originalSectionIndex": 6,
+  "originalBlockCount": 43,
+  "originalBlockRange": "S-P7-GR-001–043",
+  "sourceDocUrl": "https://docs.google.com/document/d/18UUX8TkEFHPz34RLkxiQfPsD9rtObJKwxhCn8Jic0GY/edit",
+  "sourceDocTabId": "t.0",
+  "sourceTab": "Tab 1 — expanded director draft",
+  "directorInstructionsTab": "t.yt1i436od0g5",
+  "originalPack": "four-walls-story-lab/fwfs-written-reading-pack-01-08-12.json#episodes.EP06.sections[6]",
+  "directorInstructions": "Tab 2 final paragraph MY PROMPT sets proposed event changes; those are not implied by 43-block original.",
+  "revisions": [
+    {
+      "sourceDocParagraph": 4,
+      "type": "PRONOUN",
+      "change": "Explicitly identifies Shivani as blouse wearer"
+    },
+    {
+      "sourceDocParagraph": 31,
+      "type": "EVENT_ORDER",
+      "change": "Records second fastening failure during the repair attempt; garment temporarily held"
+    },
+    {
+      "sourceDocParagraph": 41,
+      "type": "EVENT_CAUSE",
+      "change": "Avoids a second contradictory string break later; subsequent movement causes unsupported fabric to shift"
+    },
+    {
+      "sourceDocParagraph": 51,
+      "type": "WORK_STATUS",
+      "change": "Course paperwork remains unfinished when Chotu leaves"
+    }
+  ],
+  "editorialTimeline": {
+    "status": "PROPOSED_NOT_VERBATIM_SOURCE",
+    "from": "19:00",
+    "to": "19:55",
+    "beats": [
+      {
+        "time": "19:00–19:16",
+        "event": "Arrival, brochures, fees, forms and papers"
+      },
+      {
+        "time": "19:16–19:32",
+        "event": "Continued document discussion, movement between table and shelf, tension through dialogue"
+      },
+      {
+        "time": "19:32–19:42",
+        "event": "First fastening failure during movement; Shivani asks for assistance"
+      },
+      {
+        "time": "19:42–19:51",
+        "event": "Repair attempt, second fastening failure, ensuing unexpected incident and interruption"
+      },
+      {
+        "time": "19:51–19:55",
+        "event": "Departure, Shivani privately processes the event"
+      }
+    ],
+    "nextEvent": "20:15 Aditya return, separate existing source under EP07"
+  },
+  "sourceMap": [
+    {
+      "newParagraphIndexRange": "3–15",
+      "originalIds": "S-P7-GR-001–014",
+      "type": "expanded"
+    },
+    {
+      "newParagraphIndexRange": "16–25",
+      "originalIds": "S-P7-GR-015–018",
+      "type": "added conversation and first break"
+    },
+    {
+      "newParagraphIndexRange": "26–41",
+      "originalIds": "S-P7-GR-019–036",
+      "type": "restructured repair and post-break sequence"
+    },
+    {
+      "newParagraphIndexRange": "42–50",
+      "originalIds": "S-P7-GR-037–043",
+      "type": "expanded ending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "S-REV-001",
+      "sourceDocParagraphIndex": 3,
+      "text": "Shivani ne door khola."
+    },
+    {
+      "id": "S-REV-002",
+      "sourceDocParagraphIndex": 4,
+      "text": "Chotu haath mein course brochures aur documents leke khada tha. Shivani ne soft open-back blouse pehna tha — Monday raat wala faisla. Sea-green soft fabric, peeche decorative dori se bandha hua. Pallu usne aage side mein rakha tha taaki back clear rahe. Aditya nikal chuka tha. Ghar bilkul shant tha. Sirf ceiling fan ki halki si aawaz aa rahi thi."
+    },
+    {
+      "id": "S-REV-003",
+      "sourceDocParagraphIndex": 5,
+      "text": "Chotu ke kadam andar padte hi uske dimaag mein teen alag-alag chehre ek saath ghoomne lage. Subah Shreya. Dopahar Taniya. Shaam Ankita. Aur ab yeh — Shivani. Uske body ne pehle se hi residual heat carry ki hui thi. Ab jab usne open-back blouse dekha, uski bare upper back, aur soft fabric ke neeche uske body ka shape, uska semi-hard dick ek dum se full length mein tight ho gaya. Blood flow itna tezz tha ki usne apne aap ko almost physically feel kiya. Shorts ke andar fabric ne pressure ko clearly register kar liya. Woh desperately brochure folder ko apne haathon se aage ki taraf press kiye hue tha, jisse uski lower body thodi cover rahe. Uske kandhe tight the. Saans already uneven thi. Woh professionally rehne ki koshish kar raha tha, lekin aaj ka din uske liye bahut bhari pada tha."
+    },
+    {
+      "id": "S-REV-004",
+      "sourceDocParagraphIndex": 6,
+      "text": "“Andar aao, Chotu. Papers table pe rakh do.”"
+    },
+    {
+      "id": "S-REV-005",
+      "sourceDocParagraphIndex": 7,
+      "text": "Woh andar aaya. Table pe brochures failane lage. Shivani uske opposite side se pages check karne lagi. Practical baatein shuru hui — course fees, timing, form, documents. Lekin Chotu ki nazar bar-bar uski peeth aur side angle pe jaa rahi thi. Uske haath folder pe itne tight the ki knuckles thode se white pad gaye the. Woh bar-bar apne aap ko adjust karne ki koshish kar raha tha, lekin full erection ab control se bahar jaa chuki thi. Har baar jab woh thoda shift hota, fabric uske hard length ke against drag hota aur uske muh se halki si controlled breath nikal jaati."
+    },
+    {
+      "id": "S-REV-006",
+      "sourceDocParagraphIndex": 8,
+      "text": "Shivani ne notice kiya."
+    },
+    {
+      "id": "S-REV-007",
+      "sourceDocParagraphIndex": 9,
+      "text": "Usne dekha ki Chotu ka body kitna tense hai. Uske shoulders kitne set hain. Uski saans kitni carefully control ki jaa rahi hai. Aur sabse zyada — uske haath kitni carefully folder ko aage dabaaye hue hain, jaise woh kuch chhupa raha ho. Uske andar ek halki si, dark si internal smile aayi. Woh samajh gayi ki yeh reaction uski wajah se hai. Use nahi pata tha ki aaj ka din Chotu ke liye pehle se hi teen encounters se loaded hai. Usne socha — aaj main isko thoda test karti hoon. Thoda tease karti hoon."
+    },
+    {
+      "id": "S-REV-008",
+      "sourceDocParagraphIndex": 10,
+      "text": "Usne pages ke beech se thodi si side hui. Chair se uthi. Shelf se ek file nikalne ke bahane usne apna body thoda ghumaya. Open-back fully open ho gaya. Smooth fair skin, shoulder blades ke beech se neeche tak, dori ki thin line, aur waist ke near tak clean bare back. Light uspe pad rahi thi."
+    },
+    {
+      "id": "S-REV-009",
+      "sourceDocParagraphIndex": 11,
+      "text": "Chotu ki nazar documents se hat kar seedha uski peeth pe ruk gayi. Uske haath mein folder aur tight ho gaya. Saans ek second ke liye atak si gayi. Shorts ke andar dick ab bilkul solid thi — full, hard, throbbing."
+    },
+    {
+      "id": "S-REV-010",
+      "sourceDocParagraphIndex": 12,
+      "text": "Shivani ne file pakdi, lekin wapas table ki taraf turant nahi mudi. Ek second extra. Do second. Teen second. Usse pata tha woh dekh raha hai. Uske nipples blouse ke andar tight ho gaye. Breast ke soft weight ne fabric ke against thoda sa shift kiya jab usne saans li. Andar se movement clear tha — heavy, soft, trapped."
+    },
+    {
+      "id": "S-REV-011",
+      "sourceDocParagraphIndex": 13,
+      "text": "Woh table pe wapas aayi. Baithte waqt uska body thoda aage jhuka. Open-back ke saath neckline bhi thoda aage khula. Soft cleavage ki line dikhi. Jhukne se breasts ne blouse ke andar ek soft bounce diya. Fabric tight ho gaya unke upar."
+    },
+    {
+      "id": "S-REV-012",
+      "sourceDocParagraphIndex": 14,
+      "text": "Chotu ki aankhen wahan thin. Usne dekha kaise uske breasts fabric ke andar move hue. Uske haath mein folder ab almost crush hone wala tha. Saans uski short pad gayi."
+    },
+    {
+      "id": "S-REV-013",
+      "sourceDocParagraphIndex": 15,
+      "text": "Shivani ne uski nazar pakdi. Mirror wall pe tha. Usne side se apna reflection bhi dekha — open back, thoda open front, aur Chotu ki aankhen uske body pe. Uske andar heat fail gayi. Legs ke beech halki tightness. Yeh Part 5 wala accident nahi tha. Yeh usne allow kiya tha."
+    },
+    {
+      "id": "S-REV-014",
+      "sourceDocParagraphIndex": 16,
+      "text": "Usne dheere se, awaaz mein halka sa teasing daalte hue kaha,"
+    },
+    {
+      "id": "S-REV-015",
+      "sourceDocParagraphIndex": 17,
+      "text": "“Chotu… aaj tum bahut quiet ho. Kya hua? Itni der se papers dekh rahe ho, lekin dimaag kahin aur lag raha hai?”"
+    },
+    {
+      "id": "S-REV-016",
+      "sourceDocParagraphIndex": 18,
+      "text": "Chotu ne turant nazar hataayi. Face thoda red ho gaya. “Nahi didi… bas… form thoda complicated hai.”"
+    },
+    {
+      "id": "S-REV-017",
+      "sourceDocParagraphIndex": 19,
+      "text": "Shivani ne halka sa hans diya. Awaaz mein soft, knowing si sharpness thi. “Complicated? Ya phir meri peeth dekh kar complicated ho gaya?”"
+    },
+    {
+      "id": "S-REV-018",
+      "sourceDocParagraphIndex": 20,
+      "text": "Chotu ka face aur red ho gaya. Usne kuch jawab nahi diya. Sirf folder ko aur tightly pakde raha. Uske leg thode se shift hue, jaise woh apne aap ko adjust karna chahta ho lekin kar nahi pa raha."
+    },
+    {
+      "id": "S-REV-019",
+      "sourceDocParagraphIndex": 21,
+      "text": "Shivani ne aur aage badhaya. Ab uski awaaz thodi slow, thodi deliberate thi."
+    },
+    {
+      "id": "S-REV-020",
+      "sourceDocParagraphIndex": 22,
+      "text": "“Bolna… pehle kabhi kisi aur aurat ki peeth itni der tak dekhi hai? Ya sirf aaj? Itni tightly folder pakde hue ho… kya chhupa rahe ho?”"
+    },
+    {
+      "id": "S-REV-021",
+      "sourceDocParagraphIndex": 23,
+      "text": "Chotu ki awaaz mein halka sa tight pan aa gaya. “Didi… aisa nahi… main bas…”"
+    },
+    {
+      "id": "S-REV-022",
+      "sourceDocParagraphIndex": 24,
+      "text": "Woh sharma gaya. Aankhen neeche. Saans uski ab clearly uneven thi. Shorts ke andar full hard length ab itni solid thi ki usse lag raha tha ki fabric usko sambhal nahi pa raha."
+    },
+    {
+      "id": "S-REV-023",
+      "sourceDocParagraphIndex": 25,
+      "text": "Shivani andar se enjoy kar rahi thi. Woh uski sharmaahat, uski helplessness dekh kar aur bold hoti jaa rahi thi. Baat karte-karte uske haath aur wrists natural movement mein the. Ek taraf se dori pehle se weak thi. Uske teasing ke dauran wrist ke continuous, animated movement ne us weak string pe pressure daal diya. Ek dry, soft sound aayi."
+    },
+    {
+      "id": "S-REV-024",
+      "sourceDocParagraphIndex": 26,
+      "text": "Snap."
+    },
+    {
+      "id": "S-REV-025",
+      "sourceDocParagraphIndex": 27,
+      "text": "Ek string toot gayi."
+    },
+    {
+      "id": "S-REV-026",
+      "sourceDocParagraphIndex": 28,
+      "text": "Shivani ne peeche haath le jaake feel kiya. Uske face pe thodi si surprise aayi, lekin uske andar ek aur baat bhi chal rahi thi. “Arre… ek dori toot gayi.” Usne halka sa try kiya, lekin open-back design ki wajah se woh khud nahi baandh sakti thi. Knot uske reach se just bahar tha."
+    },
+    {
+      "id": "S-REV-027",
+      "sourceDocParagraphIndex": 29,
+      "text": "Usne dheere se, almost soft awaaz mein kaha, “Chotu… ek kaam karoge? Ye wali string toot gayi hai. Thoda sambhal doge? Main reach nahi kar paa rahi.”"
+    },
+    {
+      "id": "S-REV-028",
+      "sourceDocParagraphIndex": 30,
+      "text": "Chotu thoda ruka. Aaj ka din uske liye itna loaded tha ki yeh request uske control pe aur pressure daal rahi thi. Phir nod kiya. “Haan didi.”"
+    },
+    {
+      "id": "S-REV-029",
+      "sourceDocParagraphIndex": 31,
+      "text": "Woh uske peeche aaya. Bahut close. Respectful distance almost khatam ho chuki thi. Uske fingers ne remaining dori pakdi. Use sambhalte hue usne galat taraf zyada khinchav de diya; doosri dori bhi toot gayi, lekin Shivani ne blouse ko saamne se sambhal liya. Uske knuckles uski bare back ki skin ke bilkul near the. Uski saans uske shoulder blade pe warm pad rahi thi — heavy, controlled, lekin clearly affected."
+    },
+    {
+      "id": "S-REV-030",
+      "sourceDocParagraphIndex": 32,
+      "text": "Aur tab hua."
+    },
+    {
+      "id": "S-REV-031",
+      "sourceDocParagraphIndex": 33,
+      "text": "Chotu ka full hard dick, jo pehle se tight shorts mein pressure bana raha tha, seedha Shivani ke ass ke against touch ho gaya. Soft, solid, throbbing. Fabric ke through uski heat aur hardness clearly feel ho rahi thi."
+    },
+    {
+      "id": "S-REV-032",
+      "sourceDocParagraphIndex": 34,
+      "text": "Shivani ke body mein ek clear, sharp jolt gaya. Uske muh se halki si saans nikal gayi. Usne mirror mein aankhen uthaayi. Chotu uske bilkul peeche khada tha. Uske face ka concentration, uski heavy breathing, aur uske shorts ka clear, tight shape — sab dikh raha tha. Usne dick ko feel kiya. Throbbing. Hard. Full length. Usne usse remove nahi kiya. Mirror mein uski aankhen Chotu ki aankhon se mili. Usne dheere se, jaan-bujhkar, apna ass thoda peeche press kiya."
+    },
+    {
+      "id": "S-REV-033",
+      "sourceDocParagraphIndex": 35,
+      "text": "Chotu ki saans ruk si gayi. Uske haath dori pe atak gaye. Uske fingers thode se kaamp rahe the."
+    },
+    {
+      "id": "S-REV-034",
+      "sourceDocParagraphIndex": 36,
+      "text": "Shivani ne phir se halka sa movement diya — peeche, phir thoda aage, phir peeche. Controlled. Deliberate. Har baar uska hard length uske soft ass ke against slide hota. Fabric ke through uski throbbing clearly feel ho rahi thi. Chotu ke muh se halki si heavy breath nikal rahi thi. Uske lips uski bare back ke near the. Uske body mein tension itni thi ki uske thighs tight ho gaye the."
+    },
+    {
+      "id": "S-REV-035",
+      "sourceDocParagraphIndex": 37,
+      "text": "Shivani mirror mein sab dekh rahi thi. Apne almost bare back pe Chotu ke haath, uski heavy breathing, uski throbbing length jo ab continuously uske against press ho rahi thi. Uske legs ke beech extreme wetness fail rahi thi. Woh khud bhi surprise thi ki woh itna allow kar rahi hai. Ki uska body itna respond kar raha hai. Ki woh jaan-bujhkar uske against move kar rahi hai."
+    },
+    {
+      "id": "S-REV-036",
+      "sourceDocParagraphIndex": 38,
+      "text": "Phir Chotu ne control khoya."
+    },
+    {
+      "id": "S-REV-037",
+      "sourceDocParagraphIndex": 39,
+      "text": "Usne uski bare back pe ek soft, intense kiss chhod diya. Seedha shoulder blade ke neeche. Warm lips. Slightly open. Uske saath uski heavy breath uski skin pe fail gayi."
+    },
+    {
+      "id": "S-REV-038",
+      "sourceDocParagraphIndex": 40,
+      "text": "Shivani ke muh se ek low, involuntary moan nikal gayi. “Ahh…”"
+    },
+    {
+      "id": "S-REV-039",
+      "sourceDocParagraphIndex": 41,
+      "text": "Us moan ke saath uske body ne natural movement liya. Dono doriyan ab toot chuki thin; is movement se fabric ka bacha hua sahara bhi khisak gaya. Blouse peeche se bilkul free ho gaya. Fabric aage ki taraf slide hua aur uske breasts se almost completely hat gaya. Sirf pallu aur thodi si cloth uske nipples ko cover kar rahi thi. Eighty percent se zyada upper body ab open thi. Side se almost naked. Uske hard nipples pallu ke neeche clearly outline de rahe the."
+    },
+    {
+      "id": "S-REV-040",
+      "sourceDocParagraphIndex": 42,
+      "text": "Chotu abhi bhi uski peeth pe focused tha. Usne abhi front nahi dekha tha. Woh uski back pe soft, repeated kisses de raha tha, saans uski skin pe heavy pad rahi thi. Uske dick ab continuously uske ass ke against press ho rahi thi, throbbing."
+    },
+    {
+      "id": "S-REV-041",
+      "sourceDocParagraphIndex": 43,
+      "text": "Shivani mirror mein sab dekh rahi thi. Apne almost bare breasts, hard nipples, Chotu ka face uski peeth pe, uski throbbing length. Uske legs ke beech extreme wetness thi. Woh dheere se pallu ko upar kiya aur apne front ko cover kar liya. Chotu ko abhi bhi pata nahi chala ki blouse completely gir chuka hai. Woh ab bhi uski back pe lost tha."
+    },
+    {
+      "id": "S-REV-042",
+      "sourceDocParagraphIndex": 44,
+      "text": "Usne control pakda. Awaaz thodi tight thi, lekin steady."
+    },
+    {
+      "id": "S-REV-043",
+      "sourceDocParagraphIndex": 45,
+      "text": "“Chotu… bas. Kaam khatam karo. Phir chale jaana.”"
+    },
+    {
+      "id": "S-REV-044",
+      "sourceDocParagraphIndex": 46,
+      "text": "Chotu ne jaise jhatke se apne aap ko pull kiya. Usne step back liya. Face completely red. Breathing heavy. Uske shorts ke andar ab bhi solid pressure tha. Uske legs thode se unstable the."
+    },
+    {
+      "id": "S-REV-045",
+      "sourceDocParagraphIndex": 47,
+      "text": "Shivani ne pallu ko tightly hold kiye hue uski taraf dekha. Mirror mein usne apna reflection dekha — covered front, bare back, hard nipples, aur Chotu ka still affected body. Phir, jaan-bujhkar, ek last time apna ass peeche kiya — is baar thoda force ke saath — seedha uske hard dick pe. Deliberate. Clear. Pressure ke saath."
+    },
+    {
+      "id": "S-REV-046",
+      "sourceDocParagraphIndex": 48,
+      "text": "Chotu ke body ne ek sudden, sharp reaction diya. Uske legs thode se tight ho gaye. Uske muh se ek choked, broken sound nikal gayi. Uske shorts aur underwear ke andar warm, wet release ho gaya. Woh cum gaya. Quietly. Completely. Uske body ne ek second ke liye pure tension ke saath react kiya, phir thoda sa relax hua. Uske face pe shame, relief, aur helplessness ek saath the."
+    },
+    {
+      "id": "S-REV-047",
+      "sourceDocParagraphIndex": 49,
+      "text": "Shivani ne mirror mein uska face dekha. Usne samajh liya. Uske andar ek deep, dark satisfaction fail gayi. Saath hi uske apne body mein bhi extreme unfinished heat thi. Legs ke beech wetness ab clearly feel ho rahi thi. Nipples hard the. Saans ab bhi bhaari thi."
+    },
+    {
+      "id": "S-REV-048",
+      "sourceDocParagraphIndex": 50,
+      "text": "Chotu ne turant aankhen neeche ki. Uske haath thode se kaamp rahe the. “Didi… sorry. Main… main chalta hoon.”"
+    },
+    {
+      "id": "S-REV-049",
+      "sourceDocParagraphIndex": 51,
+      "text": "Usne brochure table pe chhod diye; course forms abhi poore nahi hue the. Woh almost bhaagte hue door ki taraf gaya. Door band hua."
+    },
+    {
+      "id": "S-REV-050",
+      "sourceDocParagraphIndex": 52,
+      "text": "Shivani mirror ke saamne khadi rahi. Pallu tightly hold kiye hue. Blouse uske pairon ke paas pada tha. Uske nipples hard the. Legs ke beech clear wetness thi. Aur uske dimaag mein sirf ek baat ghoom rahi thi — aaj usne jo kuch allow kiya, uska weight ab uske andar baitha hua tha. Strong. Clear. Unfinished."
+    },
+    {
+      "id": "S-REV-051",
+      "sourceDocParagraphIndex": 53,
+      "text": "Woh dheere se sofa pe baith gayi. Pallu ab bhi tightly hold kiye hue. Saans ab bhi normal nahi thi. Beech mein jo heat thi, woh baithi hui thi — heavy, wet, incomplete."
+    }
+  ],
+  "originalPreservation": "Original 43-block source remains unchanged. This is a separate 51-paragraph version derived from a user-supplied Google Doc, with four narrow continuity corrections.",
+  "notes": [
+    "The expanded content comes from the user-provided Google Doc; no additional intimate descriptions were authored in this version.",
+    "Consolidated editor timing is a proposal, not story-source timing.",
+    "The original plot and future-episode details should be reconciled against this changed draft before final canon approval."
+  ]
+}
