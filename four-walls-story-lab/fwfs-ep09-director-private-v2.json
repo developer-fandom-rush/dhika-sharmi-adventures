@@ -1,0 +1,103 @@
+{
+  "schema": "fwfs.director.ep09.v2",
+  "episode": "EP09",
+  "day": "Wednesday, 21 October 2026",
+  "range": "Wednesday 21 Oct · 7:45–8:45 PM (proposed, now private)",
+  "title": "Shivani & Taniya · Private Recollections, Rivalry Seed",
+  "status": "DIRECTOR_UPDATED_PRIVATE_SCENE_PLOT_WRITTEN_DRAFT_SEPARATELY",
+  "relationToEP08": "Parallel to Wed 7:32 PM onwards Ankita-Shreya dinner; do not combine the gatherings.",
+  "scenes": [
+    {
+      "id": "09.01",
+      "time": "Wed 21 Oct · 7:45 PM",
+      "people": "Shivani, Taniya",
+      "action": "In a private clubhouse meeting room with the door shut, Taniya and Shivani lay out wedding photo choices and expense notes. They trade familiar banter; neither has yet disclosed the previous Tuesday encounter with Chotu.",
+      "visual": "Private meeting room door clicks shut → album and wedding expense sheet → laughter over incorrect pictures",
+      "knowledge": "Each knows only her own Tuesday interaction.",
+      "escalation": "Friends are comfortable enough to discuss private surprises.",
+      "origin": "Conversation EP09 director review",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.02",
+      "time": "Wed 21 Oct · ~7:55 PM",
+      "people": "Shivani, Taniya; shop staff by phone",
+      "action": "From the private room they call the shop to check whether Chirag is available. Shop staff only confirm he has taken sudden leave; neither woman knows why. This must precede comparison.",
+      "visual": "Phone on speaker in private room → staff confirms absence without reason → concerned silence",
+      "knowledge": "Neither knows why Chirag is absent and neither should state a cause as fact.",
+      "escalation": "A shared unresolved absence becomes the trigger for comparison.",
+      "origin": "Director's explicit inquiry-before-comparison sequence",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.03",
+      "time": "Wed 21 Oct · ~8:02 PM",
+      "people": "Shivani, Taniya",
+      "action": "Taniya reconstructs the Tuesday photo session with exact saved dialogue quotations and a camera-frame demonstration. She recalls his hesitation and the second photograph remaining unfinished. Shivani listens and asks only questions grounded in her friend's account.",
+      "visual": "Phone photo grid → Taniya shows first/second camera angles using a chair → friends compare what was actually seen",
+      "knowledge": "They now know one another's shared descriptions but not Chirag's private thoughts, other household visits or reasons for leave.",
+      "escalation": "Personal stories become comparable without claiming objective proof.",
+      "origin": "EP06 separate Tuesday experiences",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.04",
+      "time": "Wed 21 Oct · ~8:12 PM",
+      "people": "Shivani, Taniya",
+      "action": "Shivani describes the course-brochure visit and the revised director-draft fastening chain, showing approximate relative positions beside the mirror without intimate reenactment. She recounts what she personally witnessed, including his loss of composure and abrupt exit. Taniya does not learn about other households.",
+      "visual": "Mirror → two positions drawn using a table edge → garment fastener held up as an explanation → remembered exit",
+      "knowledge": "Each account can differ in interpretation; they cannot know Shreya or Ankita's visits.",
+      "escalation": "Friendly contest escalates from private recollection to competitive attention.",
+      "origin": "Director's requested physical mimicry",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.05",
+      "time": "Wed 21 Oct · ~8:22 PM",
+      "people": "Shivani, Taniya",
+      "action": "They jokingly award Shivani the win because her interaction involved closer proximity, a sudden outfit mishap and a more visibly unsettled exit; it is their subjective comparison, not proof of Chirag's objective preference. Each separately begins imagining further attention and private friendly competition.",
+      "visual": "Playful trophy formed from photo folder → brief private pauses → two people smiling without sharing their internal intentions",
+      "knowledge": "Winning is subjective; no confirmed Chirag preference.",
+      "escalation": "Both acquire opposed private intentions; tomorrow's behaviour will diverge.",
+      "origin": "Director decision: Shivani wins, both private motivations",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    },
+    {
+      "id": "09.06",
+      "time": "Wed 21 Oct · ~8:35–8:45 PM",
+      "people": "Shivani, Taniya",
+      "action": "Taniya invites Shivani and Aditya to the existing Arora Saturday 24 Oct 1 PM lunch. She does not establish any future three-person arrangement here; the idea of rivalry remains a distant seed. They leave the private room separately for home.",
+      "visual": "Saturday 1 PM calendar entry → door opened after private talk → two friends part",
+      "knowledge": "EP08 dinner occurs elsewhere at the same time. Saturday lunch already has a separate draft.",
+      "escalation": "Taniya-Shivani social bridge into Saturday without inventing a second invitation.",
+      "origin": "Existing Saturday lunch director draft",
+      "status": "DIRECTOR_APPROVED_PLOT_OUTLINE"
+    }
+  ],
+  "futureBoundary": "EP10 Thursday 22 October. Ankita enquires about Chirag independently; she has not heard the clubhouse conversation.",
+  "preservedPreviousFile": "four-walls-story-lab/fwfs-ep09-director-locked-v1.json",
+  "location": "Clubhouse private meeting room, door shut — not the public common table; no listeners",
+  "directorUpdate": "Two friends reenact and compare only their own memories of Chotu's responses; Shivani wins their subjective playful contest; both privately develop further interest/rivalry. Any imagined long-term 3-person group or EP100 competition is seed-only, not confirmed future canon.",
+  "sceneNarrativePolicy": "Use exact quotes from saved EP06 sources when quoting prior dialogue; do not invent the words Chotu spoke Tuesday. Newly written Wednesday conversation is distinct prose and should never be misrepresented as old source.",
+  "sourceAnchors": {
+    "taniya": {
+      "file": "four-walls-story-lab/fwfs-written-reading-pack-01-08-12.json",
+      "section": "EP06.sections[4]",
+      "sourceRange": "FWFS-E01-P7-TANIYA-001–112",
+      "blockCount": 105
+    },
+    "shivaniOriginal": {
+      "file": "four-walls-story-lab/fwfs-written-reading-pack-01-08-12.json",
+      "section": "EP06.sections[6]",
+      "sourceRange": "S-P7-GR-001–043",
+      "blockCount": 43
+    },
+    "shivaniUpdated": {
+      "file": "four-walls-story-lab/fwfs-ep06-shivani-director-revised-v1.json",
+      "sourceRange": "S-REV-001–051",
+      "blockCount": 51
+    },
+    "ep08": "Wednesday family dinner occurs separately; no combined scene",
+    "eps07": "The existing following Shivani–Aditya material must be maintained without retroactive disclosure of private conversations"
+  }
+}
