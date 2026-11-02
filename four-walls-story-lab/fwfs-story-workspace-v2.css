@@ -1,0 +1,40 @@
+
+/* Reader and planning are mutually exclusive in the Story Lab's existing view router. */
+#fwfs-reader,#fwfs-planning{max-width:1060px;margin:auto}
+#fwfs-reader .fwfs-r-head h1{font-size:clamp(24px,3vw,34px)}
+#fwfs-reader .fwfs-r-episodes{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:9px;scrollbar-width:thin}
+#fwfs-reader .fwfs-r-episodes button{white-space:nowrap;flex-shrink:0}
+#fwfs-reader .fwfs-r-parts,#fwfs-reader .fwfs2-scenes{display:flex;overflow-x:auto;gap:8px;padding:4px 0 12px;scrollbar-width:thin}
+#fwfs-reader .fwfs2-scenes button{white-space:normal;min-width:180px;text-align:left}
+#fwfs-reader button[aria-selected="true"]{background:#74583c;color:#fff3dc;border-color:#e6ba7f}
+#fwfs-reader .fwfs2-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:9px 0 18px}
+#fwfs-reader .fwfs2-controls button{padding:7px 12px}
+#fwfs-reader .fwfs-r-body{background:#142237;padding:clamp(16px,3vw,42px);min-height:330px;max-width:860px;margin:18px auto;border:1px solid #465c75;box-shadow:0 15px 60px #0002}
+#fwfs-reader .fwfs2-scene-title{font-size:clamp(22px,3vw,30px);color:#f0d1a4;margin:10px 0 26px}
+#fwfs-reader .fwfs2-scene-label,#fwfs-planning .fwfs2-scene-label{color:#dfbf8a;font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+#fwfs-reader .fwfs2-prose{font-size:var(--fwfs2-font,17px);line-height:1.96;max-width:70ch;margin:0 0 1.3em;color:#f1f3f7;white-space:pre-wrap;overflow-wrap:anywhere}
+#fwfs-reader .fwfs2-prose:nth-of-type(odd){background:transparent}
+#fwfs-reader .fwfs2-source-id{font:11px ui-monospace,Consolas,monospace;color:#abb9cd}
+#fwfs-reader .fwfs2-original-source{font-size:11px;color:#a9b8c9;margin-top:32px;border-top:1px solid #425166;padding-top:14px;overflow-wrap:anywhere}
+#fwfs-reader .fwfs2-empty{padding:32px 4px;text-align:center}
+#fwfs-reader .fwfs-r-status{padding:12px;border-left:3px solid #dcb77b;background:#1d3146;margin:10px 0}
+#fwfs-reader .fwfs-r-counter{margin:12px 0;font-size:12px;color:#abc0d2}
+#fwfs-planning h1{font-size:clamp(23px,3vw,34px);line-height:1.2;margin-top:8px}
+#fwfs-planning .fwfs2-plan-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:25px 0}
+#fwfs-planning .fwfs2-select{min-width:min(100%,360px);max-width:100%;padding:12px;background:#233a55;color:#f7f1e6;border:1px solid #6a829c;border-radius:8px}
+#fwfs-planning button{border:1px solid #6a829c;padding:11px 14px;background:#314961;border-radius:8px;color:#fff0d8;cursor:pointer;font:inherit}
+#fwfs-planning .fwfs2-plan-pane{border:1px solid #425e7a;border-radius:16px;background:#15283e;padding:clamp(14px,3vw,28px)}
+#fwfs-planning .fwfs2-plan-scene{border-top:1px solid #3b506a}
+#fwfs-planning .fwfs2-plan-scene summary{padding:14px 5px;cursor:pointer;font-weight:700}
+#fwfs-planning .fwfs2-plan-content{padding:6px 8px 16px}
+#fwfs-planning .fwfs2-plan-content strong{font-size:12px;color:#efcc92}
+#fwfs-planning .fwfs2-plan-content p{color:#d6e1ef;white-space:pre-wrap;overflow-wrap:anywhere}
+#fwfs-planning .fwfs2-muted{color:#aebfd2;font-size:13px}
+#fwfs-part-nav .fwfs2-sidebar-note{font-size:12px;color:#b7c7d7}
+@media(max-width:600px){
+#fwfs-reader .fwfs-r-body{padding:16px 13px}
+#fwfs-reader .fwfs2-prose{line-height:1.78}
+#fwfs-reader .fwfs2-scenes button{min-width:150px}
+#fwfs-reader .fwfs-r-episodes{flex-wrap:nowrap}
+#fwfs-planning .fwfs2-select{min-width:100%}
+}
