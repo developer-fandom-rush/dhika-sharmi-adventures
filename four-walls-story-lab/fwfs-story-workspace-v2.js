@@ -5,6 +5,8 @@ const PACK="./fwfs-written-reading-pack-01-08-12.json";
 const ids=Array.from({length:15},(_,i)=>"EP"+String(i+1).padStart(2,"0"));
 const focusAnkitaDraft=new URLSearchParams(location.search).get("draft")==="ep06-ankita";
 const ankitaDraftUrl="?draft=ep06-ankita#fwfs-director-planning";
+const focusShivaniPlot=new URLSearchParams(location.search).get("plot")==="ep06-shivani";
+const shivaniPlotUrl="?plot=ep06-shivani#fwfs-director-planning";
 const state={ep:"EP01",part:0,scene:0,pack:null,plans:null,ep06Addendum:null,planEp:"EP01",showIds:false,font:17,ticket:0};
 const $=id=>document.getElementById(id);
 const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
@@ -191,7 +193,9 @@ function renderReader(){
   link.href=ankitaDraftUrl;p.append(" ",link);body.append(p);
  }
  if(state.ep==="EP06"&&currentSceneNumber()===7){
-  body.append(node("p","fwfs2-review-note","Director scene 06.06 · Shivani. Original 43-block manuscript; updated director direction remains separate."));
+  const p=node("p","fwfs2-review-note","Director scene 06.06 · Shivani. Original 43-block manuscript; updated director direction remains separate. ");
+  const a=node("a","fwfs2-review-anchor","Open 06.06 director plot");
+  a.href=shivaniPlotUrl;p.append(a);body.append(p);
  }
  if(section.sourceStatus==="WORKING_SOURCE")body.append(node("p","fwfs2-source-caution","Existing revised Shivani draft. Wording preserved; full canon approval still pending."));
  if(section.sourceStatus==="RECONSTRUCTED_FROM_APPROVED_BEATS")body.append(node("p","fwfs2-source-caution","Scene 01 was reconstructed from approved beats. The missing original wording was not recovered."));
@@ -292,6 +296,8 @@ function renderPlans(){
   ankita.href=ankitaDraftUrl;jump.append(ankita);
   const shivani=node("a","fwfs2-review-anchor","06.06 · Shivani · Open existing manuscript");
   shivani.href="#fwfs-e06-p03-s01";jump.append(shivani);
+  const shivaniPlan=node("a","fwfs2-review-anchor","06.06 · Shivani · Open exact director plot");
+  shivaniPlan.href=shivaniPlotUrl;jump.append(shivaniPlan);
   pane.append(jump);
  }
  pane.append(node("div","fwfs2-muted",episode.date||episode.day||""));
@@ -369,12 +375,17 @@ function renderPlans(){
     }
     box.append(panel);
   }
-  d.append(box);pane.append(d);
+  d.append(box);
+  if(focusShivaniPlot&&state.planEp==="EP06"&&s.id==="06.06"){
+    d.open=true;
+    requestAnimationFrame(()=>d.scrollIntoView({block:"start",behavior:"auto"}));
+  }
+  pane.append(d);
  }
  root.append(pane);
 }
 function initPlanning(){
- if(focusAnkitaDraft)state.planEp="EP06";
+ if(focusAnkitaDraft||focusShivaniPlot)state.planEp="EP06";
  $("fwfs-planning").append(node("p","fwfs2-muted","Loading saved plot records…"));
  Promise.all([
   fetchJSON("./fwfs-episode-01-six-part-review-v1.json"),
