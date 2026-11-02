@@ -131,7 +131,7 @@ async function fetchJSON(path){const r=await fetch(path,{cache:"no-store"});if(!
 function assemblePlans(results){
  const [a,b,c,d,e,f]=results;
  if(a.parts?.length!==6||b.scenes?.length!==11||c.scenes?.length!==15||d.scenes?.length!==6||e.scenes?.length!==14||f.episodes?.length!==5)throw Error("Source scene count does not match planning manifest");
- const all=a.parts.map((p,i)=>({id:ids[i],date:p.date,range:p.range,title:p.title,scenes:p.scenes,status:"DIRECTOR PLOT · Written source separately stored"}));
+ const all=a.parts.map((p,i)=>({id:ids[i],date:p.date,range:p.range,title:p.title,scenes:i===5?p.scenes.filter(s=>!["06.07","06.08"].includes(s.id)):p.scenes,status:"DIRECTOR PLOT · Written source separately stored"}));
  all.push({id:"EP07",title:b.title,date:"Tuesday–Wednesday bridge",scenes:b.scenes,status:"PLOT ONLY"});
  all.push({id:"EP08",title:"Wednesday Family Dinner",date:"Wednesday 21 October",scenes:c.scenes.map((s,i)=>({
    id:"08."+two(i+1),time:"Existing scene "+two(i+1),people:"Written family dinner",
@@ -151,6 +151,7 @@ function renderPlans(){
  root.append(node("div","fwfs2-scene-label","DIRECTOR ROOM · PLOTS ONLY"));
  root.append(node("h1","", "FWFS Director Planning · EP01–EP15"));
  root.append(node("p","fwfs2-muted","This workspace is for decisions, continuity, and plot beats. It does not display full story prose."));
+ const audit=node("a","fwfs2-audit-link","Read source-preservation audit and open continuity questions");audit.href="https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/four-walls-story-lab/FWFS_SOURCE_PRESERVATION_AUDIT_2026-11-02.md";audit.target="_blank";audit.rel="noopener noreferrer";root.append(audit);
  const top=node("div","fwfs2-plan-controls");
  const select=node("select","fwfs2-select");select.setAttribute("aria-label","Director planning episode");
  state.plans.forEach(ep=>{const o=node("option","",ep.id+" · "+ep.title);o.value=ep.id;if(ep.id===state.planEp)o.selected=true;select.append(o);});
