@@ -3,7 +3,7 @@
 (()=>{"use strict";
 const PACK="./fwfs-written-reading-pack-01-08-12.json";
 const ids=Array.from({length:15},(_,i)=>"EP"+String(i+1).padStart(2,"0"));
-const state={ep:"EP01",part:0,scene:0,pack:null,plans:null,planEp:"EP01",showIds:false,font:17,ticket:0};
+const state={ep:"EP01",part:0,scene:0,pack:null,plans:null,ep06Addendum:null,planEp:"EP01",showIds:false,font:17,ticket:0};
 const $=id=>document.getElementById(id);
 const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
 const two=n=>String(n).padStart(2,"0");
@@ -310,6 +310,36 @@ function renderPlans(){
     box.append(b);
    }
   }
+  if(state.planEp==="EP06"&&s.id==="06.05"&&state.ep06Addendum?.reviewSubmissions?.["06.05"]){
+    const draft=state.ep06Addendum.reviewSubmissions["06.05"];
+    const panel=node("details","fwfs2-review-panel");
+    panel.append(node("summary","","Submitted revision · Ankita · Director review pending"));
+    const note=node("p","fwfs2-muted","The saved 39-block Story Reader stays unchanged until the director approves a final revision.");
+    panel.append(note);
+    const audit=draft.automatedCheck||{};
+    panel.append(node("p","fwfs2-muted",(audit.exactlyPreserved||0)+" of "+(audit.originalBlocks||39)+" source blocks exactly retained; 3 changed, 1 formatting-only."));
+    const anchor=node("a","fwfs2-review-anchor","Open uploaded draft on GitHub");
+    anchor.href="https://github.com/developer-fandom-rush/dhika-sharmi-adventures/blob/main/"+draft.file;
+    anchor.target="_blank";anchor.rel="noopener noreferrer";
+    panel.append(anchor);
+    const btn=elButton("Read the submitted draft here","data-fwfs2-review-open","yes");
+    btn.dataset.fwfs2ReviewPath="./"+draft.file.replace(/^four-walls-story-lab\//,"");
+    panel.append(btn);
+    const preview=node("pre","fwfs2-review-preview","");
+    preview.hidden=true;panel.append(preview);
+    const proposed=state.ep06Addendum.scenes?.["06.05"];
+    if(proposed){
+      const plan=node("details","fwfs2-proposed-bridge");
+      plan.append(node("summary","","Compare with separate director continuity instructions"));
+      for(const [key,val] of Object.entries(proposed)){
+        if(key==="flag")continue;
+        plan.append(node("strong","",key));
+        plan.append(node("p","",String(val)));
+      }
+      panel.append(plan);
+    }
+    box.append(panel);
+  }
   d.append(box);pane.append(d);
  }
  root.append(pane);
@@ -322,8 +352,9 @@ function initPlanning(){
   fetchJSON("../data/stories/fwfs_e02_integrated_reader_data_20261026.json"),
   fetchJSON("./fwfs-ep09-director-locked-v1.json"),
   fetchJSON("./fwfs-ep10-director-locked-v1.json"),
-  fetchJSON("./fwfs-director-plot-ep11-15.json")
- ]).then(d=>{state.plans=assemblePlans(d);renderPlans()}).catch(err=>{
+  fetchJSON("./fwfs-director-plot-ep11-15.json"),
+  fetchJSON("./fwfs-ep06-carryforward-director-addendum-v1.json")
+ ]).then(d=>{state.plans=assemblePlans(d);state.ep06Addendum=d[6];renderPlans()}).catch(err=>{
   $("fwfs-planning").textContent="Could not load director plans: "+err.message;
  });
 }
@@ -342,6 +373,16 @@ function init(){
   if(b.hasAttribute("data-fwfs-next")){moveScene(1);return}
   if(b.hasAttribute("data-fwfs2-ids")){state.showIds=!state.showIds;renderReader();return}
   if(b.hasAttribute("data-fwfs2-font")){state.font=Math.min(23,Math.max(14,state.font+(b.dataset.fwfs2Font==="plus"?1:-1)));renderReader();return}
+  if(b.hasAttribute("data-fwfs2-review-open")){
+   const pre=b.parentNode?.querySelector(".fwfs2-review-preview");
+   if(!pre)return;
+   if(!pre.hidden){pre.hidden=true;b.textContent="Read the submitted draft here";return;}
+   b.disabled=true;b.textContent="Loading submitted draft…";
+   try{pre.textContent=await fetchText(b.dataset.fwfs2ReviewPath);pre.hidden=false;b.textContent="Hide submitted draft"}
+   catch(err){pre.textContent="Could not load draft: "+err.message;pre.hidden=false;b.textContent="Retry loading draft"}
+   finally{b.disabled=false}
+   return;
+  }
   if(b.hasAttribute("data-fwfs2-copy")){
    const ref="FWFS "+state.ep+" / Part "+two(state.part+1)+" / Scene "+two(currentSceneNumber())+" · "+location.origin+location.pathname+location.hash;
    try{await navigator.clipboard.writeText(ref);b.textContent="Reference copied";}catch{b.textContent=ref;}return;
