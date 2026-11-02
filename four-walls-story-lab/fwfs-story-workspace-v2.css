@@ -60,3 +60,10 @@
  #fwfs-reader .fwfs2-empty{padding:25px 14px}
  #fwfs-reader .fwfs2-raw-original{font-size:12px}
 }
+
+#fwfs-planning .fwfs2-written-index{border:1px solid #52708a;border-radius:12px;background:#213348;margin:18px 0;overflow:hidden}
+#fwfs-planning .fwfs2-written-index summary{padding:16px;color:#f0d2a3}
+#fwfs-planning .fwfs2-written-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:9px;padding:0 14px 16px}
+#fwfs-planning .fwfs2-written-grid button{font-size:12px;text-align:left;line-height:1.5;margin:0}
+#fwfs-reader .fwfs2-md-prose strong{font-weight:750;color:#f2d6ae}
+#fwfs-reader .fwfs2-md-prose em{font-style:italic;color:#e9d8c1}
