@@ -101,6 +101,30 @@
         "reviewNeeded": "Director approve/reject revisions before promoting the scene",
         "continuity": "Shreya and Taniya carry-forward added in submitted draft; Ankita has no knowledge of prior encounters"
       }
+    },
+    "06.06": {
+      "status": "DIRECTOR_REQUESTED_REVISED_DRAFT_ACTIVE_IN_READER_PENDING_CANON_APPROVAL",
+      "sourceType": "Google Doc Tab 1, informed by director MY PROMPT in Tab 2",
+      "originalManuscript": "four-walls-story-lab/fwfs-written-reading-pack-01-08-12.json#EP06.sections[6]",
+      "revisedManuscript": "four-walls-story-lab/fwfs-ep06-shivani-director-revised-v1.json",
+      "originalBlocks": 43,
+      "revisedParagraphs": 51,
+      "sourceCorrectionCount": 4,
+      "corrections": [
+        "Opening pronoun clarified",
+        "Second fastener breaks during repair rather than later",
+        "Later shift no longer represents a new string break",
+        "Unfinished course work recorded at departure"
+      ],
+      "separateTimeline": "19:00–19:55 proposed; not verbatim or time-stamped in old source",
+      "followOn": "EP07 20:15 Aditya return remains an existing separate encounter",
+      "canonPolicy": "Reader defaults to director-revised draft, with one-click return to original 43-block source. Do not overwrite original pack."
     }
+  },
+  "followOnReview": {
+    "ep09Plot": "four-walls-story-lab/fwfs-ep09-director-private-v2.json",
+    "ep09Written": "four-walls-story-lab/fwfs-ep09-private-written-draft-v1.json",
+    "ep09Status": "NEW_DIRECTOR_WRITTEN_DRAFT_PENDING_APPROVAL",
+    "confidentiality": "Only Taniya and Shivani share their own prior Tuesday stories. No Shreya/Ankita knowledge is transferred."
   }
 }
