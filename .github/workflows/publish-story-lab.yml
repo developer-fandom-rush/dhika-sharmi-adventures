@@ -5,6 +5,7 @@ on:
     paths:
       - 'index.html'
       - 'four-walls-story-lab/**'
+      - 'dhika-ops/**'
       - '.github/workflows/publish-story-lab.yml'
   workflow_dispatch:
 permissions:
